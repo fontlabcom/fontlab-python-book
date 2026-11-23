@@ -11,14 +11,9 @@ validation:
     not_found: warn
     anchors: warn
 theme:
-  name: materialx
-  custom_dir: overrides
+  name: fly-january
   language: en
   font: false
-  palette:
-    - scheme: default
-      primary: black
-      accent: red
   features:
     - navigation.indexes
     - navigation.sections
@@ -29,6 +24,14 @@ theme:
     - content.code.copy
 plugins:
   - search
+  - fly
+extra:
+  fly:
+    chrome: fontlab
+    chrome_options:
+      site-label: Scripting FontLab
+    hue: cherry
+    links: accent
 markdown_extensions:
   - admonition
   - attr_list
@@ -50,13 +53,7 @@ markdown_extensions:
   - pymdownx.keys
   - pymdownx.tabbed:
       alternate_style: true
-extra_css:
-  - https://i.fontlab.com/fltheme26/1.0.0/components.css
-  - https://i.fontlab.com/fltheme26/1.0.0/theme.css
-  - assets/book.css
 extra_javascript:
-  - https://i.fontlab.com/fltheme26/1.0.0/basecoat.js
-  - https://i.fontlab.com/fltheme26/1.0.0/theme.js
   - assets/book.js
 exclude_docs: |
   assets/PROVENANCE.md

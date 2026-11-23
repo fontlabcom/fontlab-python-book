@@ -112,6 +112,19 @@ class BuildTests(unittest.TestCase):
             book.main()
         cli.assert_called_once_with(book.build)
 
+    def test_build_when_using_book_config_then_renders_fontlab_chrome(self) -> None:
+        output = self.root / "site"
+        book.build(site_dir=str(output))
+        home = (output / "index.html").read_text(encoding="utf-8")
+        self.assertRegex(home, r'<fontlab-menu\b[^>]*\bsite-label="Scripting FontLab"')
+        self.assertEqual(home.count("<fontlab-footer "), 1)
+        self.assertEqual(home.count('id="__toc"'), 1)
+        self.assertNotIn("fltheme26", home)
+        for asset in ("assets/fly/fly.css", "assets/fly/fly.js", "assets/book.js"):
+            self.assertIn(f'"{asset}', home)
+            self.assertTrue((output / asset).is_file(), asset)
+        self.assertTrue((output / "search/search_index.json").is_file())
+
 
 if __name__ == "__main__":
     unittest.main()

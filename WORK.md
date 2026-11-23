@@ -4,6 +4,15 @@ this_file: WORK.md
 
 # Current work
 
+## 2026-11-23 — Book theme
+
+Both build entry points use `src_docs/mkdocs.yml`. With fly-january 0.1.1,
+`./build.sh` and `uv run fontlab-python-book` produced byte-identical output
+across all 211 files. Both strict builds passed without warnings.
+All 9 active builder tests passed. A static check found one FontLab menu
+labelled “Scripting FontLab” and one FontLab footer on each of the 149 HTML
+pages. Browser verification remains with the orchestrator.
+
 ## 2026-11-17 — Read-only build workflow
 
 Added a pinned GitHub Actions build for main pushes and pull requests. It uses
