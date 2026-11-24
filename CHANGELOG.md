@@ -4,6 +4,8 @@ this_file: CHANGELOG.md
 
 ## Unreleased
 
+- Require fly-january 0.3.0 or later and rebuild the book with 0.3.0.
+
 Site now uses the fly-january 0.2.1 theme (chrome: fontlab)
 
 - Verified the public chapter 4 installer download. The canonical URL served a valid `install.vfpy` (HTTP 200), and the linked source and generated page from `6fe34d2` are on `main`.
