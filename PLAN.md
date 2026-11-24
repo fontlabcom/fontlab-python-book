@@ -4,12 +4,13 @@ this_file: PLAN.md
 
 # Remaining work
 
-## Installer download delivery
+## Instamix chapters
 
-Verify the canonical public installer URL after its owning project delivers the
-asset, then integrate the reviewed book source and generated output.
+Review the Instamix updates in chapters 4, 133 and 134 and record the result.
+In FontLab, run the released bootstrap, the package check and the reporter
+delivery steps with the released provider. Record the provider version and results.
 
+## Book build CI
 
-Independently review and integrate the scoped Instamix teaching update. Verify the released bootstrap and chapter examples in FontLab; keep the manuscript-wide native acceptance separate from the passing static build.
-
-Verify the new read-only Book build on the exact delivered main commit and its pull request; retain generated-output parity as a build gate.
+On the next pull request, check that the Book build runs and that its strict
+build and generated-output parity checks pass.

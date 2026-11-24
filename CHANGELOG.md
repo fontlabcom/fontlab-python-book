@@ -6,6 +6,10 @@ this_file: CHANGELOG.md
 
 Site now uses the fly-january 0.2.1 theme (chrome: fontlab)
 
+- Verified the public chapter 4 installer download. The canonical URL served a valid `install.vfpy` (HTTP 200), and the linked source and generated page from `6fe34d2` are on `main`.
+- Confirmed the Instamix updates to chapters 4, 133 and 134 reached `main` in `6fe34d2` with their generated pages. [Book build 44033149162](https://github.com/fontlabcom/fontlab-python-book/actions/runs/44033149162)
+- Verified the read-only Book build on `main` at `9c93737`, including the tests, strict build and committed-output parity. [Book build 44402490135](https://github.com/fontlabcom/fontlab-python-book/actions/runs/44402490135)
+
 ## 2026-11-17 — Read-only build workflow
 
 Added a pinned GitHub Actions build for main pushes and pull requests. It uses
