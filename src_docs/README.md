@@ -26,7 +26,7 @@ You can also install into an existing Python 3.13+ environment with `uv pip inst
 
 All navigation targets and internal link targets must exist: warnings fail the strict build. Add chapters to `src_docs/mkdocs.yml` only when their source files exist. Keep images original and document their provenance; this scaffold imports no other book's media.
 
-The package pins fly-january 0.1.1, ProperDocs 1.6.7, MkDocs 1.6.1, MaterialX 10.1.8, pymdown-extensions 11.0.1 and Fire 0.7.1. After changing documentation pins in `pyproject.toml`, run `uv lock`, update `src_docs/requirements.in` and regenerate the hashed documentation-only recipe.
+The package pins fly-january 0.2.1, ProperDocs 1.6.7, MkDocs 1.6.1, MaterialX 10.1.8, pymdown-extensions 11.0.1 and Fire 0.7.1. After changing documentation pins in `pyproject.toml`, run `uv lock`, update `src_docs/requirements.in` and regenerate the hashed documentation-only recipe.
 
 ```sh
 uv pip compile --python-version 3.13 --generate-hashes --output-file src_docs/requirements.txt src_docs/requirements.in

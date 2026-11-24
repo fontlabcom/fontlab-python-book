@@ -4,6 +4,11 @@ this_file: WORK.md
 
 # Current work
 
+## 2026-11-24 — Book theme update
+
+The book now uses fly-january 0.2.1. The strict build completed without warnings
+and all 9 active builder tests passed.
+
 ## 2026-11-23 — Book theme
 
 Both build entry points use `src_docs/mkdocs.yml`. With fly-january 0.1.1,
