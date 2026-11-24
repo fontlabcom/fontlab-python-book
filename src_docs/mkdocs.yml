@@ -11,7 +11,7 @@ validation:
     not_found: warn
     anchors: warn
 theme:
-  name: fly-january
+  name: fly-january-remote
   language: en
   font: false
   features:
