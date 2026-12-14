@@ -292,8 +292,8 @@ A ready-made string question such as `isalnum` answers its author's idea of a le
 ## Try it yourself
 
 1. Add a rule: a name that contains `copy` gets the sentence `looks like a leftover duplicate`. Which of Ines's eight names should now have two problems?
-2. Make a name of 64 characters with `"a" * 64` and pass it to `name_problems`. Then try 63.
-3. `is_uni_name` rejects `uni00c1`. Write `is_sloppy_uni(name)` that is true for a `uni` name whose hex digits include small letters. You'll need a third alphabet.
+1. Make a name of 64 characters with `"a" * 64` and pass it to `name_problems`. Then try 63.
+1. `is_uni_name` rejects `uni00c1`. Write `is_sloppy_uni(name)` that is true for a `uni` name whose hex digits include small letters. You'll need a third alphabet.
 
 ## Next
 

@@ -287,8 +287,8 @@ A glyph holds one layer for each master, a layer holds elements, an element hold
 ## Try it yourself
 
 1. Before you run `anatomy.py` on each of these, write down how many contours you expect: `i`, `g`, `ampersand`, `at`. Then run it. Which one surprised you, and can you see why in the Glyph window?
-2. Add a line to `anatomy.py` that prints where each contour starts: the `x` and `y` of its first node. `nodes[0]` gets you the node. On the `i`, which contour comes first, the stem or the dot?
-3. Switch the Glyph window to the Bold master and run `anatomy.py` on the `o` again. The first line should now say `layer Bold`. Do the contour and node counts change? Print the first node of the outer contour in both masters and compare. Keep your answer in mind: chapter 58 depends on it.
+1. Add a line to `anatomy.py` that prints where each contour starts: the `x` and `y` of its first node. `nodes[0]` gets you the node. On the `i`, which contour comes first, the stem or the dot?
+1. Switch the Glyph window to the Bold master and run `anatomy.py` on the `o` again. The first line should now say `layer Bold`. Do the contour and node counts change? Print the first node of the outer contour in both masters and compare. Keep your answer in mind: chapter 58 depends on it.
 
 ## Next
 

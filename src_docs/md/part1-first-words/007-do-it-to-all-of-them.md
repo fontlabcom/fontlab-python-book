@@ -227,7 +227,7 @@ Yes, `len(font)` gives you 205 without the trouble. But this version can do some
 Try the mistake that everybody makes once. Push the `print` line in by four spaces and run it. You get 205 lines, counting up from 1. Nothing's broken. The line moved inside the loop, so it runs every time around. Pull it back out.
 
 ??? info "Going deeper: the font itself as a list"
-    You can count a font with `len(font)` and pick from it with `font[0]`, so you might expect `for glyph in font:` to work as well. It may; I haven't tried it. Use `font.glyphs` in a loop. It's the form the tools in the bag use themselves, and it says what you mean.
+You can count a font with `len(font)` and pick from it with `font[0]`, so you might expect `for glyph in font:` to work as well. It may; I haven't tried it. Use `font.glyphs` in a loop. It's the form the tools in the bag use themselves, and it says what you mean.
 
 ## What you learned
 
@@ -236,14 +236,15 @@ A `for` loop takes the things in a list one at a time, puts each in a box you na
 ## Try it yourself
 
 1. Change `list_names.py` so that each line shows the glyph's width first and its name second.
-2. A piece of text is a row of characters, so a loop can walk through it. Run this, then put a glyph name from Plum in place of `"Plum"`:
 
-    ```python
-    for letter in "Plum":
-        print(letter)
-    ```
+1. A piece of text is a row of characters, so a loop can walk through it. Run this, then put a glyph name from Plum in place of `"Plum"`:
 
-3. Before the loop in step 6, make a second box called `total` and set it to 0. Inside the loop, add each glyph's width to it. After the loop, print it. You've measured how wide a line would be if somebody typed every glyph in the font once. With the Regular master showing, `Plum-practice` gives 102107.0.
+   ```python
+   for letter in "Plum":
+       print(letter)
+   ```
+
+1. Before the loop in step 6, make a second box called `total` and set it to 0. Inside the loop, add each glyph's width to it. After the loop, print it. You've measured how wide a line would be if somebody typed every glyph in the font once. With the Regular master showing, `Plum-practice` gives 102107.0.
 
 ## Next
 

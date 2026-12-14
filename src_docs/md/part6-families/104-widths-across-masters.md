@@ -302,8 +302,8 @@ A dictionary of dictionaries holds a table with two directions, and `table[glyph
 ## Try it yourself
 
 1. Add the ten `.numr` and ten `.dnom` glyphs from chapter 92 as a second group and report it separately. What do you expect of glyphs made empty by chapter 40's script?
-2. Write `by_master(table)` that returns the same numbers with the master as the outer key. Check one number both ways.
-3. For every glyph in the font, count how many have the same width in Regular and Bold. On shipped Plum it was all 205. Chapter 68 changed that in your font: by how many?
+1. Write `by_master(table)` that returns the same numbers with the master as the outer key. Check one number both ways.
+1. For every glyph in the font, count how many have the same width in Regular and Bold. On shipped Plum it was all 205. Chapter 68 changed that in your font: by how many?
 
 ## Next
 

@@ -372,8 +372,8 @@ A dictionary can be a lookup table with numbers for keys, and `get` with a secon
 ## Try it yourself
 
 1. Add your own names on top of the borrowed table. Write `MINE = {0x1E82: "Wacute", 0x1E84: "Wdieresis"}` and make `name_for` ask `MINE` first, then `BY_CODE`, then fall back to the `uni` name. Run Step 4's test with it. How many are "not in the table" now?
-2. Make the dry run say where each new name came from. Add a fourth column that reads `table` or `uni`. You can tell which it is without changing `name_for`: ask `BY_CODE` whether it has the code.
-3. Code points above `U+FFFF` don't fit in four hex digits, and the rule for them is a single `u` followed by five or six digits, as in `u1F600`. Change `name_for` so that it writes those names for codes of 0x10000 and more. Test it in the Scripting panel on 0x1F600 and on 0x3A9 without touching a font.
+1. Make the dry run say where each new name came from. Add a fourth column that reads `table` or `uni`. You can tell which it is without changing `name_for`: ask `BY_CODE` whether it has the code.
+1. Code points above `U+FFFF` don't fit in four hex digits, and the rule for them is a single `u` followed by five or six digits, as in `u1F600`. Change `name_for` so that it writes those names for codes of 0x10000 and more. Test it in the Scripting panel on 0x1F600 and on 0x3A9 without touching a font.
 
 ## Next
 

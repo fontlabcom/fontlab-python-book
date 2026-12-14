@@ -258,7 +258,7 @@ That one has to wait. The script reads one set of widths, and asking for another
 Then she takes Oskar's sheet and draws a line through number 3. Three of eleven.
 
 ??? info "Going deeper: a column for a value that might be missing"
-    You might want a third column with the Unicode number: `{glyph.unicode:>6}`. It stops at the first row with `TypeError: unsupported format string passed to NoneType.__format__`. The `.notdef` glyph has no Unicode value, so `glyph.unicode` is `None`, and `None` doesn't know what to do with a note about room. You need a way to say "if there's a number, show it, otherwise show something else". That's `else`, and it's in the next chapter.
+You might want a third column with the Unicode number: `{glyph.unicode:>6}`. It stops at the first row with `TypeError: unsupported format string passed to NoneType.__format__`. The `.notdef` glyph has no Unicode value, so `glyph.unicode` is `None`, and `None` doesn't know what to do with a note about room. You need a way to say "if there's a number, show it, otherwise show something else". That's `else`, and it's in the next chapter.
 
 ## What you learned
 
@@ -267,8 +267,8 @@ An f-string is a string with an `f` in front, in which every pair of curly brace
 ## Try it yourself
 
 1. Add a third column to `width_report.py` that shows each width in points at 12 pt, with one decimal, in eight characters of room. The row for `H` should end in `8.1`. Give the header a third word.
-2. Print the table sorted by name. Collect the names in a list first, then loop over `sorted(names)`.
-3. Print the table only for glyphs wider than 800. You should get 11 rows, from `AE` at 852 to `at` at 848.
+1. Print the table sorted by name. Collect the names in a list first, then loop over `sorted(names)`.
+1. Print the table only for glyphs wider than 800. You should get 11 rows, from `AE` at 852 to `at` at 848.
 
 ## Next
 

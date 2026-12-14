@@ -8,7 +8,10 @@ from pathlib import Path
 import re
 import unittest
 
-CHAPTER = Path(__file__).resolve().parents[1] / "src_docs/md/24-keep-values-separate-from-handles.md"
+CHAPTER = (
+    Path(__file__).resolve().parents[1]
+    / "src_docs/md/24-keep-values-separate-from-handles.md"
+)
 
 
 class OwnershipTests(unittest.TestCase):
@@ -28,7 +31,9 @@ class OwnershipTests(unittest.TestCase):
     def test_output_matches_without_native_or_file_calls(self) -> None:
         self.assertEqual(self.output, self.expected)
         tree = ast.parse(self.code)
-        self.assertFalse(any(isinstance(n, (ast.Import, ast.ImportFrom)) for n in ast.walk(tree)))
+        self.assertFalse(
+            any(isinstance(n, (ast.Import, ast.ImportFrom)) for n in ast.walk(tree))
+        )
         for call in (n for n in ast.walk(tree) if isinstance(n, ast.Call)):
             if isinstance(call.func, ast.Name):
                 self.assertIn(call.func.id, {"record_values", "tuple", "print", "len"})
@@ -44,12 +49,16 @@ class OwnershipTests(unittest.TestCase):
         self.assertEqual(len(shallow["points"]), 3)
 
     def test_record_retains_values_after_source_changes(self) -> None:
-        self.assertEqual(self.namespace["record"], ("orchard-1", "A", 600, ((0, 0), (10, 20))))
+        self.assertEqual(
+            self.namespace["record"], ("orchard-1", "A", 600, ((0, 0), (10, 20)))
+        )
 
     def test_rebinding_source_does_not_retarget_alias(self) -> None:
         current, alias = self.namespace["source"], self.namespace["alias"]
         self.assertIsNot(current, alias)
-        self.assertEqual((current["font_id"], alias["font_id"]), ("orchard-2", "orchard-1"))
+        self.assertEqual(
+            (current["font_id"], alias["font_id"]), ("orchard-2", "orchard-1")
+        )
         self.assertEqual(alias["width"], 620)
 
     def test_recording_empty_points_leaves_input_unchanged(self) -> None:
@@ -60,7 +69,9 @@ class OwnershipTests(unittest.TestCase):
         self.assertEqual(points, [])
         self.assertEqual(source["width"], 250)
 
-    def test_different_source_identity_is_retained_with_equal_measurements(self) -> None:
+    def test_different_source_identity_is_retained_with_equal_measurements(
+        self,
+    ) -> None:
         first = {"font_id": "one", "glyph": "A", "width": 600, "points": [(0, 0)]}
         second = first.copy()
         second["font_id"] = "two"

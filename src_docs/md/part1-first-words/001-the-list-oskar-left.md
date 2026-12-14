@@ -51,8 +51,8 @@ GG Plum has 205 glyphs and three weights: Light, Regular and Bold. That's small 
 To get it:
 
 1. Go to [GetGo Fonts](https://fontlabcom.github.io/getgo-fonts/) and download the collection for FontLab. It arrives as one ZIP file.
-2. Unpack the ZIP. Inside, open the `cc0` folder, then the `plum` folder.
-3. You'll find a file called `plum-var.vfj`. That's the one we want. A `.vfj` file is a font in one of FontLab's own formats, with everything still editable.
+1. Unpack the ZIP. Inside, open the `cc0` folder, then the `plum` folder.
+1. You'll find a file called `plum-var.vfj`. That's the one we want. A `.vfj` file is a font in one of FontLab's own formats, with everything still editable.
 
 ## Open it and look around
 
@@ -167,8 +167,8 @@ You can now say what a script is, open a font in FontLab and name what you see: 
 ## Try it yourself
 
 1. In the Font window of `Plum-practice`, open `o` in the Glyph window, then `d`. Compare the gap between the drawing and the vertical line on the left side. Does it look the same in both? Now compare the gaps on the right. Should those match? Hold on to your answers. In Part 4 a script will give you the numbers.
-2. Count the glyphs in the font by hand, or try to. Stop when you get bored and write down how far you got. Chapter 4 does it in a few lines.
-3. Write your own list. Think of three jobs from your own work that fit the sentence "for every one of these, check this, then do that." Keep the list near your desk. By the end of Part 2 you'll be able to script at least one of them.
+1. Count the glyphs in the font by hand, or try to. Stop when you get bored and write down how far you got. Chapter 4 does it in a few lines.
+1. Write your own list. Think of three jobs from your own work that fit the sentence "for every one of these, check this, then do that." Keep the list near your desk. By the end of Part 2 you'll be able to script at least one of them.
 
 ## Next
 

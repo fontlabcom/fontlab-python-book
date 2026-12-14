@@ -301,8 +301,8 @@ Every glyph has an advance width and two sidebearings in each master, and `getLS
 ## Try it yourself
 
 1. Run the script on `nun` and on `mum`. Before you look, work out the Bold gaps for `mum` by hand from the table in step 6. Which of the two words is more even in the Bold, and which letter makes the difference?
-2. Run it on `noon`. In the Regular the gaps are 104, 76 and 108. Is the middle gap a fault? Set the word in the Regular, look at it, and decide. Then write one sentence on why a script that tried to make all gaps equal would spoil the font.
-3. Add a column to `letter_lines`: the width of the black part, which is the advance width minus both sidebearings. For the Bold `m` it should be 718. Then compare with the Regular `m`. How many units did the black grow by, and how much of that came out of the right sidebearing?
+1. Run it on `noon`. In the Regular the gaps are 104, 76 and 108. Is the middle gap a fault? Set the word in the Regular, look at it, and decide. Then write one sentence on why a script that tried to make all gaps equal would spoil the font.
+1. Add a column to `letter_lines`: the width of the black part, which is the advance width minus both sidebearings. For the Bold `m` it should be 718. Then compare with the Regular `m`. How many units did the black grow by, and how much of that came out of the right sidebearing?
 
 ## Next
 

@@ -55,8 +55,8 @@ When a script says `import spacing_tools`, Python searches its folders for `spac
 A string on a line of its own at the top of a file is a **docstring**. Python keeps it as the module's description and does nothing else with it. So the move is small:
 
 1. Make a folder `spacing_tools` inside `spacing-tools`.
-2. Save that one line in it as `__init__.py`.
-3. Copy `shift_tool.py` and `suffix_picker.py` in beside it.
+1. Save that one line in it as `__init__.py`.
+1. Copy `shift_tool.py` and `suffix_picker.py` in beside it.
 
 The two modules now live inside the package, and a module inside a package is reached through it:
 
@@ -288,8 +288,8 @@ A package is a folder with an `__init__.py` in it, and Python imports it by the 
 ## Try it yourself
 
 1. Add `live_panel.py` from chapter 128 to the package and give it a launcher. The check should show three menu lines.
-2. Make `check` complain when a launcher imports a module that isn't in the package. Reading the launcher's second line and looking for the word after `import` is enough for launchers shaped like yours.
-3. Add a file `README.txt` to the folder with the three-line note in it, and make `check` report a problem when it's missing. Rita's colleagues will open the folder without the email.
+1. Make `check` complain when a launcher imports a module that isn't in the package. Reading the launcher's second line and looking for the word after `import` is enough for launchers shaped like yours.
+1. Add a file `README.txt` to the folder with the three-line note in it, and make `check` report a problem when it's missing. Rita's colleagues will open the folder without the email.
 
 ## Next
 

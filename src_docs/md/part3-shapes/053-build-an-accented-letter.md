@@ -349,8 +349,8 @@ A new accented letter is a description before it's a glyph: a name, a width for 
 ## Try it yourself
 
 1. Build the capital. Set `BASE = "N"`, `MODEL = "O"` and `CHARACTER = "Ń"`, and predict the last number in each line before you run it. Where does that number come from? You met it yesterday.
-2. Build `sacute` with `o` as the model, and look at it in all three weights. The Light gets a shift of −40. Does the acute look right over a letter as narrow as `s`, or has the model been stretched too far? Write down what you'd change by hand. Chapter 54 comes back to this.
-3. Set `MARK = "caron"` and run the script. Read the sentence it prints. Then take away the loop over `needed`, run it again, and read what Python says in its place. Which message would you rather get from a colleague's script?
+1. Build `sacute` with `o` as the model, and look at it in all three weights. The Light gets a shift of −40. Does the acute look right over a letter as narrow as `s`, or has the model been stretched too far? Write down what you'd change by hand. Chapter 54 comes back to this.
+1. Set `MARK = "caron"` and run the script. Read the sentence it prints. Then take away the loop over `needed`, run it again, and read what Python says in its place. Which message would you rather get from a colleague's script?
 
 ## Next
 

@@ -266,8 +266,8 @@ The script was looking for pairs to delete and found four that want to be bigger
 ## Try it yourself
 
 1. Set `DRY_RUN = True` again and `THRESHOLD = 12`. The plan should find sixteen small pairs. How many may go now, and which two are new on the drop list? Don't remove them: put the threshold back to 10 when you've looked.
-2. Change `is_small` so that a missing value doesn't count as small. Which of the four pairs would still be dropped? Is that a better rule or a worse one for a font with three masters?
-3. Write the four orders for Mira's note, with −20 as a first guess for each, and put them into `EDITS` in `set_pair.py`. Read the plan, and don't click Yes: the values want her eye first.
+1. Change `is_small` so that a missing value doesn't count as small. Which of the four pairs would still be dropped? Is that a better rule or a worse one for a font with three masters?
+1. Write the four orders for Mira's note, with −20 as a first guess for each, and put them into `EDITS` in `set_pair.py`. Read the plan, and don't click Yes: the values want her eye first.
 
 ## Next
 

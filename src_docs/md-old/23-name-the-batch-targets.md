@@ -12,13 +12,13 @@ This chapter builds a proposal that answers the target questions before executio
 
 The word *filter* can describe different operations:
 
-| Kind | What to establish |
-| --- | --- |
-| Font-window filter | Which glyphs appear in the view; hiding a glyph does not delete it |
-| Selection command | Which existing glyphs become targets; a visible empty cell is not necessarily an existing glyph |
-| Live outline filter | Which construction derives geometry from editable inputs, and which references share those inputs |
-| Plugin Filter | What its Apply implementation writes, and which selection it reads |
-| External batch recipe | Which source files it opens and which output files it creates |
+| Kind                  | What to establish                                                                                 |
+| --------------------- | ------------------------------------------------------------------------------------------------- |
+| Font-window filter    | Which glyphs appear in the view; hiding a glyph does not delete it                                |
+| Selection command     | Which existing glyphs become targets; a visible empty cell is not necessarily an existing glyph   |
+| Live outline filter   | Which construction derives geometry from editable inputs, and which references share those inputs |
+| Plugin Filter         | What its Apply implementation writes, and which selection it reads                                |
+| External batch recipe | Which source files it opens and which output files it creates                                     |
 
 For example, the current Glyph Name Filter launcher distinguishes changing the displayed name prefix from selecting rows. Its existence does not turn every visible row into an editing target. The App plugin host, in contrast, can apply outline changes. Inspect the operation behind a label. [Glyph Name Filter source](https://github.com/fontlabcom/fontlab-python-examples/blob/341a665200ce9f1f911d2782b1fdfeb817d02925/Scripts/Models/Glyph%20Name%20Filter.py); [plugin Apply host](https://github.com/fontlabcom/fontlab-fontlabapp/blob/8ee58adef7658fb1949d531c7c5315cdc5ddea6a/src/fontlabapp/plugins/filters/host.py).
 
@@ -118,12 +118,12 @@ Native actions can also traverse shared constructions and update dependent data.
 
 Consider this fictional record after an attempted batch:
 
-| Target | Recorded outcome | What is established |
-| --- | --- | --- |
-| A / Regular | Completed; coordinates compared | That particular comparison passed |
-| A / Bold | Failed after write began | Some changes may remain |
-| V / Regular | Not started | The record explicitly says execution did not start |
-| X / Regular | No result received | The outcome is unknown |
+| Target      | Recorded outcome                | What is established                                |
+| ----------- | ------------------------------- | -------------------------------------------------- |
+| A / Regular | Completed; coordinates compared | That particular comparison passed                  |
+| A / Bold    | Failed after write began        | Some changes may remain                            |
+| V / Regular | Not started                     | The record explicitly says execution did not start |
+| X / Regular | No result received              | The outcome is unknown                             |
 
 **A missing result is not evidence that no work happened.** Do not automatically turn the last row into “not started” or retry it. Repeating a shift or scale can compound a change that already occurred. A completed comparison also says nothing by itself about saved data, exported fonts or other unchecked properties.
 

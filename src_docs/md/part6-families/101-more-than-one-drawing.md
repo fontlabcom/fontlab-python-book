@@ -236,8 +236,8 @@ A font's masters are names, read from `package.masters` or in weight order from 
 ## Try it yourself
 
 1. Print a table of advance widths: one row for each of `a`, `n`, `H`, `zero`, one column per master. Use `masters_model.widths(fl_glyph, masters)`, which returns pairs of master and width.
-2. Go back to one script from Part 3 that starts with `MASTERS = [...]` and replace the typed list with the font's. What has to come first?
-3. Add a third inner question: in how many glyphs is one master's layer empty while another's isn't? Chapter 96's bounding box is one way to tell.
+1. Go back to one script from Part 3 that starts with `MASTERS = [...]` and replace the typed list with the font's. What has to come first?
+1. Add a third inner question: in how many glyphs is one master's layer empty while another's isn't? Chapter 96's bounding box is one way to tell.
 
 ## Next
 

@@ -14,13 +14,13 @@ A **protocol** is a set of expected calls. In the fontTools segment pen protocol
 
 For a simple contour, these calls have distinct jobs:
 
-| Call | Meaning in the segment protocol |
-| --- | --- |
-| `moveTo((x, y))` | Start a contour at this position. |
-| `lineTo((x, y))` | Add a straight segment to this position. |
-| `curveTo(...)` | Describe cubic curve controls and an endpoint. |
-| `closePath()` | Close the contour. |
-| `endPath()` | End an open contour. |
+| Call             | Meaning in the segment protocol                |
+| ---------------- | ---------------------------------------------- |
+| `moveTo((x, y))` | Start a contour at this position.              |
+| `lineTo((x, y))` | Add a straight segment to this position.       |
+| `curveTo(...)`   | Describe cubic curve controls and an endpoint. |
+| `closePath()`    | Close the contour.                             |
+| `endPath()`      | End an open contour.                           |
 
 Closing a contour is different from closing a pen session or saving a document. The protocol describes drawing operations; it does not define a universal commit or Undo mechanism.
 
@@ -104,13 +104,13 @@ The inspected **Pens** package implements selected fontTools-compatible operatio
 
 The following table describes the inspected source, not tested behavior in your installed FontLab:
 
-| Adapter | Destination | When the inspected code writes |
-| --- | --- | --- |
-| Pens `fontlab_pens.fontlab.FlPointPen` | An explicit `flLayer` or `flShape` element. | Stages contours, constructing native objects along the way; attaches them on `close()` or successful context exit. A native failure during attachment or notification can leave partial geometry. |
-| Pens `fontlab_pens.fontgate.FontGatePointPen` | An explicit `fgLayer` or `fgShape` element. | Appends each completed contour at `endPath()`. Closing the session does not roll back contours written before an exception. |
-| Fontport `fontlab_fontport.pens.FontGatePointPen` | An `fgGlyph`, resolved through its working layer and first element. | Writes completed contours through its adapter and stores components at glyph level. This is a different class from the layer/element pen above. |
-| Glyport's `LayerPen`, returned by layer `getPen()` or `getPointPen()` | The layer's draft or live collection route. | Appends completed contours and components. Finishing the session balances its live history scope; it does not undo earlier appends. |
-| Native `fontgate.fgPen` | A glyph's work shape. | Its inspected closing path appends the contour and marks FontGate data modified. It is not Pens' `FontGatePen`. |
+| Adapter                                                               | Destination                                                         | When the inspected code writes                                                                                                                                                                    |
+| --------------------------------------------------------------------- | ------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Pens `fontlab_pens.fontlab.FlPointPen`                                | An explicit `flLayer` or `flShape` element.                         | Stages contours, constructing native objects along the way; attaches them on `close()` or successful context exit. A native failure during attachment or notification can leave partial geometry. |
+| Pens `fontlab_pens.fontgate.FontGatePointPen`                         | An explicit `fgLayer` or `fgShape` element.                         | Appends each completed contour at `endPath()`. Closing the session does not roll back contours written before an exception.                                                                       |
+| Fontport `fontlab_fontport.pens.FontGatePointPen`                     | An `fgGlyph`, resolved through its working layer and first element. | Writes completed contours through its adapter and stores components at glyph level. This is a different class from the layer/element pen above.                                                   |
+| Glyport's `LayerPen`, returned by layer `getPen()` or `getPointPen()` | The layer's draft or live collection route.                         | Appends completed contours and components. Finishing the session balances its live history scope; it does not undo earlier appends.                                                               |
+| Native `fontgate.fgPen`                                               | A glyph's work shape.                                               | Its inspected closing path appends the contour and marks FontGate data modified. It is not Pens' `FontGatePen`.                                                                                   |
 
 In a `with` statement, a **context manager** performs setup and cleanup around a block of code. What cleanup does is defined by that object. The presence of `with`, `close` or a history group does not establish an all-or-nothing change. [Python reference: The with statement](https://docs.python.org/3.11/reference/compound_stmts.html#the-with-statement).
 

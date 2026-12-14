@@ -306,8 +306,8 @@ An anchor is a named point in a layer, and `anchors.anchor_points(layer)` gives 
 ## Try it yourself
 
 1. Yesterday's first exercise built `Nacute` with `O` as the model. Ask the anchors for `N` and the acute in all three masters. In which master does the model disagree most, and by how many units? Is it the same master as for the lowercase?
-2. The Czech `ů` is a `u` with a ring, and Plum has both. Call `possible_shifts` for `u` and `ring` in the Regular, and you get one answer, so the letter can be built. Now call it for `u` and `acute`. You get two. Print the anchors of `u`, find the peg that makes the second one, and say what you think the designer wanted it for.
-3. Change the script so that it also counts built glyphs whose base has anchors while the glyph itself has none. A new glyph such as `nacute` starts with no anchors of its own. Why might an accented letter want pegs of its own? Think of a letter that carries two accents, one on top of the other.
+1. The Czech `ů` is a `u` with a ring, and Plum has both. Call `possible_shifts` for `u` and `ring` in the Regular, and you get one answer, so the letter can be built. Now call it for `u` and `acute`. You get two. Print the anchors of `u`, find the peg that makes the second one, and say what you think the designer wanted it for.
+1. Change the script so that it also counts built glyphs whose base has anchors while the glyph itself has none. A new glyph such as `nacute` starts with no anchors of its own. Why might an accented letter want pegs of its own? Think of a letter that carries two accents, one on top of the other.
 
 ## Next
 

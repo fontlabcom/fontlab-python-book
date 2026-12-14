@@ -270,8 +270,8 @@ Data that changes, or that other people look after, belongs in a file and not in
 ## Try it yourself
 
 1. Add a line for Welsh: `ÂÊÎÔÛŴŶ âêîôûŵŷ`. Run the report. Then add the grave and dieresis letters you can find in Plum from chapter 82's "eight not in the table" and see whether the count of characters goes up while the font stays complete.
-2. Give the report a second kind of line: a font that lacks more than four letters of a language probably never meant to support it. Print `not attempted` for those, and the full list only for the near misses. Which of the six languages change their line?
-3. Turn the question round. For one language, print what the font has that neither `BASIC` nor that language's extras need, as chapter 25 did with `have - need`. Most of it will be figures and punctuation. Use `c.isalpha()` in a comprehension to keep only the letters. It's a method every string has, and it answers `True` when the string is made of letters and nothing else. What's left tells you which other languages Sora Sagano had in mind.
+1. Give the report a second kind of line: a font that lacks more than four letters of a language probably never meant to support it. Print `not attempted` for those, and the full list only for the near misses. Which of the six languages change their line?
+1. Turn the question round. For one language, print what the font has that neither `BASIC` nor that language's extras need, as chapter 25 did with `have - need`. Most of it will be figures and punctuation. Use `c.isalpha()` in a comprehension to keep only the letters. It's a method every string has, and it answers `True` when the string is made of letters and nothing else. What's left tells you which other languages Sora Sagano had in mind.
 
 ## Next
 

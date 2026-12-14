@@ -341,8 +341,8 @@ Anchors are written from a description: rows of glyph, layer and a list of edits
 ## Try it yourself
 
 1. Change `MASTER` in `list_anchors.py` to `"Bold"` and run it. How far apart are the glyph and the anchors for `icircumflex`? Open the glyph and look at the gap the number describes.
-2. Which one-letter glyphs have no `top` anchor? Write a loop over `font.glyphs` that prints every name of length 1 whose Regular anchors lack `top`. I get 21. Then look at the Czech and Polish lists from chapter 25. Does either language need an accent above any of the 21?
-3. An edit can take an anchor away: `("remove", "top", None)`. Write a short script that removes `top` from the Regular `dotlessi`, run it, and then run `add_top_anchors.py` again. Did you end up where you were? Compare that with choosing **Edit > Undo** twice. Which would you rather explain to a colleague?
+1. Which one-letter glyphs have no `top` anchor? Write a loop over `font.glyphs` that prints every name of length 1 whose Regular anchors lack `top`. I get 21. Then look at the Czech and Polish lists from chapter 25. Does either language need an accent above any of the 21?
+1. An edit can take an anchor away: `("remove", "top", None)`. Write a short script that removes `top` from the Regular `dotlessi`, run it, and then run `add_top_anchors.py` again. Did you end up where you were? Compare that with choosing **Edit > Undo** twice. Which would you rather explain to a colleague?
 
 ## Next
 

@@ -263,7 +263,7 @@ NameError: name 'report' is not defined. Did you mean: 'repr'?
 It's the complaint from chapter 3: Python doesn't know the name yet. So the custom is imports first, then the functions, then the work.
 
 ??? info "Going deeper: boxes inside a function"
-    A box you make inside a function lives only while the function runs. If `is_empty` made a box called `rich`, the rest of the script couldn't see it: asking for `rich` afterwards gives a `NameError`. That's a feature. It means two functions can each have a box called `name` or `count` without disturbing each other, and that you can read a function without wondering what the rest of the script does to its boxes. The slots are the way in, and `return` is the way out.
+A box you make inside a function lives only while the function runs. If `is_empty` made a box called `rich`, the rest of the script couldn't see it: asking for `rich` afterwards gives a `NameError`. That's a feature. It means two functions can each have a box called `name` or `count` without disturbing each other, and that you can read a function without wondering what the rest of the script does to its boxes. The slots are the way in, and `return` is the way out.
 
 ## What you learned
 
@@ -272,8 +272,8 @@ It's the complaint from chapter 3: Python doesn't know the name yet. So the cust
 ## Try it yourself
 
 1. Write `has_unicode(glyph)` that returns `True` when the glyph has a Unicode value. Use it in the loop, with `not` from chapter 13, to fill the `no_unicode` list.
-2. Add a fourth list to `three_lists.py`: glyphs wider than 800 units. You need one new list, one new `if` and one new `report` line. The count should be 11.
-3. Change `report` so that it prints the names on one line, separated by spaces, when there are fewer than six of them, and one per line otherwise. Only the function changes. Start with an empty string and add each name to it. Check that all four lists follow.
+1. Add a fourth list to `three_lists.py`: glyphs wider than 800 units. You need one new list, one new `if` and one new `report` line. The count should be 11.
+1. Change `report` so that it prints the names on one line, separated by spaces, when there are fewer than six of them, and one per line otherwise. Only the function changes. Start with an empty string and add each name to it. Check that all four lists follow.
 
 ## Next
 

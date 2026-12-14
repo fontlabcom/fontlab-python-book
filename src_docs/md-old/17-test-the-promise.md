@@ -110,14 +110,14 @@ Testing a native runner also differs from running it natively. Glyport's verifie
 
 Keep the evidence surfaces explicit:
 
-| Check | What it can establish |
-| --- | --- |
-| Pure function test | Results for the supplied data and cases |
-| Adapter test with doubles | Behavior against the modeled host contract |
-| External installed-package test | That artifact's behavior in that interpreter |
-| Native UI test | Observed behavior in the identified application/build and document state |
-| Save, close and reopen | What the reopened artifact actually retains |
-| Export and target-application test | Behavior of the identified delivered font |
+| Check                              | What it can establish                                                    |
+| ---------------------------------- | ------------------------------------------------------------------------ |
+| Pure function test                 | Results for the supplied data and cases                                  |
+| Adapter test with doubles          | Behavior against the modeled host contract                               |
+| External installed-package test    | That artifact's behavior in that interpreter                             |
+| Native UI test                     | Observed behavior in the identified application/build and document state |
+| Save, close and reopen             | What the reopened artifact actually retains                              |
+| Export and target-application test | Behavior of the identified delivered font                                |
 
 A passing row cannot stand in for the rows below it. A well-formed report or a filename containing `native` cannot supply missing observations.
 
@@ -128,10 +128,10 @@ A **native fixture** is an owned disposable source with known starting data, ope
 For a future native edit, distinguish these observations:
 
 1. The intended value changes in the open model, and relevant UI views reflect it.
-2. The document's modified or **dirty state** agrees with the operation. That indicator records unsaved-change state; it does not prove the saved file contains the edit.
-3. Actual Undo restores the baseline and Redo restores the intended result, including relevant surrounding font data.
-4. Saving, closing and reopening preserves the result. Use fresh handles after reopening; cached wrappers can refer to closed native objects.
-5. Exported output retains the intended data and works in the target application, if export is part of the script's purpose.
+1. The document's modified or **dirty state** agrees with the operation. That indicator records unsaved-change state; it does not prove the saved file contains the edit.
+1. Actual Undo restores the baseline and Redo restores the intended result, including relevant surrounding font data.
+1. Saving, closing and reopening preserves the result. Use fresh handles after reopening; cached wrappers can refer to closed native objects.
+1. Exported output retains the intended data and works in the target application, if export is part of the script's purpose.
 
 Fontport's native driver source separates readback, Undo, Redo and reopened readback into distinct phases. Its lifecycle driver separately checks stale handles after closure. These are examples of checks to design, not evidence that the drivers passed here or that every listed field remains writable. [Metadata phases](https://github.com/fontlabcom/fontlab-fontport/blob/main/tests/native_drivers/info_steps.py); [lifecycle phases](https://github.com/fontlabcom/fontlab-fontport/blob/main/tests/native_drivers/round10_lifecycle_steps.py).
 

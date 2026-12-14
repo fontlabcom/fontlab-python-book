@@ -36,10 +36,10 @@ Add Mira's new lines to the end of `accents.txt`, mistakes and all. Leave an emp
 Before you write the code, write the list of troubles. I count five.
 
 1. The line doesn't have four words.
-2. The base isn't in the font.
-3. The accent isn't in the font.
-4. Both are there, and the base has no peg that fits a loop of the accent.
-5. The glyph is in the font already, and it isn't one base with one accent.
+1. The base isn't in the font.
+1. The accent isn't in the font.
+1. Both are there, and the base has no peg that fits a loop of the accent.
+1. The glyph is in the font already, and it isn't one base with one accent.
 
 Yesterday's script crashed on the first, kept quiet on the next three, and would have crashed on the fifth if a recipe had hit it.
 
@@ -447,8 +447,8 @@ When one item in a batch is in trouble, record it as a tuple of a line number an
 ## Try it yourself
 
 1. Fix the three lines. Correct `rr`. Put a `#` in front of the `ľ` line and write after it what's missing. Change the base in the `ĩ` line to `dotlessi`. Run the script. If you said yes to the `Racute` above, I get two glyphs to build, with shifts of -153, -139 and -124 for the `itilde`, and 20 recipes that need a look.
-2. Add the recipe `Ø Oslash O acute`, which is nonsense, since the `Ø` is a drawn letter that Plum has. Which of the five troubles does the script report, and from which function does the answer come? Remove the line afterwards.
-3. Mira wants to mail the list to Oskar. Add a step at the end of `report` that asks where to save with `choose_save_file` from chapter 39, and writes the same lines into it, as chapter 26 wrote the glyph list. Keep the printing as well.
+1. Add the recipe `Ø Oslash O acute`, which is nonsense, since the `Ø` is a drawn letter that Plum has. Which of the five troubles does the script report, and from which function does the answer come? Remove the line afterwards.
+1. Mira wants to mail the list to Oskar. Add a step at the end of `report` that asks where to save with `choose_save_file` from chapter 39, and writes the same lines into it, as chapter 26 wrote the glyph list. Keep the printing as well.
 
 ## Next
 

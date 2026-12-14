@@ -327,8 +327,8 @@ A kerning class is a named list of glyphs that kern alike in one place of a pair
 ## Try it yourself
 
 1. Read the classes of the Light and the Bold into two more dictionaries and compare each with the Regular's using `==`. Two dictionaries are equal when they have the same keys with equal values. You should get `True` twice. What would it mean for an interpolated weight if one master's `R_eacute` had five members and another's four?
-2. Use `class_of(classes, "left")` and `class_of(classes, "right")` to print, for one glyph name you type into the script, its class when first and its class when second. Try `Oslash`, `oslash`, `T` and `ecaron`.
-3. `class_of` writes `found[glyph] = name` without looking. If a glyph were in two classes for the same place, the later one would win and you'd never know. Add a test that prints a warning when `glyph` is already in `found`. On Plum it stays silent. Why is this the mistake of chapter 63 again?
+1. Use `class_of(classes, "left")` and `class_of(classes, "right")` to print, for one glyph name you type into the script, its class when first and its class when second. Try `Oslash`, `oslash`, `T` and `ecaron`.
+1. `class_of` writes `found[glyph] = name` without looking. If a glyph were in two classes for the same place, the later one would win and you'd never know. Add a test that prints a warning when `glyph` is already in `found`. On Plum it stays silent. Why is this the mistake of chapter 63 again?
 
 ## Next
 

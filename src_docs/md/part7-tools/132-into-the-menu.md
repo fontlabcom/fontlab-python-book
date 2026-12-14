@@ -190,8 +190,8 @@ The Scripts folder is for files you start, and the module folder is for files ot
 ## Try it yourself
 
 1. Give the Suffix Picker from chapter 125 the same treatment: a module with an `open_tool` function and a guard, a launcher named for the job, and a second line in the Halfmoon menu with its own key.
-2. The live panel from chapter 128 has a `main` function and no window key. Decide what its `open_tool` should be, and add it to the menu without a shortcut. What does the menu script have to import?
-3. Add a third line to the Halfmoon menu, `Remove This Menu`, whose function closes the menu. You'll need a small function of your own that calls `menus.close()`, and you'll need to think about where `menus` has to be for that function to see it.
+1. The live panel from chapter 128 has a `main` function and no window key. Decide what its `open_tool` should be, and add it to the menu without a shortcut. What does the menu script have to import?
+1. Add a third line to the Halfmoon menu, `Remove This Menu`, whose function closes the menu. You'll need a small function of your own that calls `menus.close()`, and you'll need to think about where `menus` has to be for that function to see it.
 
 ## Next
 

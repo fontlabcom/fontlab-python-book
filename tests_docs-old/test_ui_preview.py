@@ -29,7 +29,10 @@ class UIPreviewTests(unittest.TestCase):
     def test_exact_sample_matches_expected_output_without_gui_imports(self) -> None:
         self.assertEqual(self.output, self.expected)
         self.assertFalse(
-            any(isinstance(node, (ast.Import, ast.ImportFrom)) for node in ast.walk(ast.parse(self.code)))
+            any(
+                isinstance(node, (ast.Import, ast.ImportFrom))
+                for node in ast.walk(ast.parse(self.code))
+            )
         )
         self.assertEqual(self.namespace["sample_text"], " A  A.alt\nspace smile ")
 
@@ -37,7 +40,8 @@ class UIPreviewTests(unittest.TestCase):
         for text in ("", " ", "\t\n\r "):
             with self.subTest(text=text):
                 self.assertEqual(
-                    self.namespace["preview_text"](text), "Enter at least one glyph name."
+                    self.namespace["preview_text"](text),
+                    "Enter at least one glyph name.",
                 )
 
     def test_short_and_exact_limit_inputs_do_not_claim_hidden_names(self) -> None:
@@ -57,7 +61,9 @@ class UIPreviewTests(unittest.TestCase):
         )
         self.assertEqual(text, before)
 
-    def test_repeated_requests_return_independent_results_without_printing(self) -> None:
+    def test_repeated_requests_return_independent_results_without_printing(
+        self,
+    ) -> None:
         output = io.StringIO()
         with contextlib.redirect_stdout(output):
             first = self.namespace["preview_text"]("A B C D")

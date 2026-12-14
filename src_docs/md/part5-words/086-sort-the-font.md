@@ -333,8 +333,8 @@ Tuples compare item by item, so a tuple key sorts by its first part and settles 
 ## Try it yourself
 
 1. Ines changes her mind: figures before letters. Change one line and run again. How many glyphs would change place now?
-2. Bring `circumflex` home. Add a dictionary `OVERRIDES = {"circumflex": "symbols"}` and have `kind_of` look there before anything else, with `.get`. The count should then read 19 symbols and no "other letters" line.
-3. Add a part to the key so that inside each kind a base glyph is followed at once by its suffixed forms, and only then by the next base: `a`, `a.alt`, `a.sc`, `aacute`. Print the keys for those four names with and without your change. Hint: `name.split(".")[0].lower()` as the second part, and think about why `a.sc` sorts before `aacute` already but `A.sc` and `Aacute` might not agree.
+1. Bring `circumflex` home. Add a dictionary `OVERRIDES = {"circumflex": "symbols"}` and have `kind_of` look there before anything else, with `.get`. The count should then read 19 symbols and no "other letters" line.
+1. Add a part to the key so that inside each kind a base glyph is followed at once by its suffixed forms, and only then by the next base: `a`, `a.alt`, `a.sc`, `aacute`. Print the keys for those four names with and without your change. Hint: `name.split(".")[0].lower()` as the second part, and think about why `a.sc` sorts before `aacute` already but `A.sc` and `Aacute` might not agree.
 
 ## Next
 

@@ -107,11 +107,11 @@ Here `-c` runs the quoted Python statements. The command should finish without p
 
 The inspected example repositories show several ways to separate an entry point from shared code. These are observations of source layouts, not proof that a particular released or installed package contains them.
 
-| Source | Entry point and shared code |
-| --- | --- |
-| `fontlab-python-examples` | `Scripts/Models/Glyph Name Filter.py` imports `launch` from `fontlab_python_lessons`. The Lessons package contains the implementation and delays its native helper imports until `launch` is called. |
-| `fontlab-python-scriptmix` | `Scripts/Font UI Lab/Detached Transform Preview.py` defines `main`, imports its Fly/App helpers inside that function and calls it under a main guard. |
-| `fontlab-python-plugmix` | `Extensions/reporters/NodeIndexes.fontlabReporter/` contains `node_indexes.py` and a `plugin.json` manifest: data identifying the plugin and its entry point. App's plugin loader reads the manifest's `node_indexes:NodeIndexes` entry to locate the `NodeIndexes` class, the Python definition of this plugin. |
+| Source                     | Entry point and shared code                                                                                                                                                                                                                                                                                      |
+| -------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `fontlab-python-examples`  | `Scripts/Models/Glyph Name Filter.py` imports `launch` from `fontlab_python_lessons`. The Lessons package contains the implementation and delays its native helper imports until `launch` is called.                                                                                                             |
+| `fontlab-python-scriptmix` | `Scripts/Font UI Lab/Detached Transform Preview.py` defines `main`, imports its Fly/App helpers inside that function and calls it under a main guard.                                                                                                                                                            |
+| `fontlab-python-plugmix`   | `Extensions/reporters/NodeIndexes.fontlabReporter/` contains `node_indexes.py` and a `plugin.json` manifest: data identifying the plugin and its entry point. App's plugin loader reads the manifest's `node_indexes:NodeIndexes` entry to locate the `NodeIndexes` class, the Python definition of this plugin. |
 
 The Examples root project configures documentation tools; its Lessons subproject defines the runtime project named `fontlab-python-lessons`. Scriptmix is a menu collection, not an importable runtime package supplied by its root project. Its menus depend on shared packages. The repository name, name used for installation and name used in an import can therefore differ. [Examples repository](https://github.com/fontlabcom/fontlab-python-examples); [Scriptmix repository](https://github.com/fontlabcom/fontlab-python-scriptmix).
 

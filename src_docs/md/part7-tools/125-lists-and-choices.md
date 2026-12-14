@@ -282,8 +282,8 @@ A widget that offers choices is filled from data, and the rule for filling is to
 ## Try it yourself
 
 1. **Look again** forgets what you'd picked and goes back to the first suffix. In `fill_choice`, read `currentText` into a variable before the `clear`. After `addItems`, if that text is in `groups`, find its place with `sorted(groups).index(text)` and hand the number to `choice.setCurrentIndex`. Pick **sc**, click **Look again**, and check it stays.
-2. Put the number of suffixes in the window's title: `Suffixes (5)`. You'll need `panel.setWindowTitle` in `fill_choice`, and an f-string.
-3. Copy `by_suffix` and the box of choices into `shift_dialog.py`, next to the names field. When a suffix is picked, write its names into the field, joined by spaces, with `names.setText`. I haven't seen `setText` on a field in FontLab; it's the same call the label has. Now Ines can pick **ss01**, read the four names, take one out by hand, and click **Shift**.
+1. Put the number of suffixes in the window's title: `Suffixes (5)`. You'll need `panel.setWindowTitle` in `fill_choice`, and an f-string.
+1. Copy `by_suffix` and the box of choices into `shift_dialog.py`, next to the names field. When a suffix is picked, write its names into the field, joined by spaces, with `names.setText`. I haven't seen `setText` on a field in FontLab; it's the same call the label has. Now Ines can pick **ss01**, read the four names, take one out by hand, and click **Shift**.
 
 ## Next
 

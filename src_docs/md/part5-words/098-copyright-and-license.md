@@ -271,8 +271,8 @@ A triple-quoted string keeps text on several lines as you typed it, including th
 ## Try it yourself
 
 1. Print the copyright line wrapped to the Output panel: put a line break after every full stop that ends a sentence. `replace` is enough here. What keeps the full stop in `1.0` from being cut?
-2. Add a check to the report: a web address should start with `https://`. You met `startswith` in chapter 9. Which of Plum's fields fails, and is that yours to change?
-3. The year in a real notice goes stale. Build the line `Copyright 2026 Halfmoon Type.` with the year taken from `date.today().year`, print it, and don't write it to the practice font.
+1. Add a check to the report: a web address should start with `https://`. You met `startswith` in chapter 9. Which of Plum's fields fails, and is that yours to change?
+1. The year in a real notice goes stale. Build the line `Copyright 2026 Halfmoon Type.` with the year taken from `date.today().year`, print it, and don't write it to the practice font.
 
 ## Next
 

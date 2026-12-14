@@ -231,14 +231,16 @@ Change `GREEN` back to 121 in `studio_marks.py`, save, and run the script again.
 The pairs come in the order the font first showed each status: `A` is green and comes before the odd `Q`, which comes before the yellow `a`.
 
 ??? info "Going deeper: lines that run only when a module is run directly"
-    A module can hold a few lines that run only when you run the file directly, and not when another script imports it. You'll see them in other people's modules, looking like this:
+A module can hold a few lines that run only when you run the file directly, and not when another script imports it. You'll see them in other people's modules, looking like this:
 
-    ```python
-    if __name__ == "__main__":
-        print(LEGEND)
-    ```
+````
+```python
+if __name__ == "__main__":
+    print(LEGEND)
+```
 
-    Python puts the name of each module in a box called `__name__`. For the file you ran, the box holds `"__main__"`. For a file that was imported, it holds the module's own name. People use those lines for a quick test of the module. You can leave them alone for now.
+Python puts the name of each module in a box called `__name__`. For the file you ran, the box holds `"__main__"`. For a file that was imported, it holds the module's own name. People use those lines for a quick test of the module. You can leave them alone for now.
+````
 
 ## Step 6: What a module of your own costs
 
@@ -290,8 +292,8 @@ A module is a Python file that other scripts borrow from with `import`. `import 
 ## Try it yourself
 
 1. Copy `names_without_unicode(font)` from your Friday report into `studio_marks.py`, reload, and call it from a new script as `studio_marks.names_without_unicode(font)`. The output should match the report's line for line. Then ask yourself what Ines would need on her laptop to run that new script.
-2. Add a constant `UNKNOWN = "unknown-color"` to the module and use it in `status_tally`. Then use `studio_marks.UNKNOWN` in the thin script too. How many places hold that word now?
-3. Rename `studio_marks.py` to `Studio Marks.py` and run `import studio_marks` again. Why does it still work? Now run `importlib.reload(studio_marks)` and read the error. Then try `import Studio Marks` and read that one. Which of the two errors comes from Python looking for a file, and which comes before it looks at all? Put the name back when you're done.
+1. Add a constant `UNKNOWN = "unknown-color"` to the module and use it in `status_tally`. Then use `studio_marks.UNKNOWN` in the thin script too. How many places hold that word now?
+1. Rename `studio_marks.py` to `Studio Marks.py` and run `import studio_marks` again. Why does it still work? Now run `importlib.reload(studio_marks)` and read the error. Then try `import Studio Marks` and read that one. Which of the two errors comes from Python looking for a file, and which comes before it looks at all? Put the name back when you're done.
 
 ## Next
 

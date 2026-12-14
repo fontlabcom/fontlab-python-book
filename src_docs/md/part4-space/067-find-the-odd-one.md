@@ -117,10 +117,10 @@ Two, and both deserve a look. The `J` is 64 units short. The `M` has 12 more tha
 The 8 in that test is a choice, and it's yours to make. Call it the tolerance and try three values on the whole font, all groups and masters:
 
 | Tolerance | Letters reported |
-| --- | --- |
-| 4 | 19 |
-| 6 | 11 |
-| 8 | 6 |
+| --------- | ---------------- |
+| 4         | 19               |
+| 6         | 11               |
+| 8         | 6                |
 
 At 4 you get 19 lines, and most of them are things a designer did on purpose: the Light `N`, 6 units less than the `H`, because its diagonal lets light in. At 8 you get six, and you can look at six before lunch. There's no right value. Start high, deal with what you find, and lower it when the list is empty and you still have appetite.
 
@@ -275,8 +275,8 @@ To find the odd one in a group you need a usual value and a tolerance, and `abs`
 ## Try it yourself
 
 1. Set `TOLERANCE = 6` and run the script. You should get 11 lines. Two of the new ones are the Regular `O` and `Q` on the left, both 36 against a usual 44. Print the four values of that group and say why "usual 44" is an accident of where the middle fell. What would you change in the group, and not in `middle`, to make the report fair?
-2. Python has the statisticians' median ready-made: `import statistics`, then `statistics.median(values)`. Put it into `middle` and run the script at tolerance 8 again. The Bold round capitals have three members, so nothing changes there. For an even count it returns the point halfway between the two middle values, as a float, so 61 can come back as 61.0 or as a number ending in .5. Which groups have an even count, and does any line of the report change?
-3. Add a group for the diagonals, `("diagonals", "right", "AVWXYvwxy")`, and run it. The list gets long. Diagonals don't share a sidebearing the way stems do. Take the group out again, and write one sentence in a comment above `GROUPS` saying what a letter must have in common with the others before it may join one.
+1. Python has the statisticians' median ready-made: `import statistics`, then `statistics.median(values)`. Put it into `middle` and run the script at tolerance 8 again. The Bold round capitals have three members, so nothing changes there. For an even count it returns the point halfway between the two middle values, as a float, so 61 can come back as 61.0 or as a number ending in .5. Which groups have an even count, and does any line of the report change?
+1. Add a group for the diagonals, `("diagonals", "right", "AVWXYvwxy")`, and run it. The list gets long. Diagonals don't share a sidebearing the way stems do. Take the group out again, and write one sentence in a comment above `GROUPS` saying what a letter must have in common with the others before it may join one.
 
 ## Next
 

@@ -14,13 +14,13 @@ This chapter is a provisional introduction. Its coverage and place in the comple
 
 A **value** is a piece of data. Its **type** determines which operations Python supports for it. Text, numbers and yes-or-no results have different uses:
 
-| Example | Type | Meaning |
-| --- | --- | --- |
-| `"A"` | `str` | A string containing text |
-| `3` | `int` | An integer |
-| `1.25` | `float` | A floating-point number |
-| `True` or `False` | `bool` | A Boolean value |
-| `None` | `NoneType` | A value often used to represent absence |
+| Example           | Type       | Meaning                                 |
+| ----------------- | ---------- | --------------------------------------- |
+| `"A"`             | `str`      | A string containing text                |
+| `3`               | `int`      | An integer                              |
+| `1.25`            | `float`    | A floating-point number                 |
+| `True` or `False` | `bool`     | A Boolean value                         |
+| `None`            | `NoneType` | A value often used to represent absence |
 
 The quotation marks matter. `"3"` is text, while `3` is a number. Adding two integers performs arithmetic; adding two strings joins their text. [Python tutorial: Numbers and text](https://docs.python.org/3.11/tutorial/introduction.html).
 

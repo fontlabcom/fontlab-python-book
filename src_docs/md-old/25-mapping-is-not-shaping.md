@@ -14,13 +14,13 @@ A **codepoint** identifies a position in the Unicode code space. For example, U+
 
 Several other numbers occur in a scripting report:
 
-| Value | Its context |
-| --- | --- |
-| Position in a Python string | An index into its sequence of codepoints |
-| Unicode codepoint | A value such as U+0041, independent of a font's glyph order |
-| Glyph-order index, or GID, in a font binary | An entry in that particular font's ordered glyph collection |
-| Native glyph object ID | An identifier used by a particular native API and document context |
-| Shaping cluster value | Information associating output glyphs with parts of the supplied input |
+| Value                                       | Its context                                                            |
+| ------------------------------------------- | ---------------------------------------------------------------------- |
+| Position in a Python string                 | An index into its sequence of codepoints                               |
+| Unicode codepoint                           | A value such as U+0041, independent of a font's glyph order            |
+| Glyph-order index, or GID, in a font binary | An entry in that particular font's ordered glyph collection            |
+| Native glyph object ID                      | An identifier used by a particular native API and document context     |
+| Shaping cluster value                       | Information associating output glyphs with parts of the supplied input |
 
 These values are not interchangeable. The inspected native glyph-list source returns `glyph_id` and `index` separately. Its `glyph_id` comes from the native FontGate identity; it is not an exported font's glyph-order index. In the inspected FontGate subscription path, a numeric key selects by glyph index. Thus `font[65]` does not mean “find U+0041”. [Chapter 6](06-find-the-glyph-you-mean.md) explains the qualified lookup examples.
 

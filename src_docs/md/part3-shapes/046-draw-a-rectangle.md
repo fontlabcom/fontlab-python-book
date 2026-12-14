@@ -229,8 +229,8 @@ A pen draws by orders: `moveTo`, `lineTo` and `closePath`, each place given as a
 ## Try it yourself
 
 1. Change `rect` so that it goes round clockwise, draw a box in an empty glyph and run `check_direction.py`. Then change it back and undo. How many layers were wrong?
-2. Make `draw_box.py` work on the whole font: loop over `font.glyphs`, keep the names that end in `.sc`, and use `pGlyph(font, glyph)` in place of `pGlyph()`. Print one line per glyph. Run it twice and check that the second run draws nothing. Then undo the run, so that `e.sc` is again the only small cap with a box. Chapter 51 counts on that.
-3. Draw a box into a `RecordingPen` with `rect`, then print only the points, one per line, by taking them out of `pen.value`. Each order is a tuple of a name and a tuple of points. You'll need two indexes, as in chapter 35.
+1. Make `draw_box.py` work on the whole font: loop over `font.glyphs`, keep the names that end in `.sc`, and use `pGlyph(font, glyph)` in place of `pGlyph()`. Print one line per glyph. Run it twice and check that the second run draws nothing. Then undo the run, so that `e.sc` is again the only small cap with a box. Chapter 51 counts on that.
+1. Draw a box into a `RecordingPen` with `rect`, then print only the points, one per line, by taking them out of `pen.value`. Each order is a tuple of a name and a tuple of points. You'll need two indexes, as in chapter 35.
 
 ## Next
 

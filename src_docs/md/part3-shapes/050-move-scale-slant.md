@@ -347,8 +347,8 @@ A transform is a rule that turns one point into another: `translate` shifts, `sc
 ## Try it yourself
 
 1. Mirror the hyphen in place. The rule is `Transform().translate(348, 0).scale(-1, 1)`, where 348 is the hyphen's width. Before you run it, read the chain from right to left and work out where the corner 56, 246 goes. Then check with `corners`. Why does a mirrored hyphen look the same as the hyphen, and what's different about it all the same?
-2. Scale the hyphen to twice its size without letting it move away: the middle of the result should be where the middle of the original was, at 174, 270. You need a `scale(2)` and one `translate`. Work out the shift on paper first.
-3. Make a slanted copy. Add an empty glyph `hyphen.slant` and change `raise_dashes.py` into a script that replays the hyphen through `skew(math.radians(12))` and a `RoundingPen`. Where does the `RoundingPen` go in the chain, and what would be lost if you rounded before slanting?
+1. Scale the hyphen to twice its size without letting it move away: the middle of the result should be where the middle of the original was, at 174, 270. You need a `scale(2)` and one `translate`. Work out the shift on paper first.
+1. Make a slanted copy. Add an empty glyph `hyphen.slant` and change `raise_dashes.py` into a script that replays the hyphen through `skew(math.radians(12))` and a `RoundingPen`. Where does the `RoundingPen` go in the chain, and what would be lost if you rounded before slanting?
 
 ## Next
 

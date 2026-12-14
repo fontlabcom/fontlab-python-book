@@ -128,7 +128,7 @@ No `one`, no `two`. Nothing ran. Before Python runs a script, it reads the whole
 Keep that in mind when you begin changing fonts. A `SyntaxError` means nothing happened. Any other error means the script got some of the way and stopped, so some of your glyphs may be changed and others not. Part 2 shows you how to make that safe.
 
 !!! tip "A quote mark inside the quotes"
-    At the end of chapter 2 I asked you to print `"Oskar's" list`. Whichever mark you put on the outside, the same mark inside ended the string too early. The way out is the backslash. `\'` means "this apostrophe is part of the text", so `print('"Oskar\'s" list')` works. The backslash itself isn't printed.
+At the end of chapter 2 I asked you to print `"Oskar's" list`. Whichever mark you put on the outside, the same mark inside ended the string too early. The way out is the backslash. `\'` means "this apostrophe is part of the text", so `print('"Oskar\'s" list')` works. The backslash itself isn't printed.
 
 ## The quotes a type designer loves
 
@@ -223,22 +223,22 @@ Both print `Plum has 205`. In this book I use the comma for quick reports. Chapt
 Every error in this chapter gave way to the same routine, so here it is in one place. When the Output panel shows an error:
 
 1. **Go to the last line.** That's the message.
-2. **Read the word before the colon.** It tells you the kind of problem. `SyntaxError`: the grammar is wrong, and nothing ran. `NameError`: Python met a word it doesn't know. `TypeError`: wrong kind of thing for the job.
-3. **Read the rest of that line, to the end.** If Python offers a guess, try it.
-4. **Find the line number**, in the message or in the lines above it, and look at that line in your script, one character at a time.
-5. **Change one thing, and run again.** One thing. If you change three things and the error goes away, you won't know which one mattered.
+1. **Read the word before the colon.** It tells you the kind of problem. `SyntaxError`: the grammar is wrong, and nothing ran. `NameError`: Python met a word it doesn't know. `TypeError`: wrong kind of thing for the job.
+1. **Read the rest of that line, to the end.** If Python offers a guess, try it.
+1. **Find the line number**, in the message or in the lines above it, and look at that line in your script, one character at a time.
+1. **Change one thing, and run again.** One thing. If you change three things and the error goes away, you won't know which one mattered.
 
 Here's the list Mira pins to the wall next to Oskar's sheet.
 
-| The last line starts with | In plain words | Look for |
-|---|---|---|
-| `NameError: name '…' is not defined` | Python doesn't know this word | missing quotes, a typo, a wrong capital letter |
-| `SyntaxError: unterminated string literal` | a string was opened and not closed | a missing or mismatched quote mark |
-| `SyntaxError: invalid character` | a character Python can't use | curly quotes or a dash pasted from elsewhere |
-| `SyntaxError: '(' was never closed` | a parenthesis is missing | count the opening and closing ones |
-| `SyntaxError: invalid syntax` | Python can't follow the line | a missing comma or other small mark |
-| `SyntaxError: Missing parentheses in call to 'print'` | an old Python 2 script | put parentheses around what `print` gets |
-| `TypeError: can only concatenate str` | text glued to a number with `+` | use a comma, or `str()` |
+| The last line starts with                             | In plain words                     | Look for                                       |
+| ----------------------------------------------------- | ---------------------------------- | ---------------------------------------------- |
+| `NameError: name '…' is not defined`                  | Python doesn't know this word      | missing quotes, a typo, a wrong capital letter |
+| `SyntaxError: unterminated string literal`            | a string was opened and not closed | a missing or mismatched quote mark             |
+| `SyntaxError: invalid character`                      | a character Python can't use       | curly quotes or a dash pasted from elsewhere   |
+| `SyntaxError: '(' was never closed`                   | a parenthesis is missing           | count the opening and closing ones             |
+| `SyntaxError: invalid syntax`                         | Python can't follow the line       | a missing comma or other small mark            |
+| `SyntaxError: Missing parentheses in call to 'print'` | an old Python 2 script             | put parentheses around what `print` gets       |
+| `TypeError: can only concatenate str`                 | text glued to a number with `+`    | use a comma, or `str()`                        |
 
 Later chapters add rows to this table as new kinds of trouble turn up. Chapter 19 comes back to errors with a font open and real work at stake.
 
@@ -256,20 +256,21 @@ You can read an error now: last line first, the kind before the colon, then the 
 
 1. Each of these three lines has one mistake. Run them one at a time. Before you run a line, say out loud which error you expect, then see if you were right.
 
-    ```python
-    print("Regular", "Bold)
-    ```
+   ```python
+   print("Regular", "Bold)
+   ```
 
-    ```python
-    print(Light)
-    ```
+   ```python
+   print(Light)
+   ```
 
-    ```python
-    pront("Bold")
-    ```
+   ```python
+   pront("Bold")
+   ```
 
-2. Write a three-line script where the second line has a `NameError`. Run it and note which lines printed. Then change the mistake into a `SyntaxError` and run it again. What printed this time, and why?
-3. Open `hello.py` from chapter 2 and add one of these lines at the end: `print(10 / 0)` or `print("Plum" * "3")`. Run it and read the message. Then add your own row to the table above.
+1. Write a three-line script where the second line has a `NameError`. Run it and note which lines printed. Then change the mistake into a `SyntaxError` and run it again. What printed this time, and why?
+
+1. Open `hello.py` from chapter 2 and add one of these lines at the end: `print(10 / 0)` or `print("Plum" * "3")`. Run it and read the message. Then add your own row to the table above.
 
 ## Next
 

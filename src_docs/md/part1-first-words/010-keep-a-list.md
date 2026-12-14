@@ -255,7 +255,7 @@ Look at the shape of the script, because most of the scripts in this book have i
 Mira sends the sorted list to the proofreader, with one line about capitals coming first. Then she starts the proof page with *AE*, *M* and *OE*.
 
 ??? info "Going deeper: `append` hands nothing back"
-    Sooner or later you'll type `wide = wide.append("AE")`, by analogy with `count = count + 1`. Don't. `append` changes the list and hands back `None`. The line then puts that `None` into the box, your list is gone, and the next `append` fails with `AttributeError: 'NoneType' object has no attribute 'append'`. A bare `wide.append("AE")` is the whole instruction.
+Sooner or later you'll type `wide = wide.append("AE")`, by analogy with `count = count + 1`. Don't. `append` changes the list and hands back `None`. The line then puts that `None` into the box, your list is gone, and the next `append` fails with `AttributeError: 'NoneType' object has no attribute 'append'`. A bare `wide.append("AE")` is the whole instruction.
 
 ## What you learned
 
@@ -264,8 +264,8 @@ An empty list, `[]`, is a row you can fill, and `append` puts one more thing at 
 ## Try it yourself
 
 1. Change `collect_and_sort.py` so it collects the glyphs narrower than 225 units. How many are there? In Plum as it came there are 14, and your three new glyphs may add to that. Print the last three in font order.
-2. Collect every glyph name in the font, with no `if`, and print the first ten of the sorted list. Which name comes first, and why does it come before `A`? The Unicode number of the dot is 46.
-3. Collect the names that contain `dieresis`, as in [chapter 9](009-strings-are-made-of-letters.md). Print the length of the list, then loop over the sorted list and print one name per line.
+1. Collect every glyph name in the font, with no `if`, and print the first ten of the sorted list. Which name comes first, and why does it come before `A`? The Unicode number of the dot is 46.
+1. Collect the names that contain `dieresis`, as in [chapter 9](009-strings-are-made-of-letters.md). Print the length of the list, then loop over the sorted list and print one name per line.
 
 ## Next
 

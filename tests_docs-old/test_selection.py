@@ -8,7 +8,9 @@ import unittest
 from copy import deepcopy
 from pathlib import Path
 
-CHAPTER = Path(__file__).resolve().parents[1] / "src_docs/md/09-report-selected-glyphs.md"
+CHAPTER = (
+    Path(__file__).resolve().parents[1] / "src_docs/md/09-report-selected-glyphs.md"
+)
 
 
 class SelectionReportTests(unittest.TestCase):
@@ -37,7 +39,9 @@ class SelectionReportTests(unittest.TestCase):
             self.assertEqual((self.snapshot, self.metadata), before)
         return output.getvalue()
 
-    def test_example_counts_cells_and_qualified_glyphs_without_changing_inputs(self) -> None:
+    def test_example_counts_cells_and_qualified_glyphs_without_changing_inputs(
+        self,
+    ) -> None:
         self.assertEqual(self.output, self.expected)
         self.assertEqual(self.render(), self.expected)
         self.assertIn("700/11 | first cell 0 | A | U+0041", self.output)
@@ -62,7 +66,9 @@ class SelectionReportTests(unittest.TestCase):
             "Selected cells: 1\nSelected empty cells: 1\nDistinct glyphs: 0\n",
         )
 
-    def test_first_selected_occurrence_order_survives_reordering_and_repetition(self) -> None:
+    def test_first_selected_occurrence_order_survives_reordering_and_repetition(
+        self,
+    ) -> None:
         cells = self.snapshot["cells"]
         self.snapshot["cells"] = [cells[4], cells[2], cells[0], cells[4]]
         counts = self.namespace["selected_records"](self.snapshot)
@@ -95,7 +101,9 @@ class SelectionReportTests(unittest.TestCase):
                     self.namespace["show_selection"](self.snapshot, self.metadata)
                 self.assertEqual(output.getvalue(), "")
 
-    def test_unsupported_schema_and_invalid_snapshot_are_not_empty_success(self) -> None:
+    def test_unsupported_schema_and_invalid_snapshot_are_not_empty_success(
+        self,
+    ) -> None:
         for key, value, message in (
             ("schema", 2, "Unsupported snapshot schema"),
             ("valid", False, "Snapshot has no chart model"),

@@ -259,8 +259,8 @@ It also means yesterday's count of 106 was one master's truth. The Light has 100
 ## Try it yourself
 
 1. Run the script on `T a` and on `T aacute`. In which master is the difference between the plain and the accented letter biggest? Then try `V a` and `V aacute`. Why might the `V` need no such difference? Look at where its overhang is.
-2. Add a fourth case to `source`. When a pair is written and a class pair would give a different value, the written one wins. You can't see the class value yet, so settle for less: when `written` is not `None` and differs from `applies`, return `"written, but something else applies"`. On a sound font that line never prints. Run `T o` and make sure it doesn't.
-3. Make the script print one more line at the end: how many units the kerning takes out of the whole run in the Regular. Add up `applies` over all the pairs, with a total that starts at 0, as in chapter 11. For `T oacute n i c a` you should get −45, and for `A V O C A D O`, −55.
+1. Add a fourth case to `source`. When a pair is written and a class pair would give a different value, the written one wins. You can't see the class value yet, so settle for less: when `written` is not `None` and differs from `applies`, return `"written, but something else applies"`. On a sound font that line never prints. Run `T o` and make sure it doesn't.
+1. Make the script print one more line at the end: how many units the kerning takes out of the whole run in the Regular. Add up `applies` over all the pairs, with a total that starts at 0, as in chapter 11. For `T oacute n i c a` you should get −45, and for `A V O C A D O`, −55.
 
 ## Next
 

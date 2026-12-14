@@ -28,11 +28,11 @@ For an `fgFont`, `keys()` returns a Python list containing the names of all glyp
 
 These are the only font-data operations used in this chapter:
 
-| Expression | Result used here |
-| --- | --- |
+| Expression              | Result used here                       |
+| ----------------------- | -------------------------------------- |
 | `fontlab.CurrentFont()` | A current `fgFont` wrapper, or `None`. |
-| `len(font)` | The number of glyphs in that font. |
-| `font.keys()` | A list of glyph-name strings. |
+| `len(font)`             | The number of glyphs in that font.     |
+| `font.keys()`           | A list of glyph-name strings.          |
 
 Do not turn the conceptual hierarchy from [Chapter 3](03-understand-font-data.md) into guessed Python attributes. A font, glyph, layer and contour describe different scopes; the exact member names and return types still come from the API reference and its implementation.
 

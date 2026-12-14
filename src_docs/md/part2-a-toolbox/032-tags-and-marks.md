@@ -180,12 +180,12 @@ print(rich.getTags())
 
 This is how the two compare:
 
-| | Mark | Tag |
-|---|---|---|
-| What it is | one number, shown as a color | a word |
-| How many on a glyph | one | as many as you like |
-| Where you see it | at a glance, in the cell | when you search or filter for it |
-| Good for | one status that people scan by eye | several facts that scripts and searches use |
+|                     | Mark                               | Tag                                         |
+| ------------------- | ---------------------------------- | ------------------------------------------- |
+| What it is          | one number, shown as a color       | a word                                      |
+| How many on a glyph | one                                | as many as you like                         |
+| Where you see it    | at a glance, in the cell           | when you search or filter for it            |
+| Good for            | one status that people scan by eye | several facts that scripts and searches use |
 
 Neither replaces the other. Ines isn't going to give up her colors, and she shouldn't. Colors are for eyes. Tags are for questions.
 
@@ -292,8 +292,8 @@ A constant is a box you set once at the top of a script and write in capitals, s
 ## Try it yourself
 
 1. Add a fifth status to Ines's system: blue, number 241, meaning "waiting for the publisher". Which lines of `status_marks.py` do you have to change? If the answer is more than two, look again.
-2. Write a script that prints the names of all glyphs tagged `done`, on one line, with spaces between them. `join` is from chapter 25. Then make it answer Ines's real question: which glyphs are tagged `done` and also tagged `needs-kerning`?
-3. The tags describe the colors on the day you ran the script. On Tuesday Ines repaints `g` from yellow to green. What does `g` carry after you run `status_marks.py` again? Describe in words what the script would have to do to keep tags and colors in step. You don't have to write it. Taking a tag off needs a call this chapter hasn't shown.
+1. Write a script that prints the names of all glyphs tagged `done`, on one line, with spaces between them. `join` is from chapter 25. Then make it answer Ines's real question: which glyphs are tagged `done` and also tagged `needs-kerning`?
+1. The tags describe the colors on the day you ran the script. On Tuesday Ines repaints `g` from yellow to green. What does `g` carry after you run `status_marks.py` again? Describe in words what the script would have to do to keep tags and colors in step. You don't have to write it. Taking a tag off needs a call this chapter hasn't shown.
 
 ## Next
 

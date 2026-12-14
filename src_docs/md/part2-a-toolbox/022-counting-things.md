@@ -233,7 +233,7 @@ One note. `who_is.py` doesn't test for a Unicode value, so it looks at every gly
 Put the script from step 3 together with the loop from step 5 and save it as `width_tally.py`. Keep the script from this step as `who_is.py`. The number on its `if` line is the part you change.
 
 ??? info "Going deeper: sorting the sheet by count"
-    The lines in step 5 come out in the order the widths first turned up in the font, so 490 isn't at the top even though it's the biggest group. `sorted` on a dictionary sorts the keys, which here would sort by width. Sorting by the count takes one more idea, and chapter 36 has it.
+The lines in step 5 come out in the order the widths first turned up in the font, so 490 isn't at the top even though it's the biggest group. `sorted` on a dictionary sorts the keys, which here would sort by width. Sorting by the count takes one more idea, and chapter 36 has it.
 
 ## What you learned
 
@@ -242,8 +242,8 @@ A dictionary makes a tally sheet: the thing you count is the key and the count i
 ## Try it yourself
 
 1. Change the script from step 3 so that it tallies by the first letter of the glyph name, as in step 2, and take the Unicode test out so that every glyph counts. How many glyph names in your font start with a small `a`? Count the cells in the Font window to check.
-2. In `width_tally.py`, change the test to `count == 1` and print only the count of such widths, not the widths themselves. You'll need a counter from chapter 7 inside the loop.
-3. Run `who_is.py` for 523 and for 500. One of the two groups has an odd member that doesn't share a shape with the rest. Which glyph is it, and can you think why the designer gave it that width?
+1. In `width_tally.py`, change the test to `count == 1` and print only the count of such widths, not the widths themselves. You'll need a counter from chapter 7 inside the loop.
+1. Run `who_is.py` for 523 and for 500. One of the two groups has an odd member that doesn't share a shape with the rest. Which glyph is it, and can you think why the designer gave it that width?
 
 ## Next
 

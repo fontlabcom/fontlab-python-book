@@ -317,7 +317,7 @@ The order of the lines matters here. The `if` comes first and lets only the smal
 Mira runs `find_suffix.py` once more and tells Ines: three. Then she puts a pencil dot next to line 9 on Oskar's sheet. She won't cross it out while the list is three glyphs long. But the script is ready for sixty.
 
 ??? info "Going deeper: a string is a row you can count and pick from"
-    `len("Aacute")` gives 6, the number of characters. `"Aacute"[0]` gives `A`, the first one. Counting and picking work on strings the way they work on lists. In the exercises of chapter 7 you walked through a string with a `for` loop for the same reason: to Python, a string is a row of characters in order.
+`len("Aacute")` gives 6, the number of characters. `"Aacute"[0]` gives `A`, the first one. Counting and picking work on strings the way they work on lists. In the exercises of chapter 7 you walked through a string with a `for` loop for the same reason: to Python, a string is a row of characters in order.
 
 ## What you learned
 
@@ -326,8 +326,8 @@ A string can answer questions about itself: `endswith` and `startswith` check it
 ## Try it yourself
 
 1. Change `find_suffix.py` so it lists the glyphs whose names end with `grave`. You should get fifteen. Which one of them isn't a letter?
-2. List every glyph with `tilde` anywhere in its name. There are eight. One of them is neither a letter with a tilde nor the tilde accent. What is it?
-3. Glyph names with exactly one character are the plain letters. Write a loop that counts the glyphs where `len(glyph.name) == 1`. How many do you expect before you run it?
+1. List every glyph with `tilde` anywhere in its name. There are eight. One of them is neither a letter with a tilde nor the tilde accent. What is it?
+1. Glyph names with exactly one character are the plain letters. Write a loop that counts the glyphs where `len(glyph.name) == 1`. How many do you expect before you run it?
 
 ## Next
 

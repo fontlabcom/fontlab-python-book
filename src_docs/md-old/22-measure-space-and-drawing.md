@@ -14,11 +14,11 @@ The **advance width** determines the next glyph's origin before kerning or other
 
 For example, an advance of 600 with drawing edges at x = 40 and x = 540 gives:
 
-| Measurement | Calculation | Font units |
-| --- | --- | --- |
-| Drawing width | 540 − 40 | 500 |
-| LSB | 40 − 0 | 40 |
-| RSB | 600 − 540 | 60 |
+| Measurement   | Calculation | Font units |
+| ------------- | ----------- | ---------- |
+| Drawing width | 540 − 40    | 500        |
+| LSB           | 40 − 0      | 40         |
+| RSB           | 600 − 540   | 60         |
 
 The three distances add to the advance: 40 + 500 + 60 = 600. An edge can extend outside that interval, producing a negative sidebearing. A blank space can have a positive advance without a drawing. Equal numerical bearings do not necessarily look equally spaced. [FontLab manual: Designing the whitespace](https://help.fontlab.com/fontlab/9/articles/designing-the-whitespace/index.html).
 
@@ -42,13 +42,13 @@ Coordinates also have a scope. A shape may retain a transform separately from it
 
 The inspected interfaces expose several measurements with different contracts:
 
-| Interface | Source-backed distinction |
-| --- | --- |
-| `flLayer.advanceWidth` | A layer advance; native source can fall back to the glyph's advance when the layer has no explicit value |
-| `flLayer.boundingBox` | A rectangle property assembled from transformed shape boxes; not a general promise of tight curve extrema |
-| `flLayer.inkBox(...)` | A separate method with native geometry, cache and preference behavior |
-| `fgGlyph.width` and its margins | FontGate glyph-level access; not an explicit named `flLayer` report |
-| `fgLayer.boundingBox(...)` | A method requiring a matrix argument in the inspected binding, unlike the `flLayer` property |
+| Interface                       | Source-backed distinction                                                                                 |
+| ------------------------------- | --------------------------------------------------------------------------------------------------------- |
+| `flLayer.advanceWidth`          | A layer advance; native source can fall back to the glyph's advance when the layer has no explicit value  |
+| `flLayer.boundingBox`           | A rectangle property assembled from transformed shape boxes; not a general promise of tight curve extrema |
+| `flLayer.inkBox(...)`           | A separate method with native geometry, cache and preference behavior                                     |
+| `fgGlyph.width` and its margins | FontGate glyph-level access; not an explicit named `flLayer` report                                       |
+| `fgLayer.boundingBox(...)`      | A method requiring a matrix argument in the inspected binding, unlike the `flLayer` property              |
 
 The reference lists the captured `flLayer` members. Similar names do not make native `flLayer` and FontGate `fgLayer` interchangeable. [FontLab flLayer reference](https://code.fontlab.com/fontlab-python-docs/reference/fontlab/flLayer.html); [FontGate fgLayer reference](https://fontlabcom.github.io/fontlab-python-docs/reference/fontgate/fgLayer.html).
 

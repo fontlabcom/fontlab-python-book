@@ -319,8 +319,8 @@ A release list has three kinds of line: what's there, what's agreed to be missin
 ## Try it yourself
 
 1. Add a fourth hand job, "Old version removed from the client's server", and watch the count of open items change.
-2. Print, under the first line, the date of the release taken from the folder's name. The first ten characters of `folder.name` are the date.
-3. Move `BY_HAND` out of the script into a text file in the export folder, one job to a line, with the name after a `|`. Read it with chapter 27's loop and `split("|")`. Which is better kept in the script, and which beside the fonts?
+1. Print, under the first line, the date of the release taken from the folder's name. The first ten characters of `folder.name` are the date.
+1. Move `BY_HAND` out of the script into a text file in the export folder, one job to a line, with the name after a `|`. Read it with chapter 27's loop and `split("|")`. Which is better kept in the script, and which beside the fonts?
 
 ## Next
 

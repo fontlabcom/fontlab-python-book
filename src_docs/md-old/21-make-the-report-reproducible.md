@@ -22,11 +22,11 @@ For an actual report writer, choose the destination deliberately and state what 
 
 The inspected projects use different file-writing rules:
 
-| Writer | Source behavior |
-| --- | --- |
-| App Font Info Snapshot `export_new` | Requires an absolute path and opens a new UTF-8 text file with mode `x` |
-| Scriptmix Glyph Table CSV `write_csv` | Uses `Path.write_text`, with UTF-8 BOM and explicit newline handling |
-| App kerning-pair `export_csv` | Opens mode `w`, with UTF-8 and no BOM |
+| Writer                                | Source behavior                                                         |
+| ------------------------------------- | ----------------------------------------------------------------------- |
+| App Font Info Snapshot `export_new`   | Requires an absolute path and opens a new UTF-8 text file with mode `x` |
+| Scriptmix Glyph Table CSV `write_csv` | Uses `Path.write_text`, with UTF-8 BOM and explicit newline handling    |
+| App kerning-pair `export_csv`         | Opens mode `w`, with UTF-8 and no BOM                                   |
 
 A **BOM**, or byte-order mark, is an encoding marker at the start of a file. These source choices affect bytes even when the visible text looks the same. The two CSV writers can replace existing file contents; a report being read-only with respect to the font does not make its output-file operation read-only. [Naming snapshot writer](https://github.com/fontlabcom/fontlab-fontlabapp/blob/8ee58adef7658fb1949d531c7c5315cdc5ddea6a/src/fontlabapp/fontui/teaching_writers/font_info_snapshot.py); [glyph CSV writer](https://github.com/fontlabcom/fontlab-python-scriptmix/blob/2916208361336d88a93fc1c8407e4fb22aa12056/Scripts/Reports/Glyph%20Table%20CSV.py); [kerning CSV writer](https://github.com/fontlabcom/fontlab-fontlabapp/blob/8ee58adef7658fb1949d531c7c5315cdc5ddea6a/src/fontlabapp/studios/kerning_browser/pairs.py).
 

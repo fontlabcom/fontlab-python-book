@@ -234,7 +234,7 @@ Mira sends Ines three lines and a number. Ines does her own sum: thirty-eight le
 Put the pieces together and save them as `missing_chars.py`: the lines that fill `have` from step 3, the `languages` dictionary and its loop from step 5, and the total from step 6.
 
 ??? info "Going deeper: where real language lists come from"
-    Nobody types alphabets from memory for production work. The Unicode Consortium publishes a free database called CLDR that lists the characters each language uses, and several font tools ship ready-made lists built from it. In chapter 27 you read such a list from a text file, so that the next language is a file somebody sends you and not a line you type.
+Nobody types alphabets from memory for production work. The Unicode Consortium publishes a free database called CLDR that lists the characters each language uses, and several font tools ship ready-made lists built from it. In chapter 27 you read such a list from a text file, so that the next language is a file somebody sends you and not a line you type.
 
 ## What you learned
 
@@ -243,8 +243,8 @@ A set is a bag that holds each thing once and keeps no order. With two sets, `-`
 ## Try it yourself
 
 1. Add Turkish to the dictionary with the letters `çğıöşü` and run the script. Then look at what `"ı".upper()` and `"i".upper()` give you, and say why a careful Turkish check needs one more capital than `upper` provides.
-2. Turn the subtraction around. Which characters does Plum have that none of the five languages asked for and that aren't plain letters a to z or A to Z? Build one big `need` set first. You'll get figures and punctuation, and some letters. Which languages might those letters be for?
-3. Use `&` to find which special letters Hungarian and Czech have in common. Then find the letters that Polish and Czech share. Does the answer fit what step 6 said about the total?
+1. Turn the subtraction around. Which characters does Plum have that none of the five languages asked for and that aren't plain letters a to z or A to Z? Build one big `need` set first. You'll get figures and punctuation, and some letters. Which languages might those letters be for?
+1. Use `&` to find which special letters Hungarian and Czech have in common. Then find the letters that Polish and Czech share. Does the answer fit what step 6 said about the total?
 
 ## Next
 

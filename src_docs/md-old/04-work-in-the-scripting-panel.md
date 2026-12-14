@@ -12,11 +12,11 @@ You need FontLab 9 and the Python basics from [Chapter 2](02-python-basics.md). 
 
 Open **Window > Panels > Scripting** to work on code, and **Window > Panels > Output** to read printed messages and errors. The Scripting panel also offers a `py>` console for individual commands. Use the main script editor for the examples below. [FontLab manual: Python scripting](https://help.fontlab.com/fontlab/9/articles/python-scripting/index.html).
 
-| Place | What to check |
-| --- | --- |
-| Script editor | The instructions you are about to execute. |
-| Output panel | Messages and errors from execution. |
-| Saved `.py` file | The script text you can reopen or share. |
+| Place            | What to check                              |
+| ---------------- | ------------------------------------------ |
+| Script editor    | The instructions you are about to execute. |
+| Output panel     | Messages and errors from execution.        |
+| Saved `.py` file | The script text you can reopen or share.   |
 
 **Run** executes the current editor contents. Selecting a few lines is not a way to restrict this exercise to those lines: inspect the whole editor before running. Saving, running and debugging are separate operations. Treat a successful run as evidence about execution, then check the saved file separately. [FontLab manual: Debugging Python scripts](https://help.fontlab.com/fontlab/9/articles/debugging-python-scripts/index.html).
 
@@ -25,9 +25,9 @@ Open **Window > Panels > Scripting** to work on code, and **Window > Panels > Ou
 Preserve any existing work before replacing it, even if it belongs to a different exercise.
 
 1. If the editor is empty, continue with step 3. If it contains code, choose **Save Script As...** from the panel's local menu and use a new `.py` filename.
-2. If you saved existing code in step 1, open that file in a text editor and confirm that the file contains the complete script. If it does not, keep the editor contents and resolve the save before continuing.
-3. Choose **New Script** from the Scripting panel's local menu.
-4. Check that the editor is empty. Enter the following code, including the four spaces before the indented `print` line.
+1. If you saved existing code in step 1, open that file in a text editor and confirm that the file contains the complete script. If it does not, keep the editor contents and resolve the save before continuing.
+1. Choose **New Script** from the Scripting panel's local menu.
+1. Check that the editor is empty. Enter the following code, including the four spaces before the indented `print` line.
 
 ```python
 glyph_names = ["A", "B", "space"]
@@ -36,6 +36,7 @@ for glyph_name in glyph_names:
     print(f"Name: {glyph_name}")
 print(f"Sample report finished: {len(glyph_names)} names")
 ```
+
 ```text
 Sample report started
 Name: A
@@ -57,9 +58,9 @@ Change `"B"` to `"C"` in the list and run again. Compare the name lines and the 
 Use a filename that describes the exercise, such as `sample-name-report.py`.
 
 1. Choose **Save Script As...** and save the sample under that new `.py` filename.
-2. Open the saved file in a text editor and compare its complete contents with the Scripting editor. Resolve any missing or different text before replacing the editor contents.
-3. Choose **New Script**, then **Open Script** from the panel's local menu and select the verified file.
-4. Compare the reopened code with the sample. Click **Run** only after confirming that this is the code you intend to execute.
+1. Open the saved file in a text editor and compare its complete contents with the Scripting editor. Resolve any missing or different text before replacing the editor contents.
+1. Choose **New Script**, then **Open Script** from the panel's local menu and select the verified file.
+1. Compare the reopened code with the sample. Click **Run** only after confirming that this is the code you intend to execute.
 
 After editing an already named script, **Save Script** writes to its current filename; **Save Script As...** lets you choose another. Verify the file after a save when its preservation matters. A closed dialog, a familiar title or messages left in Output are not a substitute for checking its contents.
 

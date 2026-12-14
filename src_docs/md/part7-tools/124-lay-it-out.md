@@ -322,8 +322,8 @@ A layout owns part of a window and places what's in it: `QVBoxLayout` in a colum
 ## Try it yourself
 
 1. Swap the two rows so the tick box and the button come before the numbers. Before you run it, write the outline you expect, as in Step 1. It's two lines of `arrange`.
-2. Move Left and Right into the form: two more `addRow` lines, and `sides` goes. Count the layouts in the outline now. Decide which arrangement you'd give Ines, and why.
-3. Put the answer label beside the widgets and not under them. The panel's layout becomes a row, with two things in it: a column holding the form and the two rows, and the label. Remember which layout gets `panel`.
+1. Move Left and Right into the form: two more `addRow` lines, and `sides` goes. Count the layouts in the outline now. Decide which arrangement you'd give Ines, and why.
+1. Put the answer label beside the widgets and not under them. The panel's layout becomes a row, with two things in it: a column holding the form and the two rows, and the label. Remember which layout gets `panel`.
 
 ## Next
 

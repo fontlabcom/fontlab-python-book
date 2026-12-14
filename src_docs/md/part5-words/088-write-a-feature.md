@@ -347,8 +347,8 @@ Text for another program is built in two stages: one string for each item, then 
 ## Try it yourself
 
 1. Make `A.sc` in the Font window and run the dry run. The script proposes `sub A by A.sc;` under `smcp`. That's wrong: capitals to small caps is a different feature, `c2sc`. Split the pairs into two lists with `base[0].isupper()` and print two features. Don't write them yet.
-2. Build the text for `smcp` yourself again, as in Steps 3 and 4, but with each rule followed by a comment that gives the base glyph's code point: `sub a by a.sc;  # U+0061`. You have the format from chapter 23.
-3. After a real run, undo with **Edit > Undo** and run `list_features.py`. Is `smcp` gone? Write down what you saw. I couldn't check it, and chapter 100 will want to know.
+1. Build the text for `smcp` yourself again, as in Steps 3 and 4, but with each rule followed by a comment that gives the base glyph's code point: `sub a by a.sc;  # U+0061`. You have the format from chapter 23.
+1. After a real run, undo with **Edit > Undo** and run `list_features.py`. Is `smcp` gone? Write down what you saw. I couldn't check it, and chapter 100 will want to know.
 
 ## Next
 

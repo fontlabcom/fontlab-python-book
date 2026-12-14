@@ -272,7 +272,7 @@ Inventory: open a font first.
 Mira shows Ines where the command is. Ines opens a font Mira has never seen, an old Halfmoon display face, and runs it. Sixty lines of Python count a font they weren't written for.
 
 ??? info "Going deeper: what the inventory doesn't know yet"
-    The script calls a glyph a small cap when its name ends in `.sc`. That's a convention, not a fact about the drawing: a glyph named `a.sc` that holds a lowercase a would be counted all the same. It also counts a glyph as having a Unicode value without asking whether it's the right one, and it treats a glyph built entirely from other glyphs as not empty, without saying that it borrows. Lines 4 and 5 of Oskar's sheet are about that last point. Each of these is a chapter of Part 2.
+The script calls a glyph a small cap when its name ends in `.sc`. That's a convention, not a fact about the drawing: a glyph named `a.sc` that holds a lowercase a would be counted all the same. It also counts a glyph as having a Unicode value without asking whether it's the right one, and it treats a glyph built entirely from other glyphs as not empty, without saying that it borrows. Lines 4 and 5 of Oskar's sheet are about that last point. Each of these is a chapter of Part 2.
 
 ## Where you are
 
@@ -287,8 +287,8 @@ A larger script is assembled from small ones that already work: write down the q
 ## Try it yourself
 
 1. Add a line to the table for glyphs wider than 800 units, with the limit as a setting at the top, and a name list for them. On `Plum-practice` the count is 11.
-2. Add a line for the widest glyph, using `widest_glyph(font)` from `Friday Report.py`. The `line` function wants a number in its second slot, so decide how to show a name and a width: write a second small function, or use a plain `print` with an f-string.
-3. Make a new empty glyph by hand with **Font > New Glyph…**, name it `d.sc`, and run the inventory again. Predict all five numbers before you look. Then check your prediction against the output.
+1. Add a line for the widest glyph, using `widest_glyph(font)` from `Friday Report.py`. The `line` function wants a number in its second slot, so decide how to show a name and a width: write a second small function, or use a plain `print` with an f-string.
+1. Make a new empty glyph by hand with **Font > New Glyph…**, name it `d.sc`, and run the inventory again. Predict all five numbers before you look. Then check your prediction against the output.
 
 ## Next
 

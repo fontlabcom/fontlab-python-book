@@ -266,8 +266,8 @@ A contour is a ring stored as a list, the start point is the node at position 0,
 ## Try it yourself
 
 1. A contour has 23 nodes and should start at the node now at 20. Where will the node now at 3 end up? Work it out, then check with a list made by `list(range(23))`.
-2. Write `turned_back(ring, start)` that undoes a turn. Test it on the ring of letters.
-3. Change the script so that it trusts the master named in a constant at the top, and not the one on screen. Which is safer, and for whom?
+1. Write `turned_back(ring, start)` that undoes a turn. Test it on the ring of letters.
+1. Change the script so that it trusts the master named in a constant at the top, and not the one on screen. Which is safer, and for whom?
 
 ## Next
 

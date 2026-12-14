@@ -68,18 +68,18 @@ First,Second,Light,Regular,Bold
 
 You have no Tobias, so you'll have to do his part. Open `plum-kerning.csv` in a spreadsheet and make these ten changes. They're the loose ends that the last four chapters collected on Mira's list, with the values he chose from the proof:
 
-| First | Second | Column | Was | Becomes |
-| --- | --- | --- | --- | --- |
-| `@L_A` | `@R_O2` | Regular | −7 | −24 |
-| `@L_A` | `Q` | Regular | −7 | −20 |
-| `@L_O` | `@R_A2` | Regular | −7 | −20 |
-| `L` | `T` | Regular | −113 | −70 |
-| `P` | `@R_aacute` | Regular | −10 | empty |
-| `P` | `a` | Regular | −10 | empty |
-| `Q` | `@R_A2` | Regular | −7 | −20 |
-| `T` | `@R_wacute` | Bold | −94 | −60 |
-| `T` | `w` | Bold | −105 | −60 |
-| `questiondown` | `exclamdown` | Light | empty | 8 |
+| First          | Second       | Column  | Was   | Becomes |
+| -------------- | ------------ | ------- | ----- | ------- |
+| `@L_A`         | `@R_O2`      | Regular | −7    | −24     |
+| `@L_A`         | `Q`          | Regular | −7    | −20     |
+| `@L_O`         | `@R_A2`      | Regular | −7    | −20     |
+| `L`            | `T`          | Regular | −113  | −70     |
+| `P`            | `@R_aacute`  | Regular | −10   | empty   |
+| `P`            | `a`          | Regular | −10   | empty   |
+| `Q`            | `@R_A2`      | Regular | −7    | −20     |
+| `T`            | `@R_wacute`  | Bold    | −94   | −60     |
+| `T`            | `w`          | Bold    | −105  | −60     |
+| `questiondown` | `exclamdown` | Light   | empty | 8       |
 
 Save the result as CSV under a new name, `plum-kerning-tobias.csv`, in the same folder. Keep the file you sent. When a correction looks odd next week, you'll want to see what the cell said before.
 
@@ -301,8 +301,8 @@ A kerning table for review has one row for each pair that any master holds, and 
 ## Try it yourself
 
 1. In your copy of Tobias's file, put `?` in one cell and run the script with `MODE = "in"`. Read the message. Then put the old value back.
-2. Add a column `Note` at the end of the table when writing, empty for every row. Does `read_changes` still work on a file with that column? Work out why from what `zip` does when one list is longer than the other.
-3. Write the table with the rows sorted by the Regular's value, deepest first, and pairs the Regular lacks at the end. You'll need a key function that returns a tuple, and a decision about what a missing value sorts as.
+1. Add a column `Note` at the end of the table when writing, empty for every row. Does `read_changes` still work on a file with that column? Work out why from what `zip` does when one list is longer than the other.
+1. Write the table with the rows sorted by the Regular's value, deepest first, and pairs the Regular lacks at the end. You'll need a key function that returns a tuple, and a decision about what a missing value sorts as.
 
 ## Next
 

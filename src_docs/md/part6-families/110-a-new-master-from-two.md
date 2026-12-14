@@ -272,8 +272,8 @@ She should keep one thing in mind, and so should you. The eleven glyphs now have
 ## Try it yourself
 
 1. Add `"e"`, `"eacute"` and `"Zero"` to `GLYPHS` and do a dry run. You should get three lines of explanation and `11 of 14`. Which of the three is a typing mistake, and how does the script tell it from the other two?
-2. Make the script count the reasons. Collect each `why` in a dictionary from reason to number, as in chapter 22, and print it at the end.
-3. Print, for each ready glyph, the width FontLab's loose layer has and the width chapter 106's `lerp` gives from the Regular and Bold widths. For the figures both should be 490. Try `WEIGHT = 350` and see whether they still agree.
+1. Make the script count the reasons. Collect each `why` in a dictionary from reason to number, as in chapter 22, and print it at the end.
+1. Print, for each ready glyph, the width FontLab's loose layer has and the width chapter 106's `lerp` gives from the Regular and Bold widths. For the figures both should be 490. Try `WEIGHT = 350` and see whether they still agree.
 
 ## Next
 

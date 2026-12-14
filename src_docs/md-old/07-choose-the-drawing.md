@@ -22,13 +22,13 @@ The manual describes the drawing hierarchy as glyph, layer, element, contour, th
 
 The FontGate interface uses the following names along one inspection path. This table describes source-verified attributes; it is not an instruction to run them on an open document.
 
-| Object | Attribute | What the inspected binding exposes |
-| --- | --- | --- |
-| `fgGlyph` | `layers` | A collection of FontGate layers; obtaining it can prepare native data. |
-| `fgLayer` | `shapes` | The shapes stored in that layer. |
-| `fgShape` | `contours` | The contours stored in that shape. |
-| `fgContour` | `nodes` | Stored point records, including off-curve controls. |
-| `fgNode` | `x`, `y`, `kind` | Stored coordinates and a point-kind label. |
+| Object      | Attribute        | What the inspected binding exposes                                     |
+| ----------- | ---------------- | ---------------------------------------------------------------------- |
+| `fgGlyph`   | `layers`         | A collection of FontGate layers; obtaining it can prepare native data. |
+| `fgLayer`   | `shapes`         | The shapes stored in that layer.                                       |
+| `fgShape`   | `contours`       | The contours stored in that shape.                                     |
+| `fgContour` | `nodes`          | Stored point records, including off-curve controls.                    |
+| `fgNode`    | `x`, `y`, `kind` | Stored coordinates and a point-kind label.                             |
 
 Use the exact object type when reading a reference. In this binding, `len(layer)` delegates to its shape collection; it does not count contours or layers. Naming the collection explicitly makes a report easier to understand. [FontGate references: fgLayer](https://fontlabcom.github.io/fontlab-python-docs/reference/fontgate/fgLayer.html), [fgShape](https://fontlabcom.github.io/fontlab-python-docs/reference/fontgate/fgShape.html), [fgContour](https://fontlabcom.github.io/fontlab-python-docs/reference/fontgate/fgContour.html).
 
@@ -103,6 +103,7 @@ def report_layer(layers, requested_name):
 
 report_layer(sample_layers, "Regular")
 ```
+
 ```text
 Layer: Regular
 Shapes: 1

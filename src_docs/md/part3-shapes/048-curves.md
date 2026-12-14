@@ -253,8 +253,8 @@ Mira looks at the three masters. The bullets grow with the weight, as the period
 ## Try it yourself
 
 1. Write `oval(pen, cx, cy, rx, ry)` for a shape with different radii across and up. It needs two handle lengths, one from each radius. Draw the outer contour of Plum's `o` with it: the box is 38, −10 to 482, 488. Compare your twelve points with the font's, from chapter 41. The font's contour may start at a different node from yours, so match the points by position, not by their place in the list. The four on-curve nodes match. The handles don't: the font's are longer than yours by more than ten units each. Divide one of the font's handle lengths by its radius. What does a share bigger than 0.5523 do to the shape, and why might a type designer want that in an `o`?
-2. Use `AreaPen` to find out how much of an `o`-sized box an oval fills. Draw `oval` and `rect` with the same sides into two measuring pens and divide. The answer is the same for every oval. Multiply it by four and you'll know the number.
-3. Change `TIMES_PERIOD` to 2, undo the bullets and draw again. Then print the three radii without drawing, by swapping `FlPen` for a pen that only listens. What did you have to change, and what could stay?
+1. Use `AreaPen` to find out how much of an `o`-sized box an oval fills. Draw `oval` and `rect` with the same sides into two measuring pens and divide. The answer is the same for every oval. Multiply it by four and you'll know the number.
+1. Change `TIMES_PERIOD` to 2, undo the bullets and draw again. Then print the three radii without drawing, by swapping `FlPen` for a pen that only listens. What did you have to change, and what could stay?
 
 ## Next
 

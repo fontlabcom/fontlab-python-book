@@ -243,7 +243,7 @@ That's the limit of a dictionary. It tells you when a key is missing. It can't t
 Save the script over `lookup.py`. The list on the `for ask in` line is the part you change when the phone rings.
 
 ??? info "Going deeper: what can be a key"
-    Keys are usually pieces of text, and in this book they nearly always are. Numbers work as keys too, which is how chapter 24 looks a glyph up by its Unicode value. A list can't be a key, because a key must not be able to change after it goes in. Values can be anything at all: text, numbers, lists, glyphs, other dictionaries.
+Keys are usually pieces of text, and in this book they nearly always are. Numbers work as keys too, which is how chapter 24 looks a glyph up by its Unicode value. A list can't be a key, because a key must not be able to change after it goes in. Values can be anything at all: text, numbers, lists, glyphs, other dictionaries.
 
 ## What you learned
 
@@ -252,8 +252,8 @@ A dictionary holds pairs of key and value in curly braces, and `d[key]` gives yo
 ## Try it yourself
 
 1. Add three nicknames of your own to `lookup.py` for glyphs in Plum. Look their real names up in the Font window, then ask for all three in the last loop.
-2. Build a second dictionary in the loop from step 5, called `codes`, with the glyph name as key and `glyph.unicode` as value. Print `codes["germandbls"]` and `codes[".notdef"]`. One of them prints something you met in chapter 6.
-3. Make a dictionary with the same key twice and different values, for example `{"a": 1, "a": 2}`. Print it, and print its `len`. Say in one sentence what happened to the first pair.
+1. Build a second dictionary in the loop from step 5, called `codes`, with the glyph name as key and `glyph.unicode` as value. Print `codes["germandbls"]` and `codes[".notdef"]`. One of them prints something you met in chapter 6.
+1. Make a dictionary with the same key twice and different values, for example `{"a": 1, "a": 2}`. Print it, and print its `len`. Say in one sentence what happened to the first pair.
 
 ## Next
 

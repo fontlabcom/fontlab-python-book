@@ -336,8 +336,8 @@ A dictionary of field names and labels lets one loop read as many fields as the 
 ## Try it yourself
 
 1. Add `"openTypeNameDesignerURL": "Designer URL"` to `FONT_WIDE`. What does Plum have there?
-2. Some programs still cut PostScript names at 29 characters. Add a second, softer check to `ps_problems` that says `longer than 29` without calling it forbidden. Test it with a made-up name.
-3. Write `same_everywhere(package, key)`, which visits every master, collects `getattr(package.info, key) or ""` in a set, and returns `True` when the set has one member. Use `try` and `finally`. Try it with `"familyName"` and with `"styleName"`.
+1. Some programs still cut PostScript names at 29 characters. Add a second, softer check to `ps_problems` that says `longer than 29` without calling it forbidden. Test it with a made-up name.
+1. Write `same_everywhere(package, key)`, which visits every master, collects `getattr(package.info, key) or ""` in a set, and returns `True` when the set has one member. Use `try` and `finally`. Try it with `"familyName"` and with `"styleName"`.
 
 ## Next
 

@@ -248,7 +248,7 @@ print("Saved", table_file)
 ```
 
 ??? info "Going deeper: semicolons, tabs and Excel"
-    In countries that write decimal numbers with a comma, some spreadsheet programs expect a semicolon between cells. If Tomas's copy of Excel shows everything in one column, that's why. The writer takes a second argument for it: `csv.writer(f, delimiter=";")`. For a tab between cells, use `delimiter="\t"`. And if accented names look wrong in an older Excel, open the file with `encoding="utf-8-sig"`, which adds a mark at the start of the file that Excel looks for.
+In countries that write decimal numbers with a comma, some spreadsheet programs expect a semicolon between cells. If Tomas's copy of Excel shows everything in one column, that's why. The writer takes a second argument for it: `csv.writer(f, delimiter=";")`. For a tab between cells, use `delimiter="\t"`. And if accented names look wrong in an older Excel, open the file with `encoding="utf-8-sig"`, which adds a mark at the start of the file that Excel looks for.
 
 ## What you learned
 
@@ -257,8 +257,8 @@ A CSV file is text with one row to a line and commas between the cells, and the 
 ## Try it yourself
 
 1. Add a fourth column, `Letter`, that holds the character itself: `A`, `Á`, `n`. You have `chr` from chapter 23. What goes in that cell for `.notdef`? Open the result in your spreadsheet and look at the row for `comma`. Then look at the same row in a text editor.
-2. Read `plum-metrics.csv` back and add up the `Width` column. Skip the heading row. For Plum with the three small caps left out, the total of the Regular widths is 102107. What do your three empty small caps add?
-3. Tomas sends a CSV with two columns, `Glyph` and `Note`. Make one by hand with five rows, and put a comma in one of the notes. Write a script that reads it and prints, for each row, the glyph name, its width from the font and the note.
+1. Read `plum-metrics.csv` back and add up the `Width` column. Skip the heading row. For Plum with the three small caps left out, the total of the Regular widths is 102107. What do your three empty small caps add?
+1. Tomas sends a CSV with two columns, `Glyph` and `Note`. Make one by hand with five rows, and put a comma in one of the notes. Write a script that reads it and prints, for each row, the glyph name, its width from the font and the note.
 
 ## Next
 

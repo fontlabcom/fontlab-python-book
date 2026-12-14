@@ -268,8 +268,8 @@ You can read a script in a dialect you've never used by sorting its lines into k
 ## Try it yourself
 
 1. Add a count to `findings`: one line saying how many lines the friend's script has. `SCRIPT.read_text()` from chapter 133 and `splitlines` from chapter 87 are enough.
-2. Translate the friend's two odd `print` and `%` lines into f-strings in a copy of her file, and check that the copy prints the same. Then decide which file you'd keep, and why.
-3. Make `try_script.py` take a list of scripts and print the short report for each, running none. Which of the four stops still make sense?
+1. Translate the friend's two odd `print` and `%` lines into f-strings in a copy of her file, and check that the copy prints the same. Then decide which file you'd keep, and why.
+1. Make `try_script.py` take a list of scripts and print the short report for each, running none. Which of the four stops still make sense?
 
 ## Next
 

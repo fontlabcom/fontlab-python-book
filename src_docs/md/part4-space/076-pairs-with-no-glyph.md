@@ -271,8 +271,8 @@ Kerning is kept by name, and a name can outlive its glyph. `a - b` gives the thi
 ## Try it yourself
 
 1. Add a fourth fault to the made-up table: a class `"R_V"` with the members `["V", "W.old"]`. Predict the output of `lost_members` and run it.
-2. Sets have a third sign, `&`, for the things that are in both. Use it to count the pairs that all three masters share. You should get 101, which is 104 less the three in the report.
-3. Print the names that have kerning in the Regular and none in the Light: the difference of the two masters' `used` sets. You should get two names. Which pairs brought them in?
+1. Sets have a third sign, `&`, for the things that are in both. Use it to count the pairs that all three masters share. You should get 101, which is 104 less the three in the report.
+1. Print the names that have kerning in the Regular and none in the Light: the difference of the two masters' `used` sets. You should get two names. Which pairs brought them in?
 
 ## Next
 

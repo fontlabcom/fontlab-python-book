@@ -255,7 +255,7 @@ Mira attaches the file. All five lines are in it, because nobody dragged a mouse
 The script has one weak spot, and you should know about it. A font that's never been saved has no file, so it has no path to stand next to. Make a new font with **File > New Font**, run the report on it, and see what the complaint says. Then close that font without saving. In chapter 19 you learned to guard against a missing font with `if font is None:`. A guard for a font with no path is the first exercise.
 
 ??? info "Going deeper: letting the user pick the folder"
-    The script decides where the file goes, and for a weekly report that's what you want. For a tool that other people use, you'd let them choose, with the same Save window every program shows. FontLab scripts can open that window. It needs a few ideas you haven't met, so it waits for chapter 39, where your scripts start asking questions.
+The script decides where the file goes, and for a weekly report that's what you want. For a tool that other people use, you'd let them choose, with the same Save window every program shows. FontLab scripts can open that window. It needs a few ideas you haven't met, so it waits for chapter 39, where your scripts start asking questions.
 
 ## What you learned
 
@@ -264,8 +264,8 @@ The script has one weak spot, and you should know about it. A font that's never 
 ## Try it yourself
 
 1. Run the report on a new, unsaved font and read the error. Then add a guard above the line that builds `reports`: if the font has no path, print a sentence asking the user to save the font first, and don't write anything. Print `font.path` for the unsaved font first, so you know what to test for.
-2. Open a file with `"a"` where the script has `"w"`. Run it three times and look at the file. What does `"a"` stand for, and when would Ines want it?
-3. Change `missing_chars.py` from chapter 25 so that it saves the language report as `plum-languages.txt` in the `reports` folder. Open the result. Are the ő and the ž there? Then take `encoding="utf-8"` out and try again. On a Mac you'll likely see no difference. Put it back anyway.
+1. Open a file with `"a"` where the script has `"w"`. Run it three times and look at the file. What does `"a"` stand for, and when would Ines want it?
+1. Change `missing_chars.py` from chapter 25 so that it saves the language report as `plum-languages.txt` in the `reports` folder. Open the result. Are the ő and the ž there? Then take `encoding="utf-8"` out and try again. On a Mac you'll likely see no difference. Put it back anyway.
 
 ## Next
 

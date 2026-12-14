@@ -14,13 +14,13 @@ An **artifact** is a concrete output you can deliver, such as an archive or a sc
 
 The inspected repositories illustrate why these distinctions matter:
 
-| Source | Deliverable described by its configuration |
-| --- | --- |
-| Examples root project | Documentation environment, with `tool.uv.package = false` |
-| Examples `lessons/` subproject | `fontlab-python-lessons` distribution, containing the `fontlab_python_lessons` package |
-| Scriptmix | Menu scripts and separate host dependency declarations; its root Python project builds documentation |
-| Plugmix wheel | The retained `fontlab_plugmix` compatibility package |
-| Plugmix Extensions pack | A separate ZIP containing bundles, its menu action and README |
+| Source                         | Deliverable described by its configuration                                                           |
+| ------------------------------ | ---------------------------------------------------------------------------------------------------- |
+| Examples root project          | Documentation environment, with `tool.uv.package = false`                                            |
+| Examples `lessons/` subproject | `fontlab-python-lessons` distribution, containing the `fontlab_python_lessons` package               |
+| Scriptmix                      | Menu scripts and separate host dependency declarations; its root Python project builds documentation |
+| Plugmix wheel                  | The retained `fontlab_plugmix` compatibility package                                                 |
+| Plugmix Extensions pack        | A separate ZIP containing bundles, its menu action and README                                        |
 
 These are source configurations, not a statement that corresponding releases are available. The inspected revisions are Examples `341a6652`, Scriptmix `29162083`, Plugmix `baffc66c` and App `8ee58ade`. Source links may require repository access. [Examples configuration](https://github.com/fontlabcom/fontlab-python-examples/blob/341a665200ce9f1f911d2782b1fdfeb817d02925/pyproject.toml); [Lessons configuration](https://github.com/fontlabcom/fontlab-python-examples/blob/341a665200ce9f1f911d2782b1fdfeb817d02925/lessons/pyproject.toml); [Scriptmix configuration](https://github.com/fontlabcom/fontlab-python-scriptmix/blob/2916208361336d88a93fc1c8407e4fb22aa12056/pyproject.toml); [Plugmix packaging](https://github.com/fontlabcom/fontlab-python-plugmix/blob/baffc66c70f01c9a706e50776baf8f97b89e025e/pyproject.toml).
 
@@ -120,13 +120,13 @@ Changing a newline changes the bytes under comparison. The helper neither repair
 
 A small handoff record can make the limits usable:
 
-| Record | What the recipient can check |
-| --- | --- |
-| Source revision and artifact digest | Which exact source and delivered output were examined |
-| Distribution, import and resource names | Whether the launcher has its package and supporting files |
-| Host build, interpreter and architecture | Which runtime the result applies to |
-| Dependency versions | Which combination was tested |
-| Font, layer, selection and UI scope | Which data and state the operation reads or changes |
-| Passed checks and pending checks | Whether evidence covers imports, callbacks, Undo/Redo or saved/reopened output |
+| Record                                   | What the recipient can check                                                   |
+| ---------------------------------------- | ------------------------------------------------------------------------------ |
+| Source revision and artifact digest      | Which exact source and delivered output were examined                          |
+| Distribution, import and resource names  | Whether the launcher has its package and supporting files                      |
+| Host build, interpreter and architecture | Which runtime the result applies to                                            |
+| Dependency versions                      | Which combination was tested                                                   |
+| Font, layer, selection and UI scope      | Which data and state the operation reads or changes                            |
+| Passed checks and pending checks         | Whether evidence covers imports, callbacks, Undo/Redo or saved/reopened output |
 
 A later package or FontLab build needs its own relevant checks; the previous result remains useful evidence for the earlier combination. [Chapter 17](17-test-the-promise.md) separates pure-Python checks from native acceptance. Delivering that distinction is part of delivering the script.

@@ -241,8 +241,8 @@ A loop inside a loop builds every combination of two lists, and its length is th
 ## Try it yourself
 
 1. The client adds web fonts. Put `".woff2"` in `FORMATS` and run. How many files are wanted now, and how many lines did you have to change?
-2. Print the missing files again at the very end, after the summary line, so that a long report can't scroll them out of sight. Collect them in a list as you go.
-3. Replace the `STYLES` constant with the names of the font's own instances. Chapter 107's `instance_records` reads them. What should the script say when the font has no instances at all?
+1. Print the missing files again at the very end, after the summary line, so that a long report can't scroll them out of sight. Collect them in a list as you go.
+1. Replace the `STYLES` constant with the names of the font's own instances. Chapter 107's `instance_records` reads them. What should the script say when the font has no instances at all?
 
 ## Next
 

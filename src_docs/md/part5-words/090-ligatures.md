@@ -353,8 +353,8 @@ The name gave you the parts. It couldn't tell you the feature. That decision bel
 ## Try it yourself
 
 1. Add `"ffi": ["f", "f", "i"]` and `"ff": ["f", "f"]` to `LEGACY`, without making glyphs of those names. Does the output change? Then say why a table entry for a glyph the font lacks costs nothing here.
-2. Have `feature_text` write a first line inside the braces: `    # written by make_liga.py, 4 rules`. Run `list_features.py` and check that it still counts four rules. Chapter 87's comment handling is what makes that work.
-3. Add `DISCRETIONARY = {"c_t", "s_t"}` and split the collected rules into two lists by `name in DISCRETIONARY`. Print two features, `liga` and `dlig`, in the dry run. Don't write them.
+1. Have `feature_text` write a first line inside the braces: `    # written by make_liga.py, 4 rules`. Run `list_features.py` and check that it still counts four rules. Chapter 87's comment handling is what makes that work.
+1. Add `DISCRETIONARY = {"c_t", "s_t"}` and split the collected rules into two lists by `name in DISCRETIONARY`. Print two features, `liga` and `dlig`, in the dry run. Don't write them.
 
 ## Next
 

@@ -10,7 +10,9 @@ from pathlib import Path
 import re
 import unittest
 
-CHAPTER = Path(__file__).resolve().parents[1] / "src_docs/md/13-report-kerning-proposals.md"
+CHAPTER = (
+    Path(__file__).resolve().parents[1] / "src_docs/md/13-report-kerning-proposals.md"
+)
 
 
 class KerningProposalTests(unittest.TestCase):
@@ -30,8 +32,11 @@ class KerningProposalTests(unittest.TestCase):
 
     def test_exact_example_and_import_boundary(self) -> None:
         self.assertEqual(self.output, self.expected)
-        imports = [node for node in ast.walk(ast.parse(self.code))
-                   if isinstance(node, (ast.Import, ast.ImportFrom))]
+        imports = [
+            node
+            for node in ast.walk(ast.parse(self.code))
+            if isinstance(node, (ast.Import, ast.ImportFrom))
+        ]
         self.assertEqual(len(imports), 1)
         self.assertIsInstance(imports[0], ast.ImportFrom)
         self.assertEqual(imports[0].module, "math")
@@ -61,7 +66,9 @@ class KerningProposalTests(unittest.TestCase):
         bold = report(masters, "Bold", requests[:1])
         self.assertIn("A/V: explicit absent; effective -90", bold)
         self.assertIn("  propose set explicit 0", bold)
-        self.assertEqual(report(masters, "Regular", []), ["Master: Regular (fictional)"])
+        self.assertEqual(
+            report(masters, "Regular", []), ["Master: Regular (fictional)"]
+        )
         with self.assertRaises(KeyError):
             report(masters, "Missing", [])
 
@@ -73,8 +80,10 @@ class KerningProposalTests(unittest.TestCase):
         self.assertIn("  keep explicit 0", lines)
         self.assertIn("  propose set explicit -60", lines)
         self.assertIn("  propose set explicit 0", lines)
-        self.assertLess(lines.index("A/V: explicit 0; effective 0"),
-                        lines.index("Aacute/W: explicit absent; effective -70"))
+        self.assertLess(
+            lines.index("A/V: explicit 0; effective 0"),
+            lines.index("Aacute/W: explicit absent; effective -70"),
+        )
         self.assertEqual((masters, requests), before)
         self.assertEqual(report(masters, "Regular", requests), lines)
 
@@ -85,7 +94,9 @@ class KerningProposalTests(unittest.TestCase):
             requests[-1]["proposed"] = value
             output = io.StringIO()
             with self.subTest(value=value), contextlib.redirect_stdout(output):
-                with self.assertRaisesRegex(ValueError, "Proposed value must be a finite number"):
+                with self.assertRaisesRegex(
+                    ValueError, "Proposed value must be a finite number"
+                ):
                     for line in report(self.namespace["masters"], "Regular", requests):
                         print(line)
             self.assertEqual(output.getvalue(), "")

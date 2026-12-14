@@ -278,8 +278,8 @@ To take the top of a list, sort it and slice it: `rows[:8]`. A key function that
 ## Try it yourself
 
 1. Print the three pairs in the Regular that are farthest from the top of the size list, with `big[-3:]`. Chapter 10 had that slice too. Are they pairs you'd miss if they were gone? Chapter 75 asks the same question of the whole font.
-2. Add `"quotedbl"` and `"asterisk"` to `HIGH` and run the script. Does any count change? Why not? Look at which glyphs Plum's pairs name.
-3. Sort the Bold's rows by `space`, smallest first, and print the top eight. These are the pairs where the letters were already close before kerning. Which of them does the `left` list also show?
+1. Add `"quotedbl"` and `"asterisk"` to `HIGH` and run the script. Does any count change? Why not? Look at which glyphs Plum's pairs name.
+1. Sort the Bold's rows by `space`, smallest first, and print the top eight. These are the pairs where the letters were already close before kerning. Which of them does the `left` list also show?
 
 ## Next
 

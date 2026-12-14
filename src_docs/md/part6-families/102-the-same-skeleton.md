@@ -227,8 +227,8 @@ Masters can be mixed only when their drawings are compatible: the same contours,
 ## Try it yourself
 
 1. Print `masters_model.summary(signatures["Regular"])` for `a`. It returns four counts. Which is which?
-2. Change `explain` so that it also reports components, in the way it reports anchors. Test it on a made-up `signatures` dictionary before you trust it.
-3. Write the two made-up skeletons that `first_difference` can't tell apart although the drawings would twist. What would the function need to be given to see it?
+1. Change `explain` so that it also reports components, in the way it reports anchors. Test it on a made-up `signatures` dictionary before you trust it.
+1. Write the two made-up skeletons that `first_difference` can't tell apart although the drawings would twist. What would the function need to be given to see it?
 
 ## Next
 

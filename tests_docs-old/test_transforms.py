@@ -9,7 +9,9 @@ from pathlib import Path
 import re
 import unittest
 
-CHAPTER = Path(__file__).resolve().parents[1] / "src_docs/md/12-transform-a-recording.md"
+CHAPTER = (
+    Path(__file__).resolve().parents[1] / "src_docs/md/12-transform-a-recording.md"
+)
 
 
 class RecordingTransformTests(unittest.TestCase):
@@ -30,12 +32,19 @@ class RecordingTransformTests(unittest.TestCase):
     def test_sample_output_matches_and_imports_no_library(self) -> None:
         self.assertEqual(self.output, self.expected)
         self.assertFalse(
-            any(isinstance(node, (ast.Import, ast.ImportFrom)) for node in ast.walk(ast.parse(self.code)))
+            any(
+                isinstance(node, (ast.Import, ast.ImportFrom))
+                for node in ast.walk(ast.parse(self.code))
+            )
         )
         self.assertEqual(
             self.namespace["recording"],
-            [("moveTo", ((4, 7),)), ("lineTo", ((14, 7),)),
-             ("lineTo", ((14, 17),)), ("endPath", ())],
+            [
+                ("moveTo", ((4, 7),)),
+                ("lineTo", ((14, 7),)),
+                ("lineTo", ((14, 17),)),
+                ("endPath", ()),
+            ],
         )
 
     def test_identity_and_empty_recordings_preserve_scope(self) -> None:
@@ -74,8 +83,11 @@ class RecordingTransformTests(unittest.TestCase):
                 source = [("moveTo", ((1, 2),)), (operation, arguments)]
                 before = copy.deepcopy(source)
                 output = io.StringIO()
-                with contextlib.redirect_stdout(output), self.assertRaisesRegex(
-                    ValueError, "supports moveTo, lineTo and endPath only"
+                with (
+                    contextlib.redirect_stdout(output),
+                    self.assertRaisesRegex(
+                        ValueError, "supports moveTo, lineTo and endPath only"
+                    ),
                 ):
                     transform(source, (2, 0, 0, 2, 10, 0))
                 self.assertEqual(source, before)

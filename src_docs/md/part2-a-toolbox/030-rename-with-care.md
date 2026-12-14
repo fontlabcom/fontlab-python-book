@@ -132,12 +132,12 @@ Still no error, and the font is still untouched. The plan tells you what would h
 
 These are the other verdicts you may see, from the helper's source:
 
-| Verdict | What it means |
-|---|---|
-| `exists in font` | There's already a glyph with the new name. |
-| `duplicate target` | Two of your pairs want the same new name. |
-| `reserved glyph` | You tried to rename `.notdef` or `space`. Don't. |
-| `has auto layers` | FontLab builds this glyph automatically. |
+| Verdict            | What it means                                          |
+| ------------------ | ------------------------------------------------------ |
+| `exists in font`   | There's already a glyph with the new name.             |
+| `duplicate target` | Two of your pairs want the same new name.              |
+| `reserved glyph`   | You tried to rename `.notdef` or `space`. Don't.       |
+| `has auto layers`  | FontLab builds this glyph automatically.               |
 | `base of auto ...` | Some other glyph is built automatically from this one. |
 
 A row with any verdict but `ok` is skipped when you apply the plan. The rest go through.
@@ -196,8 +196,8 @@ There's no error for that today. It shows up later, when the font is exported, o
 So a rename has three parts, and the script does only the first:
 
 1. Rename the glyphs.
-2. Open the **Features** panel, search for the old suffix and fix what you find. Mira finds one line and fixes it by hand.
-3. Look at your kerning classes for the old names.
+1. Open the **Features** panel, search for the old suffix and fix what you find. Mira finds one line and fixes it by hand.
+1. Look at your kerning classes for the old names.
 
 Part 5 of this book deals with features and Part 4 with kerning, and by then you'll have scripts that check both. Until then, check by hand, and write the three parts in a comment at the top of the script so that the next person does too.
 
@@ -249,8 +249,8 @@ Mira reads the script through and is nearly ready to run it on the real Plum. Th
 ## Try it yourself
 
 1. Undo the rename so that you have `.alt` glyphs again. Add a glyph named `g.ss01` by hand, then run the script. What does the plan say for `g.alt`, and how many glyphs get renamed? Delete `g.ss01` afterward.
-2. Change the two suffixes so that the script turns `.ss01` back into `.alt`, and run it. You've written your own Undo. When would that be useful, given what you know from chapter 29 about how long **Edit > Undo** lasts?
-3. Before you run anything, work out on paper what `"a.alt.sc".replace(".alt", ".ss01")` gives, and what `"salt".replace("alt", "ss01")` gives. Then try both. One of them is fine. The other is a bug in waiting, and it's the subject of the next chapter.
+1. Change the two suffixes so that the script turns `.ss01` back into `.alt`, and run it. You've written your own Undo. When would that be useful, given what you know from chapter 29 about how long **Edit > Undo** lasts?
+1. Before you run anything, work out on paper what `"a.alt.sc".replace(".alt", ".ss01")` gives, and what `"salt".replace("alt", "ss01")` gives. Then try both. One of them is fine. The other is a bug in waiting, and it's the subject of the next chapter.
 
 ## Next
 

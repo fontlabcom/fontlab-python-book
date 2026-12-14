@@ -338,8 +338,8 @@ An object's drawer can hold a list, and a list has a length and an order that bo
 ## Try it yourself
 
 1. Add a third pair to `WANTED` that gives `U+2010`, the typographer's hyphen, to `hyphen`. A dictionary can't hold two entries for `"hyphen"`. Change `WANTED` so each name maps to a list of codes, and change `plan_extras` and the `todo` loop to match. What does the report print for `hyphen` afterward?
-2. Write `remove_code(codes, code)` that returns a new list without one code, using a comprehension from chapter 37. Check on a plain list that the one you passed in is unchanged. Then say what should happen if the code to remove is the first one, and make the function refuse that case by returning the list untouched.
-3. `len(codes) != len(set(codes))` is true when a list holds the same item twice. Chapter 25 introduced sets. Try it on `[32, 160, 160]`. FontLab is said to drop such repeats when a list is assigned, so a font should never show one. Add the test to `report` anyway and see that it finds nothing.
+1. Write `remove_code(codes, code)` that returns a new list without one code, using a comprehension from chapter 37. Check on a plain list that the one you passed in is unchanged. Then say what should happen if the code to remove is the first one, and make the function refuse that case by returning the list untouched.
+1. `len(codes) != len(set(codes))` is true when a list holds the same item twice. Chapter 25 introduced sets. Try it on `[32, 160, 160]`. FontLab is said to drop such repeats when a list is assigned, so a font should never show one. Add the test to `report` anyway and see that it finds nothing.
 
 ## Next
 

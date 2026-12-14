@@ -39,11 +39,11 @@ The inspected APIs use different master inputs. Fontport's font-level native ker
 
 Class-side vocabulary differs too. For the left-to-right examples in this chapter:
 
-| Vocabulary | First glyph in the pair | Second glyph in the pair |
-| --- | --- | --- |
-| UFO group prefix | `public.kern1.` | `public.kern2.` |
-| Glyphs-style group key | `@MMK_L_` | `@MMK_R_` |
-| Glyport glyph property supplying that key | `rightKerningGroup` | `leftKerningGroup` |
+| Vocabulary                                | First glyph in the pair | Second glyph in the pair |
+| ----------------------------------------- | ----------------------- | ------------------------ |
+| UFO group prefix                          | `public.kern1.`         | `public.kern2.`          |
+| Glyphs-style group key                    | `@MMK_L_`               | `@MMK_R_`                |
+| Glyport glyph property supplying that key | `rightKerningGroup`     | `leftKerningGroup`       |
 
 The property names describe the glyph edge facing its neighbor; the group-key names describe the glyph's position in the pair. UFO's specification uses logical first and second positions and also describes right-to-left text. This exercise stays left-to-right. Its class names do not represent an RTL or vertical-kerning implementation. [UFO specification: Kerning](https://unifiedfontobject.org/versions/ufo3/kerning.plist/); [Glyport source](https://github.com/fontlabcom/fontlab-glyport).
 

@@ -312,8 +312,8 @@ Tabular figures share one advance width, and `len(set(widths)) == 1` tests that.
 ## Try it yourself
 
 1. Work out on paper what `centered(28, 490, -4, 490)` gives, and what the Bold zero's two sidebearings are afterwards. Then run the line. A negative sidebearing goes through the sum like any other number: why does the ink come out larger than the box less 28?
-2. Change `plan_rows` so that each row carries the layer too, and `change` so that it unpacks every row into names, as the `for` lines in `main` do. The `zip` and the positions `row[2]` and `row[4]` should both disappear.
-3. Add `"percent"` to `SIGNS` and run the script, and answer No. What does it offer to do with the percent sign, which is 798 wide in the Regular? Take the name out again.
+1. Change `plan_rows` so that each row carries the layer too, and `change` so that it unpacks every row into names, as the `for` lines in `main` do. The `zip` and the positions `row[2]` and `row[4]` should both disappear.
+1. Add `"percent"` to `SIGNS` and run the script, and answer No. What does it offer to do with the percent sign, which is 798 wide in the Regular? Take the name out again.
 
 ## Next
 

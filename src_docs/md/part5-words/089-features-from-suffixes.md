@@ -315,8 +315,8 @@ A dictionary used as a table turns a choice you'd make by editing constants into
 ## Try it yourself
 
 1. Add a line to the dry run for every table entry the font has no glyphs for. Put `"case": "case"` in the table to test it. You'll need the keys of `TAGS` and the keys of the tally, and chapter 25's set subtraction.
-2. Make `A.sc` and `B.sc`. They belong under `c2sc`, capitals to small caps, and `smcp` should keep only lowercase bases and figures. Filter the pairs for `sc` into two lists with `base[0].isupper()`, and build two features from one suffix.
-3. Let the table map a tag to a list of suffixes: `{"ss01": ["ss01", "alt"]}`. Collect the pairs for every suffix in the list into one list, then call `feature_text` once. What does `feature_text` say when `a.alt` and `a.ss01` both exist? It's the error chapter 88 met: `Duplicate substitution source glyphs.`
+1. Make `A.sc` and `B.sc`. They belong under `c2sc`, capitals to small caps, and `smcp` should keep only lowercase bases and figures. Filter the pairs for `sc` into two lists with `base[0].isupper()`, and build two features from one suffix.
+1. Let the table map a tag to a list of suffixes: `{"ss01": ["ss01", "alt"]}`. Collect the pairs for every suffix in the list into one list, then call `feature_text` once. What does `feature_text` say when `a.alt` and `a.ss01` both exist? It's the error chapter 88 met: `Duplicate substitution source glyphs.`
 
 ## Next
 

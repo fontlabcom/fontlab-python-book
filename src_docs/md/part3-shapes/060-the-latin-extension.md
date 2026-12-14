@@ -139,9 +139,9 @@ An accent without a loop can't be hung on anything, as chapter 54 showed. The ci
 Here is the plan for the afternoon, as a list:
 
 1. Make two empty glyphs, `caron` and `dotaccent`, 500 wide, with their Unicode values.
-2. Draw the flipped circumflex into one and the dot into the other.
-3. Give each a `_top` loop.
-4. Hand over to the builder.
+1. Draw the flipped circumflex into one and the dot into the other.
+1. Give each a `_top` loop.
+1. Hand over to the builder.
 
 Each line is a function you could write from an earlier chapter, and `main` calls them in that order. Each stage also has to cope with a second run. If `caron` is in the font already, stage 1 leaves it off its list, and stages 2 and 3 work only on that list. Stage 2 also skips a layer that has an outline, for the day a run is interrupted halfway. Mira will run this on her own Plum, where her drawn caron is waiting, and the script mustn't draw a stand-in on top of it.
 
@@ -345,8 +345,8 @@ A script that has grown useful becomes a module: move its functions to a file th
 ## Try it yourself
 
 1. Run `check_direction.py` from chapter 45. It should have nothing to say about `caron` or `ccaron`. Then take `ReverseContourPen` out of `draw_caron`, delete the `caron` glyph and the fourteen letters that use it by hand, run `extend_latin.py` again, and run the check once more. What does it report? Put the pen back afterwards.
-2. Open `ccaron` and `ecircumflex` side by side in the Bold. The stand-in caron is as wide as the circumflex. A drawn caron is usually a little narrower and steeper. Write down two things you'd tell Mira to change, and notice that she can change them in one glyph.
-3. Add `"macron": 0x00AF` to `STAND_INS` and write `draw_macron`: a rectangle with `rect` from chapter 46, copied in, as wide as the circumflex's box and as thick as the hyphen. Add `Ā Amacron A macron` and `ā amacron a macron` to the recipe file. You'll have to change the `if` and `else` in `make_stand_ins` into a ladder with `elif`.
+1. Open `ccaron` and `ecircumflex` side by side in the Bold. The stand-in caron is as wide as the circumflex. A drawn caron is usually a little narrower and steeper. Write down two things you'd tell Mira to change, and notice that she can change them in one glyph.
+1. Add `"macron": 0x00AF` to `STAND_INS` and write `draw_macron`: a rectangle with `rect` from chapter 46, copied in, as wide as the circumflex's box and as thick as the hyphen. Add `Ā Amacron A macron` and `ā amacron a macron` to the recipe file. You'll have to change the `if` and `else` in `make_stand_ins` into a ladder with `elif`.
 
 ## Next
 

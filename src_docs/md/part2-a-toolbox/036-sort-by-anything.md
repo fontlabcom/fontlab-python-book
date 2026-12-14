@@ -253,13 +253,15 @@ unknown-color    1
 Each pair is `(status, count)`. The key picks the count, and `reverse=True` puts the biggest first. That's the pattern for every "top ten" you'll ever be asked for: count into a dictionary, take the items, sort by the second field, slice.
 
 ??? info "Going deeper: key functions in one line"
-    When you read other people's scripts you'll see key functions written in one line, with no `def` and no name:
+When you read other people's scripts you'll see key functions written in one line, with no `def` and no name:
 
-    ```python
-    sorted(rows, key=lambda row: row[2])
-    ```
+````
+```python
+sorted(rows, key=lambda row: row[2])
+```
 
-    `lambda` makes a small function on the spot. The part before the colon is its slot and the part after is what it returns. It does what `by_width` does. I've used `def` in this chapter because a name like `by_width` tells you what the sort is for, and because you can test a named function by itself. Use whichever you find easier to read.
+`lambda` makes a small function on the spot. The part before the colon is its slot and the part after is what it returns. It does what `by_width` does. I've used `def` in this chapter because a name like `by_width` tells you what the sort is for, and because you can test a named function by itself. Use whichever you find easier to read.
+````
 
 ## The whole script
 
@@ -349,8 +351,8 @@ Ines looks at the list, says the `v` is fine and the `H` isn't, and Mira fixes t
 ## Try it yourself
 
 1. Sort the six rows by right sidebearing, smallest first. Then write a key function `black_width(row)` that returns the width minus both sidebearings, and sort by that. Which of the six glyphs has the widest black shape?
-2. The digits in Plum all have the same width, 490. Select them and sort by width, then sort by name. In what order do they come out the first time, and why? Now write a key function that returns `(row[2], row[0])`, a tuple of width and name. What does `sorted` do with a key that's a tuple? Step 1 has the answer.
-3. Print the ten most common advance widths in the whole font, most common first, using the width tally from chapter 22 and the pattern from Step 6.
+1. The digits in Plum all have the same width, 490. Select them and sort by width, then sort by name. In what order do they come out the first time, and why? Now write a key function that returns `(row[2], row[0])`, a tuple of width and name. What does `sorted` do with a key that's a tuple? Step 1 has the answer.
+1. Print the ten most common advance widths in the whole font, most common first, using the width tally from chapter 22 and the pattern from Step 6.
 
 ## Next
 

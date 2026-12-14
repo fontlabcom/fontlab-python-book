@@ -350,8 +350,8 @@ A dictionary can hold a rule: the follower is the key, its model is the value, a
 ## Try it yourself
 
 1. The `b` and the `p` end with the round stroke the `o` ends with. Set `LEFT_LIKE = {}` and `RIGHT_LIKE = {"b": "o", "p": "o"}` and run the script. You should see four rows: Light widths from 523 to 520, Bold widths from 543 to 548. Before you answer Yes for the Bold, look at the Bold `o` itself: 30 on the left, 8 on the right. Is it a good model there? Say what copying from a bad model does.
-2. Open `accents.txt` from chapter 56, add the line `ğ gbreve g breve`, and run the builder from chapter 57. It should say `auto` for `gbreve` and show shifts of 9, 22 and 22. Open the Light `gbreve` and read the breve's shift there. Did FontLab follow the `g`?
-3. Add `"c": "o"` and `"e": "o"` to `LEFT_LIKE`. The Light `c` moves by -3 and the Light `e` by 2. Which accented letters does the second pass then bring into line, and which does it name as automatic? Only the ones you built yourself can get a row: `cacute`, `ccaron` and `ecaron`, if you made them in chapters 56 and 60.
+1. Open `accents.txt` from chapter 56, add the line `ğ gbreve g breve`, and run the builder from chapter 57. It should say `auto` for `gbreve` and show shifts of 9, 22 and 22. Open the Light `gbreve` and read the breve's shift there. Did FontLab follow the `g`?
+1. Add `"c": "o"` and `"e": "o"` to `LEFT_LIKE`. The Light `c` moves by -3 and the Light `e` by 2. Which accented letters does the second pass then bring into line, and which does it name as automatic? Only the ones you built yourself can get a row: `cacute`, `ccaron` and `ecaron`, if you made them in chapters 56 and 60.
 
 ## Next
 

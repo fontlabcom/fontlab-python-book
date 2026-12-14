@@ -56,14 +56,14 @@ A line like `5 > 3` is called a comparison. The two answers, `True` and `False`,
 
 There are six comparison signs. You'll use all of them before the year is over:
 
-| You type | It asks |
-| --- | --- |
-| `a > b` | is `a` greater than `b`? |
-| `a < b` | is `a` less than `b`? |
+| You type | It asks                                  |
+| -------- | ---------------------------------------- |
+| `a > b`  | is `a` greater than `b`?                 |
+| `a < b`  | is `a` less than `b`?                    |
 | `a >= b` | is `a` greater than `b`, or equal to it? |
-| `a <= b` | is `a` less than `b`, or equal to it? |
-| `a == b` | are `a` and `b` equal? |
-| `a != b` | are `a` and `b` different? |
+| `a <= b` | is `a` less than `b`, or equal to it?    |
+| `a == b` | are `a` and `b` equal?                   |
+| `a != b` | are `a` and `b` different?               |
 
 Look twice at the fifth one. Two equals signs. Step 3 is about what happens when you type one.
 
@@ -197,9 +197,9 @@ And what comes back is `True` or `False`. That's the kind of answer `if` wants.
 Before the script runs over the whole font, give it something to find. Mira starts her small caps with three placeholders, and you'll do the same.
 
 1. Click the Font window of `Plum-practice`.
-2. Choose **Font > New Glyph…**.
-3. Type the name `a.sc` and confirm.
-4. Do it twice more, for `b.sc` and `c.sc`.
+1. Choose **Font > New Glyph…**.
+1. Type the name `a.sc` and confirm.
+1. Do it twice more, for `b.sc` and `c.sc`.
 
 You now have three new cells with nothing drawn in them. The name `a.sc` is a convention: the part before the dot says which letter it is, and the part after the dot says which version. `sc` is short for small cap. The next chapter takes such names apart.
 
@@ -261,7 +261,7 @@ Four glyphs that no key on a keyboard reaches directly. The `.notdef` is the box
 Notice that the two lists overlap but aren't the same. `space` is empty and has a Unicode value. `.notdef` has a drawing and no Unicode value. "Empty" and "has no Unicode value" are different questions, and now you can ask either.
 
 ??? info "Going deeper: `is None`"
-    When you read other people's scripts, you'll see `if glyph.unicode is None:` more often than `== None`. Both work here. `is` asks "is this the very same thing?", and since Python keeps exactly one `None`, that's the stricter and more usual way to ask. Use whichever you can read aloud more comfortably. I'll write `is None` from now on.
+When you read other people's scripts, you'll see `if glyph.unicode is None:` more often than `== None`. Both work here. `is` asks "is this the very same thing?", and since Python keeps exactly one `None`, that's the stricter and more usual way to ask. Use whichever you can read aloud more comfortably. I'll write `is None` from now on.
 
 ## What you learned
 
@@ -270,8 +270,8 @@ A comparison such as `glyph.width > 800` is a question, and Python answers it wi
 ## Try it yourself
 
 1. Change the script from step 2 so it prints the glyphs that are 859 units wide or wider. Use `>=`. You should get seven names: `OE`, five W's and `emdash`.
-2. Change the script from step 6 so it counts the glyphs that do have a Unicode value, and prints only the count after the loop. Use `!=`. Add your number to the four glyphs from step 6. Do you get 208?
-3. In `empty_glyphs.py`, the `if` line picks the empty glyphs. Change it so the script counts the glyphs that are not empty, by comparing the answer with `False`. Don't save over the original.
+1. Change the script from step 6 so it counts the glyphs that do have a Unicode value, and prints only the count after the loop. Use `!=`. Add your number to the four glyphs from step 6. Do you get 208?
+1. In `empty_glyphs.py`, the `if` line picks the empty glyphs. Change it so the script counts the glyphs that are not empty, by comparing the answer with `False`. Don't save over the original.
 
 ## Next
 

@@ -281,8 +281,8 @@ Whether a feature is valid and whether it's complete are separate questions, and
 ## Try it yourself
 
 1. Add `"zero": ["Nd"]` to `WANTED` and run the script. The answer is 1 of 10 covered. Is that a fault in the feature? Say why a slashed-zero feature and this table don't fit together.
-2. Add a set `NO_SMALL_CAP = {"fi", "fl", "germandbls"}` at the top and subtract it from `should` when the tag is `smcp`. What does the last line of the report say now?
-3. Tobias wants words, not rows of letters. Take a list of ten words from the cookbook and print the ones that use only covered characters: a word passes when `set(word) - set(as_text(covered, characters))` is empty. Mind the dots that `as_text` may add.
+1. Add a set `NO_SMALL_CAP = {"fi", "fl", "germandbls"}` at the top and subtract it from `should` when the tag is `smcp`. What does the last line of the report say now?
+1. Tobias wants words, not rows of letters. Take a list of ten words from the cookbook and print the ones that use only covered characters: a word passes when `set(word) - set(as_text(covered, characters))` is empty. Mind the dots that `as_text` may add.
 
 ## Next
 

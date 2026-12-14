@@ -99,10 +99,10 @@ The y stays as it is. Plum's three masters share their x-height and cap height, 
 
 One formula checked against one anchor is a hunch. Plum has plenty of anchors that exist in all masters, so the rule can be tested on the lot. I took the seventeen glyphs with anchors that are drawn by hand and aren't borrowed by anything, 43 anchors in all, and predicted each Light position from the Regular one:
 
-| Rule | Right to the unit | Within 3 units |
-| --- | --- | --- |
-| Same x | 3 | 3 |
-| Scaled x | 14 | 36 |
+| Rule     | Right to the unit | Within 3 units |
+| -------- | ----------------- | -------------- |
+| Same x   | 3                 | 3              |
+| Scaled x | 14                | 36             |
 
 Scaling is much better and it isn't perfect. The seven it misses are of two kinds. `cedilla` sits at x 100 in every master, whatever the width: it's a parking place and no one moved it. `topRight` hangs at the right edge of a stem, and stems get thinner in the Light by more than the glyph gets narrower.
 
@@ -294,8 +294,8 @@ A position copied between masters has to be scaled by the two widths, and you mu
 ## Try it yourself
 
 1. Run the dry run with `TRUSTED = "Light"`. With Mira's anchors copied, it should find nothing. Delete the `top` from the Regular of `AE`, run again, and compare the number it offers with 426, where the anchor was. It says 425. Where did the unit go?
-2. In the Bold, the `acute` of `ae` sits at 376, which is 19 to the right of the Regular's 357, though the widths are equal. The scaling rule can't know that. Write `beside(layer, source, name, model)` that places a missing anchor as far from the target's `model` anchor as it is in the source: for `top` with `acute` as model, 20 to the right. It should give 372, 396 and 415 for the Light `ae`, the Bold `ae` and the Light `AE`.
-3. Make the script report anchors that exist in both masters and sit more than 10 units from where the rule would put them. Change nothing. On Plum as shipped, which anchor names fill the list?
+1. In the Bold, the `acute` of `ae` sits at 376, which is 19 to the right of the Regular's 357, though the widths are equal. The scaling rule can't know that. Write `beside(layer, source, name, model)` that places a missing anchor as far from the target's `model` anchor as it is in the source: for `top` with `acute` as model, 20 to the right. It should give 372, 396 and 415 for the Light `ae`, the Bold `ae` and the Light `AE`.
+1. Make the script report anchors that exist in both masters and sit more than 10 units from where the rule would put them. Change nothing. On Plum as shipped, which anchor names fill the list?
 
 ## Next
 

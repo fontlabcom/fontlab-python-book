@@ -10,7 +10,9 @@ from pathlib import Path
 import re
 import unittest
 
-CHAPTER = Path(__file__).resolve().parents[1] / "src_docs/md/15-identify-the-location.md"
+CHAPTER = (
+    Path(__file__).resolve().parents[1] / "src_docs/md/15-identify-the-location.md"
+)
 
 
 class VariationIllustrationTests(unittest.TestCase):
@@ -28,8 +30,11 @@ class VariationIllustrationTests(unittest.TestCase):
 
     def test_exact_output_and_math_only_import(self) -> None:
         self.assertEqual(self.output, self.expected)
-        imports = [n for n in ast.walk(ast.parse(self.code))
-                   if isinstance(n, (ast.Import, ast.ImportFrom))]
+        imports = [
+            n
+            for n in ast.walk(ast.parse(self.code))
+            if isinstance(n, (ast.Import, ast.ImportFrom))
+        ]
         self.assertEqual(len(imports), 1)
         self.assertIsInstance(imports[0], ast.ImportFrom)
         self.assertEqual(imports[0].module, "math")
@@ -38,8 +43,10 @@ class VariationIllustrationTests(unittest.TestCase):
         sample = self.namespace["sample_width"]
         left, right = self.namespace["light"], self.namespace["bold"]
         for user, fraction, design, width in [
-            (300, 0, 0, 500), (400, 0.25, 25, 550),
-            (500, 0.5, 50, 600), (700, 1, 100, 700),
+            (300, 0, 0, 500),
+            (400, 0.25, 25, 550),
+            (500, 0.5, 50, 600),
+            (700, 1, 100, 700),
             (450.5, 0.37625, 37.625, 575.25),
         ]:
             with self.subTest(user=user):
@@ -64,7 +71,9 @@ class VariationIllustrationTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "increase"):
             sample(500, self.namespace["bold"], self.namespace["light"])
 
-    def test_source_names_and_inputs_are_preserved_without_result_aliasing(self) -> None:
+    def test_source_names_and_inputs_are_preserved_without_result_aliasing(
+        self,
+    ) -> None:
         sample = self.namespace["sample_width"]
         left, right = deepcopy((self.namespace["light"], self.namespace["bold"]))
         left["name"], right["name"] = "First source", "Second source"

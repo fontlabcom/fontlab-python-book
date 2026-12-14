@@ -297,10 +297,10 @@ The last line prints the version name. When the typesetter writes back in a mont
 The script says "ready for the hand tests", and it chose those words with care. Python in FontLab can't press Compile and can't set a line of text. A person does these, every time:
 
 1. Open **Window > Panels > Features** and click **Compile**. Read the Output panel.
-2. In a Glyph window, type `İSTANBUL` with capital spacing on. The capitals of chapter 91 should stand apart evenly.
-3. Type `1/2` and `3/16` with fractions on. Chapter 92's feature text has never been compiled by me, so this is the test I trust least.
-4. Type `abcdefgh` with small caps on, then `fi ff ffi`.
-5. If you did exercise 3 of chapter 88, look at what you wrote down about Undo.
+1. In a Glyph window, type `İSTANBUL` with capital spacing on. The capitals of chapter 91 should stand apart evenly.
+1. Type `1/2` and `3/16` with fractions on. Chapter 92's feature text has never been compiled by me, so this is the test I trust least.
+1. Type `abcdefgh` with small caps on, then `fi ff ffi`.
+1. If you did exercise 3 of chapter 88, look at what you wrote down about Undo.
 
 Then export the font, install it, and set a paragraph in a program that isn't FontLab. Part 6 turns the export into a script. The looking stays with you.
 
@@ -323,8 +323,8 @@ Checks that take the same arguments and return the same pair, a count and a list
 ## Try it yourself
 
 1. Add a sixth check: every glyph with a Unicode value has a name that chapter 82's rule would give it. Start with the letters only.
-2. Guard the last line of `check_features.py` with `if __name__ == "__main__":` from chapter 33. Now `import check_features` is safe. Call its `check_feature` from the pre-flight for each feature.
-3. Write the report to `reports/preflight-<version>.txt` as well as printing it, with chapter 26's file writing. Collect the lines in a list first.
+1. Guard the last line of `check_features.py` with `if __name__ == "__main__":` from chapter 33. Now `import check_features` is safe. Call its `check_feature` from the pre-flight for each feature.
+1. Write the report to `reports/preflight-<version>.txt` as well as printing it, with chapter 26's file writing. Collect the lines in a list first.
 
 ## Next
 

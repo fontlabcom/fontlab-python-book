@@ -267,8 +267,8 @@ FontLab's packages also have a `close` method of their own. The notes kept with 
 ## Try it yourself
 
 1. Mend "1 masters". Chapter 40's one-line `if` will do: `"master" if masters == 1 else "masters"`.
-2. Oskar's question was which families have more than one weight. Have `look_at` return the family name and the master count as a tuple, tally the largest count for each family in a dictionary, and print the families where it's above 1.
-3. Add the year to each line. It's in the file name: `path.stem.split("-")[1]` for `Bramble-2011-a.vfc`. Which four files does that give no year for, and what should the script print for them?
+1. Oskar's question was which families have more than one weight. Have `look_at` return the family name and the master count as a tuple, tally the largest count for each family in a dictionary, and print the families where it's above 1.
+1. Add the year to each line. It's in the file name: `path.stem.split("-")[1]` for `Bramble-2011-a.vfc`. Which four files does that give no year for, and what should the script print for them?
 
 ## Next
 

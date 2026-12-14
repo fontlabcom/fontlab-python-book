@@ -223,9 +223,11 @@ NameError: name 'totl' is not defined. Did you mean: 'total'?
 That's the letter of complaint you needed. It names the typo and even suggests the spelling. An error message is the most useful thing Python gives you, so catch only the one error you expect and can do something about. Let every other error through.
 
 ??? info "Going deeper: guard or try?"
-    The two tools overlap, and you'll see both styles in other people's scripts. In this book the habit is: guard when a cheap question answers it (`is None`, `len(font) == 0`, `name in names`), and use `try` when the only way to find out is to attempt the thing: turning text into a number, opening a file, asking a server. Keep the `try` block short, one or two lines. The more lines it holds, the more unrelated mistakes it can hide.
+The two tools overlap, and you'll see both styles in other people's scripts. In this book the habit is: guard when a cheap question answers it (`is None`, `len(font) == 0`, `name in names`), and use `try` when the only way to find out is to attempt the thing: turning text into a number, opening a file, asking a server. Keep the `try` block short, one or two lines. The more lines it holds, the more unrelated mistakes it can hide.
 
-    One more guard belongs in `Friday Report.py`. A new font with no glyphs in it isn't `None`, and I haven't tried what `font[0]` in `widest_glyph` does there. A second guard after the first, `if len(font) == 0:`, with its own message and its own `return`, covers that.
+```
+One more guard belongs in `Friday Report.py`. A new font with no glyphs in it isn't `None`, and I haven't tried what `font[0]` in `widest_glyph` does there. A second guard after the first, `if len(font) == 0:`, with its own message and its own `return`, covers that.
+```
 
 ## What you learned
 
@@ -234,8 +236,8 @@ That's the letter of complaint you needed. It names the typo and even suggests t
 ## Try it yourself
 
 1. Give `wide_glyphs.py` in the `Halfmoon` folder the same treatment: a `main()` with a guard that prints "Wide Glyphs: open a font first." Close every font and choose it from the menu.
-2. Add the cell `"12.5"` to Tomas's list and run the script from step 5. `int()` refuses it, because it isn't a whole number. Check that the report says so and that the total hasn't changed.
-3. Write a function `glyph_width(font, name)` that returns the glyph's width, or `None` when the font has no glyph of that name. Try it with `"A"` and with `"Q.sc"`.
+1. Add the cell `"12.5"` to Tomas's list and run the script from step 5. `int()` refuses it, because it isn't a whole number. Check that the report says so and that the total hasn't changed.
+1. Write a function `glyph_width(font, name)` that returns the glyph's width, or `None` when the font has no glyph of that name. Try it with `"A"` and with `"Q.sc"`.
 
 ## Next
 

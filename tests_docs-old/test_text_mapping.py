@@ -9,7 +9,9 @@ from pathlib import Path
 import re
 import unittest
 
-CHAPTER = Path(__file__).resolve().parents[1] / "src_docs/md/25-mapping-is-not-shaping.md"
+CHAPTER = (
+    Path(__file__).resolve().parents[1] / "src_docs/md/25-mapping-is-not-shaping.md"
+)
 
 
 class TextMappingTests(unittest.TestCase):
@@ -29,10 +31,15 @@ class TextMappingTests(unittest.TestCase):
     def test_output_matches_and_calls_only_assignment_reporting(self) -> None:
         self.assertEqual(self.output, self.expected)
         tree = ast.parse(self.code)
-        self.assertFalse(any(isinstance(n, (ast.Import, ast.ImportFrom)) for n in ast.walk(tree)))
+        self.assertFalse(
+            any(isinstance(n, (ast.Import, ast.ImportFrom)) for n in ast.walk(tree))
+        )
         for call in (n for n in ast.walk(tree) if isinstance(n, ast.Call)):
             if isinstance(call.func, ast.Name):
-                self.assertIn(call.func.id, {"assignment_rows", "enumerate", "ord", "len", "tuple", "print"})
+                self.assertIn(
+                    call.func.id,
+                    {"assignment_rows", "enumerate", "ord", "len", "tuple", "print"},
+                )
             else:
                 self.assertIsInstance(call.func, ast.Attribute)
                 self.assertIn(call.func.attr, {"items", "append"})
@@ -42,14 +49,21 @@ class TextMappingTests(unittest.TestCase):
         self.assertEqual(self.rows("A", {}), [(0, 65, "missing", ())])
 
     def test_multiple_assignments_reach_one_name_independently(self) -> None:
-        self.assertEqual(self.rows(" \u00a0", {"space": (0x20, 0xA0)}), [
-            (0, 0x20, "unique", ("space",)), (1, 0xA0, "unique", ("space",)),
-        ])
+        self.assertEqual(
+            self.rows(" \u00a0", {"space": (0x20, 0xA0)}),
+            [
+                (0, 0x20, "unique", ("space",)),
+                (1, 0xA0, "unique", ("space",)),
+            ],
+        )
 
     def test_ambiguous_assignments_keep_all_names_in_inventory_order(self) -> None:
-        self.assertEqual(self.rows("A", {"A.backup": (65,), "A": (65,)}), [
-            (0, 65, "ambiguous", ("A.backup", "A")),
-        ])
+        self.assertEqual(
+            self.rows("A", {"A.backup": (65,), "A": (65,)}),
+            [
+                (0, 65, "ambiguous", ("A.backup", "A")),
+            ],
+        )
 
     def test_duplicate_code_in_one_entry_is_still_one_candidate(self) -> None:
         self.assertEqual(self.rows("A", {"A": (65, 65)}), [(0, 65, "unique", ("A",))])
@@ -61,20 +75,31 @@ class TextMappingTests(unittest.TestCase):
     def test_precomposed_and_decomposed_inputs_are_not_normalized(self) -> None:
         inventory = {"A": (65,), "acutecomb": (0x301,)}
         self.assertEqual(self.rows("\u00c1", inventory), [(0, 0xC1, "missing", ())])
-        self.assertEqual(self.rows("A\u0301", inventory), [
-            (0, 65, "unique", ("A",)), (1, 0x301, "unique", ("acutecomb",)),
-        ])
+        self.assertEqual(
+            self.rows("A\u0301", inventory),
+            [
+                (0, 65, "unique", ("A",)),
+                (1, 0x301, "unique", ("acutecomb",)),
+            ],
+        )
 
     def test_supplementary_codepoint_is_one_python_position(self) -> None:
-        self.assertEqual(self.rows("\U0001f642A", {}), [
-            (0, 0x1F642, "missing", ()), (1, 65, "missing", ()),
-        ])
+        self.assertEqual(
+            self.rows("\U0001f642A", {}),
+            [
+                (0, 0x1F642, "missing", ()),
+                (1, 65, "missing", ()),
+            ],
+        )
         self.assertEqual(f"{0x1F642:04X}", "1F642")
 
     def test_zero_codepoint_is_not_treated_as_missing_by_truthiness(self) -> None:
-        self.assertEqual(self.rows("\x00", {"zero-code-example": (0,)}), [
-            (0, 0, "unique", ("zero-code-example",)),
-        ])
+        self.assertEqual(
+            self.rows("\x00", {"zero-code-example": (0,)}),
+            [
+                (0, 0, "unique", ("zero-code-example",)),
+            ],
+        )
 
     def test_repeated_input_keeps_positions_without_changing_inventory(self) -> None:
         inventory = {"A": [65], "A.backup": [65], "B": [66]}

@@ -456,8 +456,8 @@ A recipe file keeps the list of what to build outside the script, where the pers
 ## Try it yourself
 
 1. Add one `print` line before each `continue` in `main`, so that the script names every recipe it skips and says whether the base, the accent or the anchors were the trouble. How many are skipped for each reason? Which three accents does Mira have to draw?
-2. Slovak needs `ŕ` and `Ŕ`, an `r` and an `R` with an acute. Add two recipes with the names `racute` and `Racute` and run the script. I get shifts of -75, -50 and -40 for the small one. Set the word *vŕba* and look at it in the Bold.
-3. Slovak also needs `ĺ`, an `l` with an acute. Add the recipe, let the script build `lacute`, and open it. Something is wrong. Print the anchors of `l` and the box of `l`, compare the height of the `acute` peg with the height of the stem, and say what you'd change. The script did what the anchors said. Was the script wrong?
+1. Slovak needs `ŕ` and `Ŕ`, an `r` and an `R` with an acute. Add two recipes with the names `racute` and `Racute` and run the script. I get shifts of -75, -50 and -40 for the small one. Set the word *vŕba* and look at it in the Bold.
+1. Slovak also needs `ĺ`, an `l` with an acute. Add the recipe, let the script build `lacute`, and open it. Something is wrong. Print the anchors of `l` and the box of `l`, compare the height of the `acute` peg with the height of the stem, and say what you'd change. The script did what the anchors said. Was the script wrong?
 
 ## Next
 

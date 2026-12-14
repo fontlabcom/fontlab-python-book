@@ -227,13 +227,13 @@ Save it as `Add Glyphs From List.py` in `Scripts/Halfmoon/`. The collecting part
 
 Here's what Mira reads out to Ines. First, the menu. These are in `Scripts/Halfmoon/`, and anyone in the studio can run them without opening a file:
 
-| Command | What it does | Changes the font? |
-|---|---|---|
-| Inventory | counts glyphs, empty glyphs, Unicode values and small caps | no |
-| Friday Report | prints the week's numbers and saves them in `reports` | no |
-| Widest First | lists metrics of the selected glyphs and the most lopsided | no |
-| Rename Suffix | renames one suffix to another, after asking | yes, one Undo step |
-| Add Glyphs From List | adds empty glyphs named in a text file, after asking | yes, one Undo step each |
+| Command              | What it does                                               | Changes the font?       |
+| -------------------- | ---------------------------------------------------------- | ----------------------- |
+| Inventory            | counts glyphs, empty glyphs, Unicode values and small caps | no                      |
+| Friday Report        | prints the week's numbers and saves them in `reports`      | no                      |
+| Widest First         | lists metrics of the selected glyphs and the most lopsided | no                      |
+| Rename Suffix        | renames one suffix to another, after asking                | yes, one Undo step      |
+| Add Glyphs From List | adds empty glyphs named in a text file, after asking       | yes, one Undo step each |
 
 Look at the third column. Three of the five can't hurt anything. The two that change the font ask first, check before they act, and say how to take the change back. You can now see chapters 29 to 31 and chapter 39 as one lesson spread over four days.
 
@@ -407,8 +407,8 @@ A script that other people run is mostly guards, questions and news around a few
 ## Try it yourself
 
 1. Give each new glyph the width of its parent instead of 500: `d.sc` gets the width of `d`, and `zero.sc` the width of `zero`. You'll need `split` from chapter 9, a lookup like the one in chapter 21, and a decision about what to do when the parent isn't in the font. Use the same width in all three masters for now.
-2. Add a sixth command to the menu: `Status Report`, which pastes in the colours-and-tally snippet and prints `status_tally(font)` sorted by count, largest first, as chapter 36 showed. It's a script of about ten lines. Does it need to ask anything? Does it need a guard?
-3. Go through the scripts in your `scripting-book` folder from Part 1 and pick one that still has its own copy of `is_empty` or its own loop for the widest glyph. Replace that copy with the snippet from this chapter, and check that its output hasn't changed. Did the old copy differ from the snippet? Where?
+1. Add a sixth command to the menu: `Status Report`, which pastes in the colours-and-tally snippet and prints `status_tally(font)` sorted by count, largest first, as chapter 36 showed. It's a script of about ten lines. Does it need to ask anything? Does it need a guard?
+1. Go through the scripts in your `scripting-book` folder from Part 1 and pick one that still has its own copy of `is_empty` or its own loop for the widest glyph. Replace that copy with the snippet from this chapter, and check that its output hasn't changed. Did the old copy differ from the snippet? Where?
 
 ## Next
 

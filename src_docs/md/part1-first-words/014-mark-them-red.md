@@ -69,13 +69,13 @@ A script changed the font for the first time in this book, and the change is as 
 
 Why is `1` red? FontLab stores a mark as one number, and the number is a position on the color wheel. The wheel runs through 360 degrees: red at the start, then yellow, green, cyan, blue, magenta and back to red. The mark is the position plus one, so that `0` stays free to mean "no mark".
 
-| Mark | Color |
-|---|---|
-| 0 | none |
-| 1 | red |
-| 61 | yellow |
-| 121 | green |
-| 241 | blue |
+| Mark | Color  |
+| ---- | ------ |
+| 0    | none   |
+| 1    | red    |
+| 61   | yellow |
+| 121  | green  |
+| 241  | blue   |
 
 Try a few. Change the `1` in your script to `121` and run it, then to `241`. Then set it back to `0`, and the cell goes plain again.
 
@@ -156,9 +156,11 @@ One more thing about the space. It's marked red as "not drawn yet", and it'll ne
 When Mira draws the `a.sc`, the cell will stay red until somebody changes it. A mark doesn't follow the drawing, and it only changes when a person or a script sets it again. That's why a marking script is one you run again and again, and why it should also clear the marks that are no longer true. Exercise 3 does that.
 
 ??? info "Going deeper: grays, and marks on layers"
-    The numbers 1 to 360 are the color wheel. The numbers from 1001 to 1255 are a scale of grays, from dark to light, for marks that should stay quiet. Other numbers aren't valid marks.
+The numbers 1 to 360 are the color wheel. The numbers from 1001 to 1255 are a scale of grays, from dark to light, for marks that should stay quiet. Other numbers aren't valid marks.
 
-    The plain glyph you get from `font["space"]` has a `mark` drawer of its own, and it holds the same value. This book writes marks through the richer glyph, because the richer glyph is what you'll use for every other change to a glyph in parts 2 and 3. A glyph can also carry a different mark on each of its layers. Part 6 is about fonts with more than one layer.
+```
+The plain glyph you get from `font["space"]` has a `mark` drawer of its own, and it holds the same value. This book writes marks through the richer glyph, because the richer glyph is what you'll use for every other change to a glyph in parts 2 and 3. A glyph can also carry a different mark on each of its layers. Part 6 is about fonts with more than one layer.
+```
 
 ## What you learned
 
@@ -167,8 +169,8 @@ A drawer on the left side of `=` gets a new value, in the same way a box does, a
 ## Try it yourself
 
 1. Mark every glyph that has no Unicode value in green. The test is in chapter 8. How many cells turn green, and which glyphs end up green that were red before?
-2. Change `mark_empty.py` so that it doesn't mark the space: join the empty test with a second test on the glyph's name, using `and` from chapter 13. It should report `Marked 3 of 208`.
-3. Write `clear_marks.py`: a loop that sets every glyph's mark to `0` and counts how many glyphs had a mark other than `0` before. Save the font first, run it, and then decide whether to revert.
+1. Change `mark_empty.py` so that it doesn't mark the space: join the empty test with a second test on the glyph's name, using `and` from chapter 13. It should report `Marked 3 of 208`.
+1. Write `clear_marks.py`: a loop that sets every glyph's mark to `0` and counts how many glyphs had a mark other than `0` before. Save the font first, run it, and then decide whether to revert.
 
 ## Next
 

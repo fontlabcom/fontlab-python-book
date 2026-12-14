@@ -325,8 +325,8 @@ A feature can hold several lookups, which run in order, each over the whole row 
 ## Try it yourself
 
 1. The typesetter might type the real fraction bar, U+2044, in place of a slash. Does stage one need a rule for it? Give the `fraction` glyph its code point first (`fix_unicodes.py` from chapter 83 may propose it), then say which glyph the row already holds.
-2. Write `shape(text)`, a function that plays the two stages on a list of glyph names: stage one with a comprehension, stage two with `range(1, len(row))` and a test on `row[i - 1]`. Try it on `["three", "slash", "one", "six"]`. Then swap the stages and see what comes out.
-3. The cookbook also uses ½ as a single character in a few headings. Does the font have `onehalf`? If it does, would you add `sub one slash two by onehalf;` to `frac`, and in which stage?
+1. Write `shape(text)`, a function that plays the two stages on a list of glyph names: stage one with a comprehension, stage two with `range(1, len(row))` and a test on `row[i - 1]`. Try it on `["three", "slash", "one", "six"]`. Then swap the stages and see what comes out.
+1. The cookbook also uses ½ as a single character in a few headings. Does the font have `onehalf`? If it does, would you add `sub one slash two by onehalf;` to `frac`, and in which stage?
 
 ## Next
 

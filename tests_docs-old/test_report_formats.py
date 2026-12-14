@@ -11,7 +11,10 @@ from pathlib import Path
 import re
 import unittest
 
-CHAPTER = Path(__file__).resolve().parents[1] / "src_docs/md/21-make-the-report-reproducible.md"
+CHAPTER = (
+    Path(__file__).resolve().parents[1]
+    / "src_docs/md/21-make-the-report-reproducible.md"
+)
 
 
 class ReportFormatTests(unittest.TestCase):
@@ -31,31 +34,52 @@ class ReportFormatTests(unittest.TestCase):
     def test_exact_output_and_only_serialization_imports(self) -> None:
         self.assertEqual(self.output, self.expected)
         tree = ast.parse(self.code)
-        imports = [n for n in ast.walk(tree) if isinstance(n, (ast.Import, ast.ImportFrom))]
+        imports = [
+            n for n in ast.walk(tree) if isinstance(n, (ast.Import, ast.ImportFrom))
+        ]
         self.assertTrue(all(isinstance(n, ast.Import) for n in imports))
-        self.assertEqual({a.name for n in imports for a in n.names}, {"csv", "io", "json"})
+        self.assertEqual(
+            {a.name for n in imports for a in n.names}, {"csv", "io", "json"}
+        )
         for call in (n for n in ast.walk(tree) if isinstance(n, ast.Call)):
             self.assertTrue(
-                isinstance(call.func, ast.Name) and call.func.id in {"render_report", "print"}
-                or isinstance(call.func, ast.Attribute) and call.func.attr in {
-                    "dumps", "StringIO", "writer", "writerow", "getvalue"
-                }, ast.dump(call))
+                isinstance(call.func, ast.Name)
+                and call.func.id in {"render_report", "print"}
+                or isinstance(call.func, ast.Attribute)
+                and call.func.attr
+                in {"dumps", "StringIO", "writer", "writerow", "getvalue"},
+                ast.dump(call),
+            )
 
     def test_json_preserves_scope_zero_and_missing_width(self) -> None:
         rows = [{"label": "zero", "width": 0}, {"label": "unknown", "width": None}]
         text, _ = self.render(rows)
-        self.assertEqual(json.loads(text), {"schema": 1, "font": "Fictional Orchard",
-                                           "master": "Regular", "units": "font units",
-                                           "records": rows})
+        self.assertEqual(
+            json.loads(text),
+            {
+                "schema": 1,
+                "font": "Fictional Orchard",
+                "master": "Regular",
+                "units": "font units",
+                "records": rows,
+            },
+        )
         self.assertTrue(text.endswith("\n"))
 
     def test_csv_preserves_status_and_quotes_special_labels(self) -> None:
-        rows = [{"label": 'é, "sample"\nline', "width": 0},
-                {"label": "missing", "width": None}]
+        rows = [
+            {"label": 'é, "sample"\nline', "width": 0},
+            {"label": "missing", "width": None},
+        ]
         _, text = self.render(rows)
         parsed = list(csv.DictReader(io.StringIO(text, newline="")))
-        self.assertEqual(parsed, [{"label": rows[0]["label"], "width": "0", "status": "present"},
-                                  {"label": "missing", "width": "", "status": "missing"}])
+        self.assertEqual(
+            parsed,
+            [
+                {"label": rows[0]["label"], "width": "0", "status": "present"},
+                {"label": "missing", "width": "", "status": "missing"},
+            ],
+        )
         self.assertNotIn("\r", text)
 
     def test_empty_records_keep_schema_and_csv_header(self) -> None:
@@ -79,12 +103,16 @@ class ReportFormatTests(unittest.TestCase):
         first = self.render(rows)
         self.assertEqual(first, self.render(rows))
         self.assertEqual(rows, before)
-        self.assertEqual([r["label"] for r in json.loads(first[0])["records"]], ["z", "a"])
+        self.assertEqual(
+            [r["label"] for r in json.loads(first[0])["records"]], ["z", "a"]
+        )
         self.assertEqual(first[0].encode("utf-8"), self.render(rows)[0].encode("utf-8"))
 
     def test_equal_json_data_can_have_different_bytes(self) -> None:
         text, _ = self.render([{"label": "é", "width": 0}])
-        alternate = json.dumps(json.loads(text), ensure_ascii=True, separators=(",", ":"))
+        alternate = json.dumps(
+            json.loads(text), ensure_ascii=True, separators=(",", ":")
+        )
         self.assertEqual(json.loads(text), json.loads(alternate))
         self.assertNotEqual(text.encode("utf-8"), alternate.encode("utf-8"))
 

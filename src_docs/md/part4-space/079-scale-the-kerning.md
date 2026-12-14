@@ -269,8 +269,8 @@ To change how strong a whole master's kerning is, multiply every value by one pe
 ## Try it yourself
 
 1. Without writing anything, find out how many pairs of the Bold would be removed at 3 per cent. Change `PERCENT`, and change the guard for the moment so that it lets you. Put both back afterwards.
-2. Add a constant `ONLY_NEGATIVE = True`. When it's on, `scale_plan` should leave the positive pairs alone. You'll need one more `if` with `continue`. How many pairs change now?
-3. `kerning_edit.round_to(value, step)` snaps a value to a multiple of `step`, with the same rule for halves. Write a plan that rounds every Bold pair to a multiple of 5 and print how many would change. Don't write it. Some designers keep all kerning on a grid like that, and some think it throws away good work.
+1. Add a constant `ONLY_NEGATIVE = True`. When it's on, `scale_plan` should leave the positive pairs alone. You'll need one more `if` with `continue`. How many pairs change now?
+1. `kerning_edit.round_to(value, step)` snaps a value to a multiple of `step`, with the same rule for halves. Write a plan that rounds every Bold pair to a multiple of 5 and print how many would change. Don't write it. Some designers keep all kerning on a grid like that, and some think it throws away good work.
 
 ## Next
 

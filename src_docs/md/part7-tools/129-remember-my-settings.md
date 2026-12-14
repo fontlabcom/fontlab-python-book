@@ -332,8 +332,8 @@ A tool remembers across sessions by writing a small JSON file in FontLab's user 
 ## Try it yourself
 
 1. Add a **Forget** button that saves `DEFAULTS` and sets both boxes back to 0. Which of the functions you already have does all the work?
-2. Give the Sidebearings panel from chapter 128 a drawer of its own under its key, `tools.sidebearings`, holding the number of milliseconds between looks. Change it in the file by hand, run the panel, and check with `EVERY` printed that it took. What should the panel do with 0?
-3. Change the 12 in the file to `true` and run the tool. The box says 0. Now change the test in `load_settings` to `isinstance(mine[name], type(defaults[name]))` and run it again. What does the box say, and what does that tell you about `True` and whole numbers?
+1. Give the Sidebearings panel from chapter 128 a drawer of its own under its key, `tools.sidebearings`, holding the number of milliseconds between looks. Change it in the file by hand, run the panel, and check with `EVERY` printed that it took. What should the panel do with 0?
+1. Change the 12 in the file to `true` and run the tool. The box says 0. Now change the test in `load_settings` to `isinstance(mine[name], type(defaults[name]))` and run it again. What does the box say, and what does that tell you about `True` and whole numbers?
 
 ## Next
 

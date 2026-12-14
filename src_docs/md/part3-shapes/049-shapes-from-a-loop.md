@@ -314,8 +314,8 @@ On Oskar's sheet nothing gets crossed out. Mira adds a line of her own at the bo
 ## Try it yourself
 
 1. Before you run each of these, write down what you expect: `list(range(4))`, `list(range(2, 9, 3))`, `list(range(10, 0, -3))`, `list(range(5, 0))`. The third counts down. The fourth gives an empty list and no error, and a loop over it runs zero times. Why is that worth remembering when a script seems to do nothing?
-2. Change `COUNT` to 5, undo the drawing and run `dot_row.py` again. The widths should be 800, 1150 and 1300. Which lines of the script did you have to touch? Then work out by hand, for each master, how wide Plum's `ellipsis` would have to be for rows of it to keep the beat, and compare with the 513, 684 and 684 it has.
-3. Draw a colon without typing a single y coordinate. Make an empty glyph `colon.new`, and use `range` with a step to place two dots, one above the other, at the heights of Plum's own colon: the centers in the Regular are at 50 and 428. You'll need a range that goes up the y axis. What are its three numbers?
+1. Change `COUNT` to 5, undo the drawing and run `dot_row.py` again. The widths should be 800, 1150 and 1300. Which lines of the script did you have to touch? Then work out by hand, for each master, how wide Plum's `ellipsis` would have to be for rows of it to keep the beat, and compare with the 513, 684 and 684 it has.
+1. Draw a colon without typing a single y coordinate. Make an empty glyph `colon.new`, and use `range` with a step to place two dots, one above the other, at the heights of Plum's own colon: the centers in the Regular are at 50 and 428. You'll need a range that goes up the y axis. What are its three numbers?
 
 ## Next
 

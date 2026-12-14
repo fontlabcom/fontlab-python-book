@@ -229,8 +229,8 @@ A function is a thing you can hand to another function, and you hand it over by 
 ## Try it yourself
 
 1. Change the title from `"Widen"` to `"Widen space by 20"` and run the script. What does the Edit menu show? Then set `AMOUNT = -20`. Is "Widen" still an honest title? Build the title from `AMOUNT` with an f-string so that it can't lie.
-2. Write a `narrow` function next to `widen` that subtracts `AMOUNT`. Commit `widen`, then commit `narrow`. How many Undo steps are there now, and in what order do they come back?
-3. Add a third line to `twice` from Step 2 so that it becomes `three_times`, and hand it a function of your own that prints the name of the current glyph. Then hand it `print`. What happens, and why is that not an error?
+1. Write a `narrow` function next to `widen` that subtracts `AMOUNT`. Commit `widen`, then commit `narrow`. How many Undo steps are there now, and in what order do they come back?
+1. Add a third line to `twice` from Step 2 so that it becomes `three_times`, and hand it a function of your own that prints the name of the current glyph. Then hand it `print`. What happens, and why is that not an error?
 
 ## Next
 

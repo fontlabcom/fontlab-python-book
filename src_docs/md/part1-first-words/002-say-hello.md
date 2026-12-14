@@ -242,7 +242,7 @@ To get it back later, use the same menu and choose **Open Script**. To start wit
 In chapter 18 we move your scripts to a place where FontLab lists them in its **Scripts** menu, so you can run them without opening the panel at all. A folder on your desktop is fine until then.
 
 ??? info "Going deeper: the Console"
-    The Scripting panel's toolbar has a toggle called **Console panel**. Turn it on and you get a prompt that looks like `py>`. Type a line of Python there, press ++return++ (++enter++ on Windows), and it runs at once. The Console is handy for one-line questions. This book uses the main editor, because a script you can save is a script you can run again.
+The Scripting panel's toolbar has a toggle called **Console panel**. Turn it on and you get a prompt that looks like `py>`. Type a line of Python there, press ++return++ (++enter++ on Windows), and it runs at once. The Console is handy for one-line questions. This book uses the main editor, because a script you can save is a script you can run again.
 
 ## What you learned
 
@@ -251,8 +251,8 @@ You know where Python goes in FontLab and where the answers come out. You can pr
 ## Try it yourself
 
 1. Write a script that prints your name, the name of a typeface you're working on and how many weights it has, each on its own line.
-2. A font has 420 glyphs and four weights. Make Python print the sentence `That is 1680 drawings`, with Python doing the multiplication.
-3. Print this line, quote marks and apostrophe included: `"Oskar's" list`. Try double quotes on the outside, then single ones. If neither works, good. Bring the error text with you to chapter 3.
+1. A font has 420 glyphs and four weights. Make Python print the sentence `That is 1680 drawings`, with Python doing the multiplication.
+1. Print this line, quote marks and apostrophe included: `"Oskar's" list`. Try double quotes on the outside, then single ones. If neither works, good. Bring the error text with you to chapter 3.
 
 ## Next
 

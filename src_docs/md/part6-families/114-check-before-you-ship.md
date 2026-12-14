@@ -334,8 +334,8 @@ Three faults in, three sentences out, and each says where to look. Those are the
 ## Try it yourself
 
 1. Add the four signs from chapter 104 to a second list and check that they match the figures' width in each master.
-2. Write `check_instances`, using chapter 107's `instance_records`: a problem for every instance whose weight lies outside the masters.
-3. Oskar adds a fifth line to the sheet: "The Light had no copyright line." Which existing check already covers it, and how would you prove that without reading the code?
+1. Write `check_instances`, using chapter 107's `instance_records`: a problem for every instance whose weight lies outside the masters.
+1. Oskar adds a fifth line to the sheet: "The Light had no copyright line." Which existing check already covers it, and how would you prove that without reading the code?
 
 ## Next
 

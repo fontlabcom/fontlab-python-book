@@ -185,9 +185,11 @@ Remember the rule from chapter 14: this script writes to the font, so save the f
 There's no `if` for the empty list here, and none is needed. A loop over an empty list does nothing, and nothing is the right thing to do. The guard in step 5 was there because of the division, not because of the loop.
 
 ??? info "Going deeper: what counts as selected"
-    The tool reads the selection of the Font window. If no cells are highlighted but FontLab has a current glyph, the one that `fl.CurrentGlyph()` handed you in chapter 6, the tool hands back a list with that one name. So a script built on it does something sensible in both situations: on the cells you picked, or on the glyph you're looking at.
+The tool reads the selection of the Font window. If no cells are highlighted but FontLab has a current glyph, the one that `fl.CurrentGlyph()` handed you in chapter 6, the tool hands back a list with that one name. So a script built on it does something sensible in both situations: on the cells you picked, or on the glyph you're looking at.
 
-    The selection inside a Glyph window, where you pick nodes and contours of a drawing, is a different thing and has different tools. Part 3 gets to those. The tool also has a partner that goes the other way and makes a script select glyphs for you. You'll use it in Part 2, when a script that finds problem glyphs leaves them selected for you to look at.
+```
+The selection inside a Glyph window, where you pick nodes and contours of a drawing, is a different thing and has different tools. Part 3 gets to those. The tool also has a partner that goes the other way and makes a script select glyphs for you. You'll use it in Part 2, when a script that finds problem glyphs leaves them selected for you to look at.
+```
 
 ## What you learned
 
@@ -196,8 +198,8 @@ There's no `if` for the empty list here, and none is needed. A loop over an empt
 ## Try it yourself
 
 1. Select the ten figures, `zero` to `nine`, and run `selected_report.py`. All ten should be 490 wide, so the average is 490 too. Then add `period` and `comma` to the selection and watch the average drop.
-2. Change the report so that its last line also names the widest and the narrowest glyph of the selection. Chapter 10's `sorted` won't do it alone, because it sorts names. Keep two boxes, `widest` and `narrowest`, start both with the first glyph, and compare inside the loop.
-3. Write `mark_selected.py`: it marks every selected glyph green, mark 121, and prints how many it marked. Save the font before you run it.
+1. Change the report so that its last line also names the widest and the narrowest glyph of the selection. Chapter 10's `sorted` won't do it alone, because it sorts names. Keep two boxes, `widest` and `narrowest`, start both with the first glyph, and compare inside the loop.
+1. Write `mark_selected.py`: it marks every selected glyph green, mark 121, and prints how many it marked. Save the font before you run it.
 
 ## Next
 

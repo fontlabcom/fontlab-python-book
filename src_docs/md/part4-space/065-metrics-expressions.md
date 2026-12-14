@@ -355,8 +355,8 @@ A layer has three text fields, `metricsLeft`, `metricsRight` and `metricsWidth`:
 ## Try it yourself
 
 1. Before you run the script, guess what `rule("H", 0)`, `rule("H", 12)` and `rule("H", -12)` give. Then print them.
-2. The `i` isn't in a family either. Compare its left side with the `n`'s in all three masters. After chapter 62 you should find 74 and 84, 60 and 70, 56 and 56. Can one rule of the form `=n-10` serve all three? What would it do to the Bold, and is that what Mira asked for on Tuesday?
-3. Set `CLEAR = True`, run the script, and read the three fields of the Light `c` as in step 1. Then set it back to `False` and run again. How many Undo steps did the two runs make?
+1. The `i` isn't in a family either. Compare its left side with the `n`'s in all three masters. After chapter 62 you should find 74 and 84, 60 and 70, 56 and 56. Can one rule of the form `=n-10` serve all three? What would it do to the Bold, and is that what Mira asked for on Tuesday?
+1. Set `CLEAR = True`, run the script, and read the three fields of the Light `c` as in step 1. Then set it back to `False` and run again. How many Undo steps did the two runs make?
 
 ## Next
 

@@ -324,8 +324,8 @@ A feature class is a named list of glyph names in the feature text, and it doesn
 ## Try it yourself
 
 1. Add a count of names that appear twice in a class. Test it on `class_line("@x = [A B A];")`. Chapter 22's tally will do it.
-2. The figures get no class in Plum. Extend the script so that a class in `WANTED` that the prefix lacks is added as a new line at the end of the prefix: `"@figures": "Nd"`. Print the line in the dry run. You should get ten names.
-3. Before the `ask`, print the old line and the new line of each rewritten class, one under the other, cut to 70 characters with a slice. Which end of the line would you rather see?
+1. The figures get no class in Plum. Extend the script so that a class in `WANTED` that the prefix lacks is added as a new line at the end of the prefix: `"@figures": "Nd"`. Print the line in the dry run. You should get ten names.
+1. Before the `ask`, print the old line and the new line of each rewritten class, one under the other, cut to 70 characters with a slice. Which end of the line would you rather see?
 
 ## Next
 

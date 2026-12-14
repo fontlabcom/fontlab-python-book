@@ -243,8 +243,8 @@ A proof word puts a pair between letters whose spacing is trusted: `HH` beside c
 ## Try it yourself
 
 1. Change `frame` so that figures get `/zero/zero` around them. A glyph is a figure if its name is one of `zero`, `one`, and so on up to `nine`: write the ten names in a list and use `in`. Plum has no figure pairs yet, so test `word("seven", "one")` by hand.
-2. Sort the pairs by value before making words, deepest first. You'll need `sorted(pairs.items(), key=...)` with a tuple key, as in chapter 74, and a loop that unpacks `(first, second), value`. Which word leads now?
-3. Make a second list of words with the pair turned round: for `A` before `V`, the word for `V` before `A`. Print only those whose turned pair is not in the kerning. It's a quick way to find pairs kerned in one direction only.
+1. Sort the pairs by value before making words, deepest first. You'll need `sorted(pairs.items(), key=...)` with a tuple key, as in chapter 74, and a loop that unpacks `(first, second), value`. Which word leads now?
+1. Make a second list of words with the pair turned round: for `A` before `V`, the word for `V` before `A`. Print only those whose turned pair is not in the kerning. It's a quick way to find pairs kerned in one direction only.
 
 ## Next
 

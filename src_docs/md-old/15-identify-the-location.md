@@ -14,11 +14,11 @@ An **axis** describes a dimension of change, such as weight or width. A **locati
 
 FontLab's axis identifiers have different roles:
 
-| Identifier | Weight example | Role |
-| --- | --- | --- |
-| Name | Weight | Human-readable label |
-| Code | `wt` | FontLab location strings and expressions |
-| Tag | `wght` | Axis identifier in the exported font |
+| Identifier | Weight example | Role                                     |
+| ---------- | -------------- | ---------------------------------------- |
+| Name       | Weight         | Human-readable label                     |
+| Code       | `wt`           | FontLab location strings and expressions |
+| Tag        | `wght`         | Axis identifier in the exported font     |
 
 Keep the coordinate space explicit too:
 
@@ -34,14 +34,14 @@ Do not assume every API uses the same mapping direction. The inspected FontLab `
 
 An instance definition can name a location without containing any generated outlines. Keep that record separate from the design calculated there:
 
-| Item | What it represents |
-| --- | --- |
-| Source master | Source design data at a location |
-| Named instance definition | A location with naming and output properties |
-| Dynamic preview | A displayed calculation at the current location |
-| Generated static source | An independent, editable result of a calculation |
-| Exported static font | An installable fixed style |
-| Exported variable font | An installable font containing data for variation |
+| Item                      | What it represents                                |
+| ------------------------- | ------------------------------------------------- |
+| Source master             | Source design data at a location                  |
+| Named instance definition | A location with naming and output properties      |
+| Dynamic preview           | A displayed calculation at the current location   |
+| Generated static source   | An independent, editable result of a calculation  |
+| Exported static font      | An installable fixed style                        |
+| Exported variable font    | An installable font containing data for variation |
 
 An independently generated source does not automatically follow later edits to the original masters. A preview can change as you move through the designspace without creating such a source. Adding an instance definition does not add another master drawing. [FontLab manual: The Variation Model](https://help.fontlab.com/fontlab/9/articles/the-variation-model/index.html).
 

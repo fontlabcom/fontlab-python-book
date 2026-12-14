@@ -121,7 +121,9 @@ class BuildTests(unittest.TestCase):
         self.assertEqual(home.count('id="__toc"'), 1)
         self.assertNotIn("fltheme26", home)
         for asset in ("fly.css", "fly.js"):
-            self.assertIn(f'"https://fontlab.dev/fontlab-www-docstheme/fly/latest/{asset}', home)
+            self.assertIn(
+                f'"https://fontlab.dev/fontlab-www-docstheme/fly/latest/{asset}', home
+            )
         self.assertNotIn("assets/fly/", home)
         self.assertFalse((output / "assets/fly").exists())
         self.assertIn('"assets/book.js', home)

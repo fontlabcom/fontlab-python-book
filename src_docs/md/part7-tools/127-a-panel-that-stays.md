@@ -66,7 +66,7 @@ owner = ap.FontLab().create_panel("Sidebearings", build, area="right")
 That's better for as long as the script runs, which is no time at all. Every run of a script starts with empty boxes. `owner` from the first run is gone before the second run starts, so the second run can't close what the first one opened.
 
 !!! note "Who is holding it?"
-    Every object in Python lasts while something refers to it: a name, a list it sits in, another object's drawer. When the last reference goes, the object goes. A script's names all go when the script ends. That's the whole of the problem.
+Every object in Python lasts while something refers to it: a name, a list it sits in, another object's drawer. When the last reference goes, the object goes. A script's names all go when the script ends. That's the whole of the problem.
 
 ## Step 4: A place that outlasts the script
 
@@ -255,8 +255,8 @@ A modal window makes everything wait, a modeless one doesn't, and a panel is a m
 ## Try it yourself
 
 1. Open the panel at the bottom. One line changes. Then decide which edge suits a panel of four short lines, and say why.
-2. Add a fifth line that says how far apart the two sides are: `Sides differ by 4` for the Light's `n`. Use `abs`, from chapter 36. A glyph with even sides should say `Sides match`.
-3. `keep` asks the old owner to close and trusts that it can. Print what `close()` gives back, run the script twice, and then close the panel by hand and run it once more. Write down the three answers. I expect `True` each time, and I haven't seen it.
+1. Add a fifth line that says how far apart the two sides are: `Sides differ by 4` for the Light's `n`. Use `abs`, from chapter 36. A glyph with even sides should say `Sides match`.
+1. `keep` asks the old owner to close and trusts that it can. Print what `close()` gives back, run the script twice, and then close the panel by hand and run it once more. Write down the three answers. I expect `True` each time, and I haven't seen it.
 
 ## Next
 

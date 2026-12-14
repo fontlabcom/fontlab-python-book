@@ -57,7 +57,6 @@ extra_javascript:
   - assets/book.js
 exclude_docs: |
   assets/PROVENANCE.md
-
 nav:
   - Start here: index.md
   - "Part 1: First words":

@@ -10,12 +10,12 @@ This chapter explains that separation and provides a **proposal-only** Python ex
 
 ## Keep the script, source and result distinct
 
-| Item | What it preserves |
-| --- | --- |
-| A Python script file, usually `.py` | The code you intend to run. |
-| A native FontLab source file, `.vfc` or `.vfj` | Editable font data at a saved point. |
-| The font open in the editor | The current working state, which may include unsaved changes. |
-| An exported font, such as `.otf` or `.ttf` | A production result; it does not replace the editable source. |
+| Item                                           | What it preserves                                             |
+| ---------------------------------------------- | ------------------------------------------------------------- |
+| A Python script file, usually `.py`            | The code you intend to run.                                   |
+| A native FontLab source file, `.vfc` or `.vfj` | Editable font data at a saved point.                          |
+| The font open in the editor                    | The current working state, which may include unsaved changes. |
+| An exported font, such as `.otf` or `.ttf`     | A production result; it does not replace the editable source. |
 
 Saving the script does not save the font. Saving the font does not establish which script version produced it. Keep both identities clear when testing a change. Native files preserve editable design data, but session and workspace information depends on save options; they are not an unconditional recording of the entire application. [FontLab manual: Saving and closing fonts](https://help.fontlab.com/fontlab/9/articles/saving-and-closing-fonts/index.html).
 
@@ -26,20 +26,20 @@ Before testing a script that changes a font, work from a separately named copy. 
 Use this checklist before the modifying script runs:
 
 1. Identify the intended font and the source file you want to preserve. Include any unsaved work you need in the checkpoint.
-2. Use **File > Save Font As...** to choose a native VFC or VFJ destination with a new, unused filename. Confirm that saving succeeded and check the actual destination.
-3. Verify that the retained file exists and opens with the expected data. A filename alone is not proof of a usable checkpoint.
-4. Establish a separately named experiment copy, also at an unused destination. Keep the checkpoint unchanged while testing.
-5. Before running the script, check the current font, glyph/layer scope and experiment file identity again. Save Font As establishes a new continuing destination, so do not assume the old path is still current.
+1. Use **File > Save Font As...** to choose a native VFC or VFJ destination with a new, unused filename. Confirm that saving succeeded and check the actual destination.
+1. Verify that the retained file exists and opens with the expected data. A filename alone is not proof of a usable checkpoint.
+1. Establish a separately named experiment copy, also at an unused destination. Keep the checkpoint unchanged while testing.
+1. Before running the script, check the current font, glyph/layer scope and experiment file identity again. Save Font As establishes a new continuing destination, so do not assume the old path is still current.
 
 These steps describe the manual's save workflow and the verification needed before relying on it. They have not been exercised natively for this book. The example below does not require saving or opening a font.
 
 Existing-file preferences are not interchangeable safeguards:
 
-| Save policy | What happens to an existing destination file |
-| --- | --- |
-| Overwrite | The older file is replaced without a backup through this mechanism. |
-| Move to trash | The older file is moved to the Trash or Recycle Bin. |
-| Rename | The older file is retained under a dated name. An optional setting uses a subfolder named after the file, with `.backup` appended: for example, `OrchardSans-Regular.backup` for `OrchardSans-Regular.vfc`. The folder must exist or be created successfully. |
+| Save policy   | What happens to an existing destination file                                                                                                                                                                                                                  |
+| ------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Overwrite     | The older file is replaced without a backup through this mechanism.                                                                                                                                                                                           |
+| Move to trash | The older file is moved to the Trash or Recycle Bin.                                                                                                                                                                                                          |
+| Rename        | The older file is retained under a dated name. An optional setting uses a subfolder named after the file, with `.backup` appended: for example, `OrchardSans-Regular.backup` for `OrchardSans-Regular.vfc`. The folder must exist or be created successfully. |
 
 Check the configured policy and the actual retained file rather than assuming a backup exists. Autosave recovery copies have a separate purpose and do not replace your deliberate checkpoint. **Save All** affects all open fonts, so it is broader than preserving the one font being tested. [FontLab manual: Saving and closing fonts](https://help.fontlab.com/fontlab/9/articles/saving-and-closing-fonts/index.html).
 
@@ -80,6 +80,7 @@ def show_plan(widths, adjustment):
 sample_widths = {"A": 600, "space": 250}
 show_plan(sample_widths, 20)
 ```
+
 ```text
 Proposed changes: 2
 A: 600 -> 620
@@ -104,12 +105,12 @@ An update call is not evidence of a file save, an Undo step or a rollback. A rea
 
 A bounded experiment on 13 November 2026 tested this distinction in **FontLab 9.0.9809, build 9809, with embedded Python 3.11.6**. It used a byte-identical owned copy of the GetGo CC0 GG Vize source, with no other fonts open. A setter-only attempt to increase A's `fgGlyph.width` by 10 produced different observations:
 
-| Observation | A's width in font units |
-| --- | --- |
-| Initial Python read and independent native metrics | 606 |
-| Python read immediately after the setter, and in a later state probe | 616 |
-| Independent native metrics after the setter | 606 |
-| Python read and independent native metrics after saving to a new VFJ and reopening it | 606 |
+| Observation                                                                           | A's width in font units |
+| ------------------------------------------------------------------------------------- | ----------------------- |
+| Initial Python read and independent native metrics                                    | 606                     |
+| Python read immediately after the setter, and in a later state probe                  | 616                     |
+| Independent native metrics after the setter                                           | 606                     |
+| Python read and independent native metrics after saving to a new VFJ and reopening it | 606                     |
 
 The control glyph B stayed at 520 in these checks. Before and after the setter, the dirty flag remained false and the called history-state value remained 0. They were also false and 0 after reopening. Native A/B glyph responses were identical before and after the setter; their layer payloads matched the initial ones after reopening. Saving reported success, but the intended increase was absent from the reopened font.
 
@@ -119,12 +120,12 @@ Native snapshots preceded the assignment and may have affected wrapper or cache 
 
 ## Undo, stopping and saving answer different questions
 
-| Result | What still needs checking |
-| --- | --- |
-| The script returned or printed success | Did it affect the intended targets, and did it leave unrelated data intact? |
-| A history entry appears | Does Undo restore all intended state, and does Redo restore the change correctly? |
-| The window displays the change | Is the underlying data correct, and has the intended source file been saved? |
-| Saving reports success | Does the actual saved file reopen with the expected data? |
+| Result                                 | What still needs checking                                                         |
+| -------------------------------------- | --------------------------------------------------------------------------------- |
+| The script returned or printed success | Did it affect the intended targets, and did it leave unrelated data intact?       |
+| A history entry appears                | Does Undo restore all intended state, and does Redo restore the change correctly? |
+| The window displays the change         | Is the underlying data correct, and has the intended source file been saved?      |
+| Saving reports success                 | Does the actual saved file reopen with the expected data?                         |
 
 A **history notification** tells FontLab about an editing operation and its objects. The inspected implementation has different paths for canvas and package history, and notifications can also refresh contour data or trigger dependent work. There is no general rule that one script creates exactly one complete Undo step. The current App writer examples deliberately separate history preparation, mutation, notification and read-back, and retain explicit native qualification limits. [Native scripting guide: Writer results and failures](https://fontlabcom.github.io/fontlab-python-docs/guide/native.html#handle-writer-results-and-failures).
 

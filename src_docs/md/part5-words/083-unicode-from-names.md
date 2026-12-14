@@ -315,8 +315,8 @@ A lookup table answers from its left side, so a question asked from the other si
 ## Try it yourself
 
 1. Write `show_char(code)` that returns the character for a code point with `chr` from chapter 23, and add it as a last column to the plan rows. Which of the three planted rows shows a character you can't tell from its neighbor at a glance?
-2. Count the sources. Loop over the whole plan, not only the rows that changed, and build a dictionary from source to count with `.get(source, 0) + 1`. On Plum as it ships you should see 196 from the table and 8 derived. Which eight? Chapter 82 printed their count for another reason.
-3. Spoil the font differently: give `numbersign` the code `0x7C` and leave `bar` alone. Before you run the dry run, write down what status each of the two glyphs will get with `OVERWRITE = False`, and then with `True`. Run both and compare. Undo the spoiling afterward.
+1. Count the sources. Loop over the whole plan, not only the rows that changed, and build a dictionary from source to count with `.get(source, 0) + 1`. On Plum as it ships you should see 196 from the table and 8 derived. Which eight? Chapter 82 printed their count for another reason.
+1. Spoil the font differently: give `numbersign` the code `0x7C` and leave `bar` alone. Before you run the dry run, write down what status each of the two glyphs will get with `OVERWRITE = False`, and then with `True`. Run both and compare. Undo the spoiling afterward.
 
 ## Next
 

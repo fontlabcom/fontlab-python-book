@@ -223,8 +223,8 @@ An interface is a list of names that several programs agree to answer to. A scri
 ## Try it yourself
 
 1. Add a line to the report for the narrowest glyph that has something drawn. Decide what to do when two glyphs tie, and make sure both editors would name the same one.
-2. `glyph.leftMargin` is the left sidebearing, and `None` for a glyph with nothing drawn. Add a count of glyphs whose left and right margins are equal. Mind the `None`.
-3. Write a third launcher that doesn't use the current font at all. It asks `FontWorld().AllFonts()` for every open font and prints a report for each, with a blank line between.
+1. `glyph.leftMargin` is the left sidebearing, and `None` for a glyph with nothing drawn. Add a count of glyphs whose left and right margins are equal. Mind the `None`.
+1. Write a third launcher that doesn't use the current font at all. It asks `FontWorld().AllFonts()` for every open font and prints a report for each, with a blank line between.
 
 ## Next
 

@@ -258,7 +258,7 @@ The script has two limits, and you should know them. It adds up widths and nothi
 "Before what?" says Tomas.
 
 ??? info "Going deeper: why round(2.5) is 2"
-    Try `print(round(2.5))` and `print(round(3.5))`. You get `2` and `4`. When a number sits exactly halfway, Python rounds to the nearest even number, not always upward as you learned at school. Over many numbers, that keeps the rounding errors from piling up in one direction. It only affects exact halves, and it won't change a width report. But it explains a result that would otherwise look like a bug.
+Try `print(round(2.5))` and `print(round(3.5))`. You get `2` and `4`. When a number sits exactly halfway, Python rounds to the nearest even number, not always upward as you learned at school. Over many numbers, that keeps the rounding errors from piling up in one direction. It only affects exact halves, and it won't change a width report. But it explains a result that would otherwise look like a bug.
 
 ## What you learned
 
@@ -267,8 +267,8 @@ Python has whole numbers and floats, division always gives a float, and FontLab 
 ## Try it yourself
 
 1. Change `word` in `widths.py` to `"Mira"` and `size` back to 12. You should get 1852 units and 22.2 pt.
-2. How many times wider is the *m* than the *n*? Divide one width by the other and round the answer to two decimals.
-3. Print `font["emdash"].width / upm`. What does the result tell you about how the em dash got its name?
+1. How many times wider is the *m* than the *n*? Divide one width by the other and round the answer to two decimals.
+1. Print `font["emdash"].width / upm`. What does the result tell you about how the em dash got its name?
 
 ## Next
 

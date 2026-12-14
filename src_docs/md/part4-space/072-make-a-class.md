@@ -329,8 +329,8 @@ A rule that reads how a glyph is built is safer than one that reads its name. `o
 ## Try it yourself
 
 1. Add a rule for a class `L_S`, first in a pair, on the base `S`. Run the script and read the plan before you click. Which glyphs does it propose? One of them wasn't built by you. Click No if you'd rather not keep it.
-2. The plan prints eighteen lines for six classes, because the masters agree. Change the printing so that a class whose plan is the same in all three masters gets one line that starts with `all`. A dictionary from `(name, tuple(new))` to a list of masters will do it. Why `tuple(new)` and not `new`? Chapter 64 has the answer.
-3. Add the rule `"R_aacute": ("left", "a")` by way of a deliberate slip, run the script, and read the line it prints. Then take the rule out again.
+1. The plan prints eighteen lines for six classes, because the masters agree. Change the printing so that a class whose plan is the same in all three masters gets one line that starts with `all`. A dictionary from `(name, tuple(new))` to a list of masters will do it. Why `tuple(new)` and not `new`? Chapter 64 has the answer.
+1. Add the rule `"R_aacute": ("left", "a")` by way of a deliberate slip, run the script, and read the line it prints. Then take the rule out again.
 
 ## Next
 

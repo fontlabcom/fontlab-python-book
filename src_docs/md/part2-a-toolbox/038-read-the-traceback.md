@@ -195,19 +195,19 @@ If FontLab itself closes while a script runs, that isn't an error message, and i
 
 You've now met most of the errors you'll see in a year of scripting. Here they are in one place, with what each usually means in a font script:
 
-| Last line starts with | What it usually means | First thing to check |
-|---|---|---|
-| `SyntaxError`, `IndentationError` | Python couldn't read the script, and nothing ran | the line it names and the one above: a missing colon, bracket or quote, or crooked indents |
-| `NameError` | a word Python doesn't know | spelling, a missing import, or quotes left off a string |
-| `ModuleNotFoundError` | `import` found no such file | the file's name and its folder (chapter 33) |
-| `AttributeError: 'NoneType' ...` | a box holds `None` where you expected an object | where the box was filled: no font open, no glyph by that name, empty selection |
-| `AttributeError: ... has no attribute` | no drawer by that name | spelling and capitals; for your own module, a stale copy that needs a reload |
-| `TypeError` | the wrong kind of thing, or the wrong number of things, in a slot | count the slots; look for a string where a number belongs |
-| `ValueError` | the right kind of thing with an unusable value | unpacking counts; `int("wide")`; a helper's refusal, which says why |
-| `KeyError` | a dictionary has no such key | print the keys; use `get` with a fallback (chapter 22) |
-| `IndexError` | a list is shorter than you thought | print its `len`; an empty list has no `[0]` |
-| `FileNotFoundError` | no file at that path | print the path; is the font saved? (chapter 26) |
-| `ZeroDivisionError` | you divided by zero | a count that came out 0, often from an empty selection |
+| Last line starts with                  | What it usually means                                             | First thing to check                                                                       |
+| -------------------------------------- | ----------------------------------------------------------------- | ------------------------------------------------------------------------------------------ |
+| `SyntaxError`, `IndentationError`      | Python couldn't read the script, and nothing ran                  | the line it names and the one above: a missing colon, bracket or quote, or crooked indents |
+| `NameError`                            | a word Python doesn't know                                        | spelling, a missing import, or quotes left off a string                                    |
+| `ModuleNotFoundError`                  | `import` found no such file                                       | the file's name and its folder (chapter 33)                                                |
+| `AttributeError: 'NoneType' ...`       | a box holds `None` where you expected an object                   | where the box was filled: no font open, no glyph by that name, empty selection             |
+| `AttributeError: ... has no attribute` | no drawer by that name                                            | spelling and capitals; for your own module, a stale copy that needs a reload               |
+| `TypeError`                            | the wrong kind of thing, or the wrong number of things, in a slot | count the slots; look for a string where a number belongs                                  |
+| `ValueError`                           | the right kind of thing with an unusable value                    | unpacking counts; `int("wide")`; a helper's refusal, which says why                        |
+| `KeyError`                             | a dictionary has no such key                                      | print the keys; use `get` with a fallback (chapter 22)                                     |
+| `IndexError`                           | a list is shorter than you thought                                | print its `len`; an empty list has no `[0]`                                                |
+| `FileNotFoundError`                    | no file at that path                                              | print the path; is the font saved? (chapter 26)                                            |
+| `ZeroDivisionError`                    | you divided by zero                                               | a count that came out 0, often from an empty selection                                     |
 
 Look how often an empty selection or a missing font turns up in the right-hand column. Most errors in font scripts aren't about Python at all. The script assumed the world was in a certain state and it wasn't. That's why chapter 19 taught you to check for a font at the top, and why chapter 36's script checked that `rows` wasn't empty before it printed anything.
 
@@ -218,8 +218,8 @@ A traceback is a trail of calls in the order they happened, and each `File` line
 ## Try it yourself
 
 1. In `widest_first.py`, change `HOW_MANY = 3` to `HOW_MANY = "3"`, with quotes. Before you run it, predict the kind of error, and how many `File` lines the trail will have. Then run it and compare. Put the number back.
-2. In `widest_first.py`, change `only_selected=True` to `only_selected=False`. Close every font and run it. I expect a trail that ends inside `glyphs_of` with an `AttributeError` about `NoneType`, though I haven't seen FontLab print it. Read whatever you get aloud as a story, in the manner of Step 3: who called whom, and where did it fall? Then say where the fix belongs. It isn't in the line the trail ends on. Put `True` back.
-3. Put a `print("start")` as the first line of `widest_first.py`, below the `#FLM:` line. Take the colon off the end of any `def` line and run it. Does `start` print? Put the colon back. Now misspell `lopsided` as `lopsidded` in the `sorted` line of `print_lopsided` and run again. Does `start` print this time? Why the difference? Put the spelling back.
+1. In `widest_first.py`, change `only_selected=True` to `only_selected=False`. Close every font and run it. I expect a trail that ends inside `glyphs_of` with an `AttributeError` about `NoneType`, though I haven't seen FontLab print it. Read whatever you get aloud as a story, in the manner of Step 3: who called whom, and where did it fall? Then say where the fix belongs. It isn't in the line the trail ends on. Put `True` back.
+1. Put a `print("start")` as the first line of `widest_first.py`, below the `#FLM:` line. Take the colon off the end of any `def` line and run it. Does `start` print? Put the colon back. Now misspell `lopsided` as `lopsidded` in the `sorted` line of `print_lopsided` and run again. Does `start` print this time? Why the difference? Put the spelling back.
 
 ## Next
 

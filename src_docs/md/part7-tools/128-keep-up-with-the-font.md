@@ -242,8 +242,8 @@ A callback is a function you hand over for somebody else to call, and a timer ca
 ## Try it yourself
 
 1. Add a tick box, **Follow**, that starts ticked. Connect its `clicked` signal to a slot that reads the box with chapter 123's `read` and calls `self.timer.start()` or `self.timer.stop()`. Untick it, step to another glyph, and watch the panel hold still.
-2. Add a line to the glyph text that gives the time of the last write, with `datetime.now()` from chapter 119. Put it in `on_tick`, where the write happens. Then work out what would go wrong if you put it in `glyph_text` instead.
-3. At one look every 200 thousandths of a second, how many looks is an eight-hour day? Work it out in the Scripting panel. Then try `EVERY = 1000`, use the panel for a few minutes, and decide which you'd give Ines.
+1. Add a line to the glyph text that gives the time of the last write, with `datetime.now()` from chapter 119. Put it in `on_tick`, where the write happens. Then work out what would go wrong if you put it in `glyph_text` instead.
+1. At one look every 200 thousandths of a second, how many looks is an eight-hour day? Work it out in the Scripting panel. Then try `EVERY = 1000`, use the panel for a few minutes, and decide which you'd give Ines.
 
 ## Next
 

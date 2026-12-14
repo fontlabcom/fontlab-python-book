@@ -229,7 +229,7 @@ Save this as `this_glyph.py`. It's the first script in this book that you can us
 If you run it with no glyph open, you'll get the `NoneType` message from step 5, for the same reason.
 
 ??? info "Going deeper: two kinds of glyph object"
-    The glyph you get from `fl.CurrentGlyph()` or `font["A"]` is the one FontLab's storage keeps. It's called `fgGlyph`, and it's good for reading names, Unicode values and widths. FontLab has a second, richer glyph object for work on layers and outlines. The friendly tools in the bag hand you that one when a chore needs it, starting in chapter 8.
+The glyph you get from `fl.CurrentGlyph()` or `font["A"]` is the one FontLab's storage keeps. It's called `fgGlyph`, and it's good for reading names, Unicode values and widths. FontLab has a second, richer glyph object for work on layers and outlines. The friendly tools in the bag hand you that one when a chore needs it, starting in chapter 8.
 
 ## What you learned
 
@@ -238,8 +238,8 @@ An object is a wardrobe with labeled drawers, and a dot opens a drawer: `glyph.n
 ## Try it yourself
 
 1. Use `this_glyph.py` to find the widest of these in Regular: `m`, `w`, `M`, `W`. Write the four widths down. You'll check them against a script in chapter 12.
-2. Add a line to `this_glyph.py` that prints the Unicode value the way FontLab shows it, using `hex`. Test it on `A` and on `space`.
-3. Change `font["A"]` to `font["a"]` in the script from step 3 and run it. Then try `font["Å"]`. One of these works and one doesn't. Find the name Plum uses for that glyph by looking at its cell in the Font window.
+1. Add a line to `this_glyph.py` that prints the Unicode value the way FontLab shows it, using `hex`. Test it on `A` and on `space`.
+1. Change `font["A"]` to `font["a"]` in the script from step 3 and run it. Then try `font["Å"]`. One of these works and one doesn't. Find the name Plum uses for that glyph by looking at its cell in the Font window.
 
 ## Next
 

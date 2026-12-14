@@ -22,8 +22,8 @@ I couldn't run the code in FontLab 9. I ran today's script and the six it calls 
 Nothing I've found lets a script press **Export Font As** with settings I can vouch for. Chapter 111 said so and nothing has changed. So the build can't be one run. It's two, with you in between:
 
 1. Check the font. Make today's folder. Stop.
-2. You export.
-3. Check the files, inspect them, write the proofs, keep a copy of the source, give the font its next number.
+1. You export.
+1. Check the files, inspect them, write the proofs, keep a copy of the source, give the font its next number.
 
 One script can do both halves if it can tell which one is due. It can, from the disk: if today's folder for this version holds no font files, it's the first half. If it holds some, the export has happened, and it's the second.
 
@@ -51,14 +51,14 @@ if __name__ == "__main__":
 
 Third, add one line at the very end of its `main`, after the last `print`, indented four spaces so that it belongs to `main` and to nothing inside it:
 
-| Script | Last line of `main` |
-| --- | --- |
-| `ship_check.py` | `return total + broken` |
-| `export_family.py` | `return missing` |
-| `inspect_export.py` | `return problems` |
-| `proof_html.py` | `return 0` |
-| `proof_text.py` | `return 0` |
-| `bump_version.py` | `return 0` |
+| Script              | Last line of `main`     |
+| ------------------- | ----------------------- |
+| `ship_check.py`     | `return total + broken` |
+| `export_family.py`  | `return missing`        |
+| `inspect_export.py` | `return problems`       |
+| `proof_html.py`     | `return 0`              |
+| `proof_text.py`     | `return 0`              |
+| `bump_version.py`   | `return 0`              |
 
 The rule is the same for all six: `main` returns the number of things wrong, and 0 means go on. In `inspect_export.py` the `return` goes after the `if shown is not None:` block and not inside it.
 
@@ -369,8 +369,8 @@ A function that prints tells a person and a function that returns tells a script
 ## Try it yourself
 
 1. The second half is chosen by today's date in the folder name. Start a build at five to midnight, export after midnight, and say what the next run does. Then say what you'd do about it by hand.
-2. Add a step after "Source copy" that calls chapter 117's `font_diff` when a second font is open, and returns 0 either way.
-3. Run the build a fourth time, after `Build finished.` What does it make, and is it harmful?
+1. Add a step after "Source copy" that calls chapter 117's `font_diff` when a second font is open, and returns 0 either way.
+1. Run the build a fourth time, after `Build finished.` What does it make, and is it harmful?
 
 ## Next
 

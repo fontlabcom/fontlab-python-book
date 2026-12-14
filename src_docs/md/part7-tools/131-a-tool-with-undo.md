@@ -373,8 +373,8 @@ A tool earns trust by asking its cheap questions first and leaving at the first 
 ## Try it yourself
 
 1. When the names field is empty, the tool uses the selection without saying so. Add a line to the label for that case, such as `Using the 12 selected glyphs.`
-2. Give the tool a limit: with more than 40 rows and the box unticked, return a message that asks for a rehearsal first, and `False`. Decide how the tool should know that a rehearsal has happened.
-3. Change `shift` so that a refused name stops the whole click. Run `n ncaron` both ways and write down which behaviour you'd want for sidebearings, and which for a script that deletes contours.
+1. Give the tool a limit: with more than 40 rows and the box unticked, return a message that asks for a rehearsal first, and `False`. Decide how the tool should know that a rehearsal has happened.
+1. Change `shift` so that a refused name stops the whole click. Run `n ncaron` both ways and write down which behaviour you'd want for sidebearings, and which for a script that deletes contours.
 
 ## Next
 

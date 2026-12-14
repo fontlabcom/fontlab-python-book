@@ -253,8 +253,8 @@ Calling another person's tool means working with their choices: their order of s
 ## Try it yourself
 
 1. Add `"fl_gw_"` and `"fl_gwd_"` to a second list, and make the script copy whole-window pictures into a subfolder called `windows`.
-2. `grab.grabFontWindows()` photographs Font windows. Add one picture of the Font window to the shots, and decide what it should be called.
-3. Add "Pictures" to chapter 137's `HALVES`, after "Text proof". Then think about whether it belongs there: what did step 3 of that chapter say about jobs with a time limit, and how long does a photograph take? Time it before you decide.
+1. `grab.grabFontWindows()` photographs Font windows. Add one picture of the Font window to the shots, and decide what it should be called.
+1. Add "Pictures" to chapter 137's `HALVES`, after "Text proof". Then think about whether it belongs there: what did step 3 of that chapter say about jobs with a time limit, and how long does a photograph take? Time it before you decide.
 
 ## Next
 

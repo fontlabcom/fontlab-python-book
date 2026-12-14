@@ -315,8 +315,8 @@ Mira opens the `ae` and looks at it for a long time. Then she opens the `at`. "F
 ## Try it yourself
 
 1. Change `MASTER` to `"Bold"` and run `node_count.py` again. Compare the totals with Regular. What does that tell you about how the three masters of Plum were drawn?
-2. Turn the list upside down: show the glyphs with the fewest nodes, leaving out the ones with none. Several tie for last place, so show ten. You need to change one word. Which glyphs are they, and what shape do they share?
-3. Add a fifth field to each row: handles divided by on-line nodes, to one decimal. Sort by it, largest first. The glyphs at the top are the roundest in the font. Is `o` among them? What's the largest value a glyph can have, and why can't it go higher?
+1. Turn the list upside down: show the glyphs with the fewest nodes, leaving out the ones with none. Several tie for last place, so show ten. You need to change one word. Which glyphs are they, and what shape do they share?
+1. Add a fifth field to each row: handles divided by on-line nodes, to one decimal. Sort by it, largest first. The glyphs at the top are the roundest in the font. Is `o` among them? What's the largest value a glyph can have, and why can't it go higher?
 
 ## Next
 

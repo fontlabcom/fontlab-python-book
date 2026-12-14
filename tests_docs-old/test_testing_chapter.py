@@ -25,8 +25,11 @@ class TestingChapterTests(unittest.TestCase):
 
     def run_example(self) -> subprocess.CompletedProcess:
         return subprocess.run(
-            [sys.executable, "-m", "unittest", "-v"], cwd=self.folder,
-            text=True, capture_output=True, timeout=15,
+            [sys.executable, "-m", "unittest", "-v"],
+            cwd=self.folder,
+            text=True,
+            capture_output=True,
+            timeout=15,
         )
 
     def test_published_suite_passes_all_seven_tests(self) -> None:
@@ -38,8 +41,10 @@ class TestingChapterTests(unittest.TestCase):
     def test_wrong_expectation_produces_failure_and_nonzero_exit(self) -> None:
         path = self.folder / "test_width_report.py"
         original = path.read_text()
-        wrong = original.replace("self.assertEqual(width_change(before, after), 40)",
-                                 "self.assertEqual(width_change(before, after), 41)")
+        wrong = original.replace(
+            "self.assertEqual(width_change(before, after), 40)",
+            "self.assertEqual(width_change(before, after), 41)",
+        )
         self.assertNotEqual(original, wrong)
         path.write_text(wrong)
         result = self.run_example()

@@ -295,8 +295,8 @@ A dictionary of lists says "these belong to that" in the fewest words, and a loo
 ## Try it yourself
 
 1. Copy the `LEFT_LIKE` line from the Output panel into `copy_sb.py` from chapter 63, set `RIGHT_LIKE = {}` there, and run it. You should be offered two layers, the Light `c` (move -3, width 412 to 409) and the Light `e` (move 2, width 451 to 453), and then five accented letters whose widths follow: `ccedilla`, `eacute`, `ecircumflex`, `edieresis` and `egrave`, plus any you built on `c` and `e` in chapter 60. Run `spacing_groups.py` again. The count should be 7 of 21. Later chapters print their numbers for a font without this change, so undo it when you've looked.
-2. Put `"u"` into the `"n"` list of `RIGHT` as well as the `"l"` list, and run the script. Then take the check out of `follower_map` and print `right_like["u"]`. Which family won, and why that one?
-3. Change step 1 to group by the right sidebearing in the Bold. How many groups have more than one letter? Compare with the Regular, where `d g l q u` share 70. What does the difference tell you about the Bold?
+1. Put `"u"` into the `"n"` list of `RIGHT` as well as the `"l"` list, and run the script. Then take the check out of `follower_map` and print `right_like["u"]`. Which family won, and why that one?
+1. Change step 1 to group by the right sidebearing in the Bold. How many groups have more than one letter? Compare with the Regular, where `d g l q u` share 70. What does the difference tell you about the Bold?
 
 ## Next
 

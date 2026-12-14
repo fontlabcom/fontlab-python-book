@@ -286,8 +286,8 @@ That's the week of drawing, and no script in this book will do it. But Mira star
 ## Try it yourself
 
 1. Predict, then run: `a = [1, 2]`, `b = a`, `b = b + [3]`, `print(a, b)`. Then the same with `b += [3]` in place of the third line. One of them changes `a`. Which, and what does that tell you about `+=` on a list?
-2. A dictionary holds lists: `groups = {"round": ["O", "C"]}`. Write `mine = dict(groups)`, append `"G"` to `mine["round"]`, and print both dictionaries. The copy is only one level deep. Say in a sentence what `dict(...)` copied and what it didn't.
-3. Make an empty glyph `i.sc`, run the script, and read the Regular width of the draft before you look: the capital `I` is 228 wide. Then measure the draft's stem with `bounds.py` and work out how many units Mira has to add to bring it to 82.
+1. A dictionary holds lists: `groups = {"round": ["O", "C"]}`. Write `mine = dict(groups)`, append `"G"` to `mine["round"]`, and print both dictionaries. The copy is only one level deep. Say in a sentence what `dict(...)` copied and what it didn't.
+1. Make an empty glyph `i.sc`, run the script, and read the Regular width of the draft before you look: the capital `I` is 228 wide. Then measure the draft's stem with `bounds.py` and work out how many units Mira has to add to bring it to 82.
 
 ## Next
 

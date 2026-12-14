@@ -230,8 +230,8 @@ Exporting makes a font file from the source, through a profile that fixes the fo
 ## Try it yourself
 
 1. The typesetter also wants a TTF. Set `WANTED = [".otf", ".ttf"]`, run the script, and read the last two lines. Then export with **OpenType TT (.ttf)** into the same folder and run it again.
-2. Add a line after the `good` count that prints `MISSING` in capitals when the count is 0, so that a missing format can't be read past.
-3. Write `newest(exports)`, which takes the `exports` folder and returns the dated folder that sorts last. Why does sorting by name work here, and what name would break it?
+1. Add a line after the `good` count that prints `MISSING` in capitals when the count is 0, so that a missing format can't be read past.
+1. Write `newest(exports)`, which takes the `exports` folder and returns the dated folder that sorts last. Why does sorting by name work here, and what name would break it?
 
 ## Next
 

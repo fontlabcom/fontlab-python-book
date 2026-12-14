@@ -286,8 +286,8 @@ A `Template` is text with `$name` holes that `substitute` fills, and it can be f
 ## Try it yourself
 
 1. Add a line of capitals and a line of figures with punctuation to each block, each from its own constant.
-2. Put the sample text in a file, `proof-text.txt`, beside the font, and read it with chapter 26's `open` when the file exists. Keep `TEXT` as the fallback.
-3. Have the script write the characters it found absent to `wanted-glyphs.txt`, one to a line with the code, before it stops. Over a few months that file becomes a list of what clients needed and Plum didn't have.
+1. Put the sample text in a file, `proof-text.txt`, beside the font, and read it with chapter 26's `open` when the file exists. Keep `TEXT` as the fallback.
+1. Have the script write the characters it found absent to `wanted-glyphs.txt`, one to a line with the code, before it stops. Over a few months that file becomes a list of what clients needed and Plum didn't have.
 
 ## Next
 

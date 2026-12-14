@@ -150,8 +150,8 @@ FontLab keeps a folder of its own for the things you add to it. It's called the 
 The quickest way there:
 
 1. Open **Preferences**. On a Mac, press ++cmd+comma++.
-2. Go to the **General** page.
-3. Click **Open user data folder in Finder**. On Windows the button says **in Explorer**.
+1. Go to the **General** page.
+1. Click **Open user data folder in Finder**. On Windows the button says **in Explorer**.
 
 A file window opens. On a Mac the folder sits at `~/Library/Application Support/FontLab/FontLab 9`. Look inside for `Scripts`. You'll find that it isn't empty: Fly's installer left a folder called `Extensions` there, and you met its **List Extensions** command in chapter 4 without knowing where it lived.
 
@@ -170,7 +170,7 @@ Where did the command's name come from? From the first line of the file. You met
 Try it. Change the first line to `#FLM: Friday Report for Ines`, save, and choose **Scripts > Refresh Scripts** again. The command has a new name, and the file doesn't. Change it back when you've seen it.
 
 !!! note "Two copies"
-    You now have `friday_report.py` in `scripting-book` and `Friday Report.py` in the `Scripts` folder. The menu runs the second. Delete the first, or one Friday you'll improve the wrong one and wonder why nothing changed.
+You now have `friday_report.py` in `scripting-book` and `Friday Report.py` in the `Scripts` folder. The menu runs the second. Delete the first, or one Friday you'll improve the wrong one and wonder why nothing changed.
 
 ## Step 6: Run it on another font
 
@@ -197,7 +197,7 @@ With no font open, `fl.CurrentFont()` hands back `None`, and `None` has no drawe
 On Friday morning Mira chooses the command, copies five lines out of the **Output** panel and pastes them into a message to Ines. It takes her less time than finding the file would have.
 
 ??? info "Going deeper: what else lives in that folder"
-    The user data folder is where FontLab keeps everything that's yours and not part of the app: scripts, the packages Fly installed under `python/3.11/site-packages`, and a good deal that has nothing to do with Python. You can add other script folders too, anywhere on your disk, from the sidebar of the Scripting panel with **Add scripts folder**. A studio can keep one shared folder on a server that way, and Part 7 comes back to that idea.
+The user data folder is where FontLab keeps everything that's yours and not part of the app: scripts, the packages Fly installed under `python/3.11/site-packages`, and a good deal that has nothing to do with Python. You can add other script folders too, anywhere on your disk, from the sidebar of the Scripting panel with **Add scripts folder**. A studio can keep one shared folder on a server that way, and Part 7 comes back to that idea.
 
 ## What you learned
 
@@ -206,8 +206,8 @@ A script saved in the `Scripts` folder of FontLab's user data folder becomes a c
 ## Try it yourself
 
 1. Save `wide_glyphs.py` from chapter 17 into the `Halfmoon` folder, refresh, and run it from the menu. It already has its `#FLM:` line.
-2. Write `narrowest_glyph(font)` by changing one character in a copy of `widest_glyph`, and add a line for it to the report. In Plum as it came, that's `quotesingle`, the straight single quote, at 190 units. If you get `a.sc`, that tells you what width FontLab gave your new glyphs.
-3. Make a second folder inside `Scripts`, called `Scratch`, and save any small script there. Refresh and look at the menu. Then delete the folder in the file window, refresh again, and check that the submenu is gone.
+1. Write `narrowest_glyph(font)` by changing one character in a copy of `widest_glyph`, and add a line for it to the report. In Plum as it came, that's `quotesingle`, the straight single quote, at 190 units. If you get `a.sc`, that tells you what width FontLab gave your new glyphs.
+1. Make a second folder inside `Scripts`, called `Scratch`, and save any small script there. Refresh and look at the menu. Then delete the folder in the file window, refresh again, and check that the submenu is gone.
 
 ## Next
 

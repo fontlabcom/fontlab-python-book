@@ -222,7 +222,7 @@ The last line is there for the reason from step 1. When nothing is missing, the 
 The function sits at the top and uses `by_number`, which is filled further down. That works because Python only reads a function when it's defined. It looks for `by_number` later, at the moment the function is called, and by then the table exists.
 
 ??? info "Going deeper: FontLab can look up a Unicode value itself"
-    The font object has its own way to find a glyph by Unicode value, and chapter 81 uses it when the book gets to encoding in earnest. I've built the table by hand here for two reasons. It's four lines you fully understand, and a table you built is one you can also loop over, count and compare, which is what chapter 25 does with it.
+The font object has its own way to find a glyph by Unicode value, and chapter 81 uses it when the book gets to encoding in earnest. I've built the table by hand here for two reasons. It's four lines you fully understand, and a table you built is one you can also loop over, count and compare, which is what chapter 25 does with it.
 
 ## What you learned
 
@@ -231,8 +231,8 @@ To find things fast, go through the font once and file each glyph under the thin
 ## Try it yourself
 
 1. Check your own name with `have_we_got.py`, then the sentence *Zażółć gęślą jaźń*, which is the Polish test sentence. Which characters does Plum lack for Polish?
-2. The loop in step 6 reports a missing character once for every time it appears. Try the text `"őőő"`. Then fix it: keep a list of the characters you've already reported, and report a character only if `character in reported` is false. You need `append`, and an `if` with an `else`: do nothing much in the first branch, and report in the second.
-3. Write a second function, `number_for(name)`, that goes the other way: give it a glyph name, get its Unicode value, or `None`. You'll need a second dictionary, filed by name. What does it hand back for `"a.sc"`, and for `"nosuchglyph"`? The two answers look the same. Do they mean the same?
+1. The loop in step 6 reports a missing character once for every time it appears. Try the text `"őőő"`. Then fix it: keep a list of the characters you've already reported, and report a character only if `character in reported` is false. You need `append`, and an `if` with an `else`: do nothing much in the first branch, and report in the second.
+1. Write a second function, `number_for(name)`, that goes the other way: give it a glyph name, get its Unicode value, or `None`. You'll need a second dictionary, filed by name. What does it hand back for `"a.sc"`, and for `"nosuchglyph"`? The two answers look the same. Do they mean the same?
 
 ## Next
 

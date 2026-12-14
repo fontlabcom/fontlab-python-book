@@ -344,8 +344,8 @@ Font Info holds the height of a line three times, as the typo, hhea and win numb
 ## Try it yourself
 
 1. Print the eight numbers for all three masters as a table, one row per field and one column per master.
-2. Change `extremes` so it also returns the second-tallest glyph. Which is it in the Bold, and how far below the Å?
-3. Ines is thinking about Vietnamese, where a capital can carry two accents and reach 1,050 units. Without changing the font, work out what win ascent, hhea ascender and typo line gap would give 30 units of room and keep the two line heights equal.
+1. Change `extremes` so it also returns the second-tallest glyph. Which is it in the Bold, and how far below the Å?
+1. Ines is thinking about Vietnamese, where a capital can carry two accents and reach 1,050 units. Without changing the font, work out what win ascent, hhea ascender and typo line gap would give 30 units of room and keep the two line heights equal.
 
 ## Next
 

@@ -29,7 +29,6 @@ build passed in 3.21 seconds and regenerated that chapter and search output.
 The linked file is generated from the canonical installer by its own project;
 live URL verification and reviewed delivery remain separate gates.
 
-
 ## 2026-11-17 — Instamix teaching update
 
 Revised chapters 4, 133 and 134 for the corrected Instamix bootstrap, declared

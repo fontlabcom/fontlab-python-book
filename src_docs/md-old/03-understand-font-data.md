@@ -20,20 +20,20 @@ Visible drawing is not a requirement for every glyph. A space glyph can contribu
 
 Three identifiers answer different questions:
 
-| Identifier | Question it answers | Limit |
-| --- | --- | --- |
-| Glyph name | Which working glyph are we referring to? | A name does not prove a character assignment. |
-| Unicode codepoint | Which encoded character is involved? | A glyph may have no direct assignment, or several. |
-| Glyph index, or GID | Where is the glyph in this font's glyph order? | The index can change when the order changes. |
+| Identifier          | Question it answers                            | Limit                                              |
+| ------------------- | ---------------------------------------------- | -------------------------------------------------- |
+| Glyph name          | Which working glyph are we referring to?       | A name does not prove a character assignment.      |
+| Unicode codepoint   | Which encoded character is involved?           | A glyph may have no direct assignment, or several. |
+| Glyph index, or GID | Where is the glyph in this font's glyph order? | The index can change when the order changes.       |
 
 Unicode assigns codepoints to characters independently of their drawing. For example, `U+0041` identifies the Latin capital letter A. The `U+` prefix introduces hexadecimal notation. UTF-8 concerns how character data is represented as bytes; it does not select a font's drawing. [FontLab manual: Glyph identity](https://help.fontlab.com/fontlab/9/articles/glyph-identity/index.html) and [Fonts and encodings](https://help.fontlab.com/fontlab/9/articles/fonts-and-encodings/index.html).
 
 Here is an invented working-font example. The indices illustrate positions, not a required glyph order:
 
 | Glyph name | Direct Unicode assignment | Example GID |
-| --- | --- | --- |
-| `A` | U+0041 | 12 |
-| `A.alt` | None | 37 |
+| ---------- | ------------------------- | ----------- |
+| `A`        | U+0041                    | 12          |
+| `A.alt`    | None                      | 37          |
 
 The name `A.alt` suggests an alternate to a person reading it. The suffix does not by itself create a substitution rule. Reordering the glyphs can change their indices while leaving their names and character relationships intact. Another font can use GID 12 for an entirely different glyph. [FontLab manual: Glyph identity](https://help.fontlab.com/fontlab/9/articles/glyph-identity/index.html).
 
@@ -91,12 +91,12 @@ The **bounding box** encloses the relevant drawing; its width excludes sidebeari
 
 Consider an invented drawing from x = 30 to x = 490 with an advance of 560 font units:
 
-| Measurement | Calculation | Result in font units |
-| --- | --- | --- |
-| Drawing width | 490 − 30 | 460 |
-| Left sidebearing | 30 − 0 | 30 |
-| Right sidebearing | 560 − 490 | 70 |
-| Advance width | 30 + 460 + 70 | 560 |
+| Measurement       | Calculation   | Result in font units |
+| ----------------- | ------------- | -------------------- |
+| Drawing width     | 490 − 30      | 460                  |
+| Left sidebearing  | 30 − 0        | 30                   |
+| Right sidebearing | 560 − 490     | 70                   |
+| Advance width     | 30 + 460 + 70 | 560                  |
 
 Moving that drawing 10 units right while retaining its advance gives sidebearings of 40 and 60. Increasing the advance by 20 units while leaving the original drawing in place instead gives sidebearings of 30 and 90. These are different changes.
 
@@ -115,7 +115,7 @@ A report should therefore identify what it counts: stored records, effective gly
 Try these distinctions before writing code:
 
 1. **A list contains `A` and `A.alt`. Does it prove two Unicode characters are supported?** No. The entries are names, and the alternate may have no direct assignment. A coverage report needs character-mapping evidence.
-2. **One layer has no contours. Is the glyph missing?** Not necessarily. The inspected layer may be empty or hold another representation; the glyph may also have other layers. State the layer and representation being checked.
-3. **A glyph looks loose against many neighbors. Should every pair receive a correction?** First inspect its default spacing. Pair-specific kerning addresses combinations; repeated corrections can conceal a default-spacing problem. Visual judgment still requires suitable text and size.
+1. **One layer has no contours. Is the glyph missing?** Not necessarily. The inspected layer may be empty or hold another representation; the glyph may also have other layers. State the layer and representation being checked.
+1. **A glyph looks loose against many neighbors. Should every pair receive a correction?** First inspect its default spacing. Pair-specific kerning addresses combinations; repeated corrections can conceal a default-spacing problem. Visual judgment still requires suitable text and size.
 
 The next useful specification is a sentence with an explicit target and result: “Report the advance widths of these named glyphs in this chosen layer.” Before turning it into an executable script, you still need a verified way to identify that font, resolve its layers and read the intended values.

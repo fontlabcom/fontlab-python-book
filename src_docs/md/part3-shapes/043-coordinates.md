@@ -314,8 +314,8 @@ A node's `y` is a height above the baseline and its `x` is a distance from the g
 ## Try it yourself
 
 1. Do the bottoms. Change `groups_by_top` into a function that groups by the *bottom* of the box against a height of 0, and run it on the capitals. Leave `J` and `Q` aside; they have tails. One round capital goes deeper below the baseline than the others. Which one, and by how much?
-2. Measure `b d f h k l` against the ascender height, `metrics.getAscender(MASTER)`. Do they reach it? What does that tell you about what the ascender line in this font is for?
-3. Add the bounding box to `anatomy.py` from chapter 41: one line that says `box: 76 0 602 688` for the `H`, or `box: none` for a glyph without an outline.
+1. Measure `b d f h k l` against the ascender height, `metrics.getAscender(MASTER)`. Do they reach it? What does that tell you about what the ascender line in this font is for?
+1. Add the bounding box to `anatomy.py` from chapter 41: one line that says `box: 76 0 602 688` for the `H`, or `box: none` for a glyph without an outline.
 
 ## Next
 

@@ -27,33 +27,49 @@ class AttachmentProposalTests(unittest.TestCase):
 
     def test_exact_output_and_no_imports(self) -> None:
         self.assertEqual(self.output, self.expected)
-        self.assertFalse(any(isinstance(n, (ast.Import, ast.ImportFrom))
-                             for n in ast.walk(ast.parse(self.code))))
+        self.assertFalse(
+            any(
+                isinstance(n, (ast.Import, ast.ImportFrom))
+                for n in ast.walk(ast.parse(self.code))
+            )
+        )
 
     def test_missing_base_and_mark_are_distinct_and_never_zero(self) -> None:
         report = self.namespace["attachment_proposals"]
         record = deepcopy(self.namespace["records"][0])
         record["base_anchors"] = {}
-        self.assertEqual(report([record], "top"), ["Light a + acutecomb: missing base top"])
+        self.assertEqual(
+            report([record], "top"), ["Light a + acutecomb: missing base top"]
+        )
         record["base_anchors"] = {"top": (0, 0)}
         record["mark_anchors"] = {}
-        self.assertEqual(report([record], "top"), ["Light a + acutecomb: missing mark _top"])
+        self.assertEqual(
+            report([record], "top"), ["Light a + acutecomb: missing mark _top"]
+        )
 
     def test_zero_negative_fractional_and_nonzero_base_offset(self) -> None:
         record = deepcopy(self.namespace["records"][0])
-        record.update(base_offset=(-10.5, 4), base_anchors={"top": (0, -2)},
-                      mark_anchors={"_top": (5, 1.5)})
-        self.assertEqual(self.namespace["attachment_proposals"]([record], "top"),
-                         ["Light a + acutecomb: propose mark offset (-15.5, 0.5)"])
+        record.update(
+            base_offset=(-10.5, 4),
+            base_anchors={"top": (0, -2)},
+            mark_anchors={"_top": (5, 1.5)},
+        )
+        self.assertEqual(
+            self.namespace["attachment_proposals"]([record], "top"),
+            ["Light a + acutecomb: propose mark offset (-15.5, 0.5)"],
+        )
 
     def test_custom_anchor_and_empty_input(self) -> None:
         report = self.namespace["attachment_proposals"]
         self.assertEqual(report([], "bottom"), [])
         record = deepcopy(self.namespace["records"][0])
-        record.update(base_anchors={"bottom": (25, -100)},
-                      mark_anchors={"_bottom": (5, 10)})
-        self.assertEqual(report([record], "bottom"),
-                         ["Light a + acutecomb: propose mark offset (20, -110)"])
+        record.update(
+            base_anchors={"bottom": (25, -100)}, mark_anchors={"_bottom": (5, 10)}
+        )
+        self.assertEqual(
+            report([record], "bottom"),
+            ["Light a + acutecomb: propose mark offset (20, -110)"],
+        )
 
     def test_master_order_identity_and_inputs_are_preserved(self) -> None:
         report = self.namespace["attachment_proposals"]

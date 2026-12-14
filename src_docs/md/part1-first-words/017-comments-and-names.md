@@ -204,10 +204,10 @@ Compare the two versions. They do the same work. The first is eight lines and th
 Look at the shape of it once more, because every script from here on has the same one:
 
 1. A header: name, purpose, who it's for.
-2. The imports.
-3. The settings, in capitals.
-4. The functions.
-5. The work.
+1. The imports.
+1. The settings, in capitals.
+1. The functions.
+1. The work.
 
 Make yourself a blank copy of that shape. Take `wide_glyphs.py`, cut it down to the five parts with a comment line in each, and save it as `template.py`. When you start a new script, open the template, save it under the new name, and fill it in. Starting from a shape is quicker than starting from an empty panel, and the header gets written while you still know what the script is for.
 
@@ -228,7 +228,7 @@ To Python this is one more comment, and the script runs as before. You won't see
 Add the same line to `template.py`, with a title you'll remember to change.
 
 ??? info "Going deeper: how much to comment"
-    Write a comment where the code can't speak for itself: why 700, who asked, what a number's unit is, which chapter of the style guide a rule comes from. Don't write one that repeats the code. `count = count + 1  # add one to count` tells the reader nothing and has to be kept up to date. Good names do most of the explaining, and comments do the rest.
+Write a comment where the code can't speak for itself: why 700, who asked, what a number's unit is, which chapter of the style guide a rule comes from. Don't write one that repeats the code. `count = count + 1  # add one to count` tells the reader nothing and has to be kept up to date. Good names do most of the explaining, and comments do the rest.
 
 ## What you learned
 
@@ -237,8 +237,8 @@ A `#` starts a comment, which Python skips to the end of the line, so you can le
 ## Try it yourself
 
 1. Open `list_names.py` from chapter 7 and give it the full treatment: header, air, a `#FLM:` title. It has no settings and no functions. Decide whether it needs them, and leave the empty parts out if it doesn't.
-2. Add a second setting to `wide_glyphs.py`, `SHOW_LIST = True`, and change the script so that it prints the list only `if SHOW_LIST:`. Set it to `False` and check that you get only the last line. You've replaced the `#` trick from step 2 with a knob.
-3. Find the worst name in any script you've written for this book so far. Change it everywhere it appears, run the script, and read the changed lines aloud.
+1. Add a second setting to `wide_glyphs.py`, `SHOW_LIST = True`, and change the script so that it prints the list only `if SHOW_LIST:`. Set it to `False` and check that you get only the last line. You've replaced the `#` trick from step 2 with a knob.
+1. Find the worst name in any script you've written for this book so far. Change it everywhere it appears, run the script, and read the changed lines aloud.
 
 ## Next
 

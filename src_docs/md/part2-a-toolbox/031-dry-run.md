@@ -281,8 +281,8 @@ The shape of this script matters more than its subject. It has four parts: colle
 ## Try it yourself
 
 1. Add `g.alt` to `SKIP` and run the dry run. Then put a name in `SKIP` that isn't in the font at all, such as `q.alt`. Does the script mind? Should it? Add two lines that print a warning for any name in `SKIP` that the font doesn't have. Set subtraction from chapter 25 will do it.
-2. Go back to `safe_edit.py` from chapter 29 and give it a `DRY_RUN` switch. In a dry run it should print the glyph name, the width now and the width it would become, and change nothing.
-3. Make the plan say something a person can act on. When `problems` is more than 0, print only the rows that aren't `ok`, under a heading, after the full table. Test it by adding a glyph called `a.ss01` by hand before the dry run.
+1. Go back to `safe_edit.py` from chapter 29 and give it a `DRY_RUN` switch. In a dry run it should print the glyph name, the width now and the width it would become, and change nothing.
+1. Make the plan say something a person can act on. When `problems` is more than 0, print only the rows that aren't `ok`, under a heading, after the full table. Test it by adding a glyph called `a.ss01` by hand before the dry run.
 
 ## Next
 

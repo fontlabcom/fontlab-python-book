@@ -21,14 +21,14 @@ On your screen, the studio's typeface is played by GG Plum, a free font you can 
 There are seven parts with twenty chapters each.
 
 1. **First words.** You run your first line of Python and learn to ask a font questions.
-2. **A toolbox.** You collect your own functions and learn to change a font safely.
-3. **Shapes.** Contours, nodes, drawing, components, anchors and accented letters.
-4. **Space.** Sidebearings, widths and kerning.
-5. **Words.** Glyph names, Unicode, OpenType features and Font Info.
-6. **Families.** Masters, interpolation, export, proofs and checks.
-7. **Tools.** Windows, panels, menus, packages and sharing your work.
+1. **A toolbox.** You collect your own functions and learn to change a font safely.
+1. **Shapes.** Contours, nodes, drawing, components, anchors and accented letters.
+1. **Space.** Sidebearings, widths and kerning.
+1. **Words.** Glyph names, Unicode, OpenType features and Font Info.
+1. **Families.** Masters, interpolation, export, proofs and checks.
+1. **Tools.** Windows, panels, menus, packages and sharing your work.
 
 Read the parts in order the first time. Later chapters use the scripts you wrote in earlier ones.
 
 !!! note "This book is being written"
-    Chapters appear in the menu as they are finished. A chapter that is not in the menu does not exist yet.
+Chapters appear in the menu as they are finished. A chapter that is not in the menu does not exist yet.

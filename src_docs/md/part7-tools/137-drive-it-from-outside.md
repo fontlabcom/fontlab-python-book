@@ -262,8 +262,8 @@ Two programs that can't see inside each other can still work together by passing
 ## Try it yourself
 
 1. Write `count.py`, which prints the number of glyphs in the current font and the font's family name, using one `run` and a dictionary as the `result`.
-2. Wrap the `WHICH_HALF` call in `main` so that a `TimeoutError` or `FileNotFoundError` prints "FontLab isn't answering. Is it open?" and ends the script.
-3. Before the steps of either half, print the font's version number, so the Terminal shows which build this is. Chapter 96 has the name to ask for. Send it as code and bring the answer back as `result`.
+1. Wrap the `WHICH_HALF` call in `main` so that a `TimeoutError` or `FileNotFoundError` prints "FontLab isn't answering. Is it open?" and ends the script.
+1. Before the steps of either half, print the font's version number, so the Terminal shows which build this is. Chapter 96 has the name to ask for. Send it as code and bring the answer back as `result`.
 
 ## Next
 

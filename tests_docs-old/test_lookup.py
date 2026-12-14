@@ -12,7 +12,9 @@ from pathlib import Path
 from types import ModuleType
 from unittest.mock import Mock, patch
 
-CHAPTER = Path(__file__).resolve().parents[1] / "src_docs/md/06-find-the-glyph-you-mean.md"
+CHAPTER = (
+    Path(__file__).resolve().parents[1] / "src_docs/md/06-find-the-glyph-you-mean.md"
+)
 
 
 @dataclass(frozen=True)
@@ -98,7 +100,9 @@ class GlyphLookupExampleTests(unittest.TestCase):
                 )
 
     def test_unicode_search_uses_assignments_and_visits_every_index(self) -> None:
-        font = SampleFont((SampleGlyph("A", 0, [66]), SampleGlyph("other", 1, [65, 66])))
+        font = SampleFont(
+            (SampleGlyph("A", 0, [66]), SampleGlyph("other", 1, [65, 66]))
+        )
         self.assertEqual(
             self.run_example("Unicode search", font),
             "Matches for U+0041: 1\nName: other\n",
@@ -123,7 +127,9 @@ class GlyphLookupExampleTests(unittest.TestCase):
 
     def test_missing_index_result_stops_instead_of_skipping_a_glyph(self) -> None:
         font = SampleFont((SampleGlyph("A", 0, [65]), None))
-        with self.assertRaisesRegex(RuntimeError, "No glyph at index 1; report incomplete"):
+        with self.assertRaisesRegex(
+            RuntimeError, "No glyph at index 1; report incomplete"
+        ):
             self.run_example("Unicode search", font)
 
 

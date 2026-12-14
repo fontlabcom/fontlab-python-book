@@ -288,8 +288,8 @@ A function's name without brackets is the function, and it can be stored in a li
 ## Try it yourself
 
 1. Add a check `check_strength` that reports a master whose kerning strength, as chapter 79 measured it, is more than 1.05 times the Regular's. It should look at three numbers. It should report the Light, at about 1.06. Is that a problem, or a limit to discuss with Mira?
-2. Plant a fault in the font: give the Bold `sterling` ten more units of width with `set_sb.py` or by hand. Run the audit, read the line, then undo.
-3. Chapter 64's follower report is missing from the audit. Write `check_followers` using the `LEFT` families: a problem is a follower whose left sidebearing differs from its model's by more than 3. Decide what "looked at" should count.
+1. Plant a fault in the font: give the Bold `sterling` ten more units of width with `set_sb.py` or by hand. Run the audit, read the line, then undo.
+1. Chapter 64's follower report is missing from the audit. Write `check_followers` using the `LEFT` families: a problem is a follower whose left sidebearing differs from its model's by more than 3. Decide what "looked at" should count.
 
 ## Next
 

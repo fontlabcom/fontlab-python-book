@@ -235,9 +235,9 @@ The script reads other fonts and writes only the one in front. I'd have liked on
 Each of these breaks the settings file, and the script should answer each with one sentence and change nothing. Repair the file after each.
 
 1. Put a comma after the last entry. You should see the message from step 3, after `family-info.json can't be used:`.
-2. Misspell a key as `copyrihgt`: `copyrihgt is not a field this script may set`.
-3. Replace `"GG Plum"` with `2026`, without quotes: `familyName must be text in quotation marks`.
-4. Rename the file: `I can't find family-info.json beside the font.`
+1. Misspell a key as `copyrihgt`: `copyrihgt is not a field this script may set`.
+1. Replace `"GG Plum"` with `2026`, without quotes: `familyName must be text in quotation marks`.
+1. Rename the file: `I can't find family-info.json beside the font.`
 
 Four ways to be wrong, four sentences, and no traceback. A person who has never seen Python can fix each one.
 
@@ -256,8 +256,8 @@ A settings file keeps values outside the code, so a person can change them witho
 ## Try it yourself
 
 1. Add `"styleName"` to `ALLOWED` and to the file. Why is that a bad idea for a family, and what does the report say about the three masters?
-2. Make the report end with a count: `2 of 2 fonts agree.` or `1 of 2 fonts agree.`
-3. Write the opposite script: for every open font, save its three values to `<file name>-info.json` beside it. Compare two of the files in a text editor.
+1. Make the report end with a count: `2 of 2 fonts agree.` or `1 of 2 fonts agree.`
+1. Write the opposite script: for every open font, save its three values to `<file name>-info.json` beside it. Compare two of the files in a text editor.
 
 ## Next
 

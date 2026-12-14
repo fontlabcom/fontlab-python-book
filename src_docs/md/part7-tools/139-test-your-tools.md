@@ -286,8 +286,8 @@ Now be clear about what the seven dots mean. They mean that seven claims about t
 ## Try it yourself
 
 1. Write `test_key_of_an_empty_string`. Decide what `key("")` should give before you run it.
-2. Add a glyph to `small_font` that's wider than `m`. Run pytest and read which tests fail. Then decide for each whether the test or the font should change.
-3. Find one more function in any script from Part 6 that takes plain values and returns plain values. Move it to `plain/__init__.py`, import it back into the script, and write two tests for it.
+1. Add a glyph to `small_font` that's wider than `m`. Run pytest and read which tests fail. Then decide for each whether the test or the font should change.
+1. Find one more function in any script from Part 6 that takes plain values and returns plain values. Move it to `plain/__init__.py`, import it back into the script, and write two tests for it.
 
 ## Next
 

@@ -265,8 +265,8 @@ Interpolation is one sum, `a + (b - a) * t`, done on every coordinate, width and
 ## Try it yourself
 
 1. Fly has its own blend: `interpolation.blend(low, high, t)`. In `main`, print its result next to yours. It doesn't round. For the hyphen at 500 the two should agree but for the `.0`. Then try `WEIGHT = 475`. The sum gives 241.5 and 298.5, and `round` sends both halves to the even neighbor, 242 and 298. How thick is the bar before the rounding, and after?
-2. Set `GLYPH = "period"`. The dot has curves, so the output has handles. Check one handle with a calculator: read its position in the Regular and in the Bold from two runs with `WEIGHT = 400` and `WEIGHT = 700`, and go a third of the way.
-3. Set `LOW = "Light"`, `HIGH = "Bold"` and `WEIGHT = 400`. That asks for a Regular made from the two outer masters. The sum gives a hyphen from 249 to 291, 42 thick. The Regular that was drawn is 48 thick. What does that tell you about why Plum has a third master at all?
+1. Set `GLYPH = "period"`. The dot has curves, so the output has handles. Check one handle with a calculator: read its position in the Regular and in the Bold from two runs with `WEIGHT = 400` and `WEIGHT = 700`, and go a third of the way.
+1. Set `LOW = "Light"`, `HIGH = "Bold"` and `WEIGHT = 400`. That asks for a Regular made from the two outer masters. The sum gives a hyphen from 249 to 291, 42 thick. The Regular that was drawn is 48 thick. What does that tell you about why Plum has a third master at all?
 
 ## Next
 

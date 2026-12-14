@@ -22,14 +22,14 @@ Older references can still explain the design. The repository's proxy reference 
 
 An import path tells you which part of the package a name comes from. It does not establish that importing or using that part is passive.
 
-| Area | Role in the inspected source |
-| --- | --- |
-| `typerig.core.objects` | Python geometry and containers, such as points, contours and layers |
-| `typerig.core.func` and `core.algo` | Calculation helpers and algorithms |
-| `typerig.core.fileio` | File-format readers and writers, with format-specific dependencies |
-| `typerig.proxy.fl` | FontLab object wrappers, actions and GUI helpers |
-| `typerig.proxy.gs3` | Glyphs-facing wrappers and tools |
-| `Scripts/` | Host scripts, including panel and manager entry points |
+| Area                                | Role in the inspected source                                        |
+| ----------------------------------- | ------------------------------------------------------------------- |
+| `typerig.core.objects`              | Python geometry and containers, such as points, contours and layers |
+| `typerig.core.func` and `core.algo` | Calculation helpers and algorithms                                  |
+| `typerig.core.fileio`               | File-format readers and writers, with format-specific dependencies  |
+| `typerig.proxy.fl`                  | FontLab object wrappers, actions and GUI helpers                    |
+| `typerig.proxy.gs3`                 | Glyphs-facing wrappers and tools                                    |
+| `Scripts/`                          | Host scripts, including panel and manager entry points              |
 
 Much of the geometry core can work without an editor. That does not mean every core module has no dependencies: the inspected README distinguishes geometry from consumers of fontTools, including direct requirements in UFO and designspace file I/O. The `gs3` branch imports `GlyphsApp`; its presence is not evidence that those imports work in FontLab. [Architecture](https://github.com/kateliev/TypeRig/blob/02118fdcce9263b272d1f0533680f46d57c498ef/README.md#architecture); [Glyphs proxy source](https://github.com/kateliev/TypeRig/blob/02118fdcce9263b272d1f0533680f46d57c498ef/Lib/typerig/proxy/gs3/objects/glyph.py).
 

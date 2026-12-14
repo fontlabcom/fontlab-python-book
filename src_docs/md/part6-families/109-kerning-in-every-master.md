@@ -320,8 +320,8 @@ Set subtraction has a direction, so to compare several masters you build the set
 ## Try it yourself
 
 1. Undo the last section's three steps with **Edit > Undo** until `K ae` is only in the Bold again. Then settle it the other way: take the pair out of the Bold, with `None` as the value in chapter 73's `write_kerning`. Run the script and count the pairs. Redo your way back to 105 before you go on.
-2. Add a third column to each gap row: the master with the value of the largest size, the one furthest from 0. `max` with a key function does it, and chapter 36 has the pattern.
-3. `gaps` tells you a pair is missing. Write `far_apart(tables, limit)` for pairs that every master has, where the largest and smallest values differ by more than `limit`. With a limit of 40, how many of your 105 pairs does it list, and would you call them faults?
+1. Add a third column to each gap row: the master with the value of the largest size, the one furthest from 0. `max` with a key function does it, and chapter 36 has the pattern.
+1. `gaps` tells you a pair is missing. Write `far_apart(tables, limit)` for pairs that every master has, where the largest and smallest values differ by more than `limit`. With a limit of 40, how many of your 105 pairs does it list, and would you call them faults?
 
 ## Next
 

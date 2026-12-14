@@ -235,8 +235,8 @@ Ines reads the output over her shoulder. "That would have saved us a cookbook," 
 ## Try it yourself
 
 1. Fix the grammar: make the last line say `1 layer with open contours.` or `2 layers with open contours.` as needed. The `a if test else b` form from chapter 37 fits in one line.
-2. Plant a second open contour, in the Bold master of `e.sc`, with two points only. Run the script. Delete both points when you're done. Then change it so that it prints the word `stray` at the end of the line when every open contour in the layer has fewer than four nodes. Which of `any` and `all` do you need?
-3. Rewrite `groups_by_top` in yesterday's `bounds.py` with `continue`, so that nothing in the loop is indented more than two levels. Run it and make sure the output hasn't changed. Which version would you rather read in six months?
+1. Plant a second open contour, in the Bold master of `e.sc`, with two points only. Run the script. Delete both points when you're done. Then change it so that it prints the word `stray` at the end of the line when every open contour in the layer has fewer than four nodes. Which of `any` and `all` do you need?
+1. Rewrite `groups_by_top` in yesterday's `bounds.py` with `continue`, so that nothing in the loop is indented more than two levels. Run it and make sure the output hasn't changed. Which version would you rather read in six months?
 
 ## Next
 

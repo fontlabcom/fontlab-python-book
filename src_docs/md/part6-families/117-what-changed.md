@@ -26,8 +26,8 @@ You don't have last Monday's font either. So build a comparison where you know w
 Save the font. In Finder or Explorer, copy `Plum-practice.vfj` and name the copy `Plum-practice-before.vfj`. Open the copy in FontLab too, so both are open. Then bring `Plum-practice` to the front and make three changes by hand, all in the Regular master:
 
 1. Make `hyphen` 10 units wider.
-2. Move the `top` anchor of `H` a few units to the right.
-3. In the Kerning panel, change the pair `T` `ae` from −48 to −40.
+1. Move the `top` anchor of `H` a few units to the right.
+1. In the Kerning panel, change the pair `T` `ae` from −48 to −40.
 
 Write the three down. That list is the answer sheet.
 
@@ -273,8 +273,8 @@ Fly's `capture` and `compare` list which glyphs differ between one master of two
 ## Try it yourself
 
 1. Print the report's lines to a file, `changes.txt`, in the newest export folder, using a copy of `latest_export` from chapter 115.
-2. Add the master's count of unchanged kerning pairs to its heading line, so `Regular: 3` becomes `Regular: 3 (104 pairs the same)`.
-3. Font Info isn't compared. Chapter 99's `sync_font_info.py` reads Font Info fields from every open font with `getattr`. Read the same fields from the two packages here and add lines such as `copyright: differs`.
+1. Add the master's count of unchanged kerning pairs to its heading line, so `Regular: 3` becomes `Regular: 3 (104 pairs the same)`.
+1. Font Info isn't compared. Chapter 99's `sync_font_info.py` reads Font Info fields from every open font with `getattr`. Read the same fields from the two packages here and add lines such as `copyright: differs`.
 
 ## Next
 

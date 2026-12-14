@@ -42,18 +42,18 @@ There are several of these packages, written by different people for different j
 
 Here is what is in the bag. You don't need to remember any of it today.
 
-| You write | You get | Good for |
-|---|---|---|
-| `fl` | FontLab's own words | fonts, glyphs, layers, the app itself |
-| `fg` | FontLab's font storage | names, Unicode values, kerning, font info |
-| `ap` | the FontLab app helpers | everyday chores done safely, with Undo |
-| `tr` | TypeRig | work on outlines and nodes |
-| `qt` | the window-building kit | dialogs, buttons, panels |
-| `qs` | a second window-building kit | the same, with different spelling |
-| `pr` | the command bridge | driving FontLab's own commands |
-| `gp` | a Glyphs-style dialect | running scripts written for Glyphs |
-| `fp` | a UFO-style dialect | running scripts written for RoboFont and friends |
-| `pens` | the drawing pens | drawing outlines from numbers |
+| You write | You get                      | Good for                                         |
+| --------- | ---------------------------- | ------------------------------------------------ |
+| `fl`      | FontLab's own words          | fonts, glyphs, layers, the app itself            |
+| `fg`      | FontLab's font storage       | names, Unicode values, kerning, font info        |
+| `ap`      | the FontLab app helpers      | everyday chores done safely, with Undo           |
+| `tr`      | TypeRig                      | work on outlines and nodes                       |
+| `qt`      | the window-building kit      | dialogs, buttons, panels                         |
+| `qs`      | a second window-building kit | the same, with different spelling                |
+| `pr`      | the command bridge           | driving FontLab's own commands                   |
+| `gp`      | a Glyphs-style dialect       | running scripts written for Glyphs               |
+| `fp`      | a UFO-style dialect          | running scripts written for RoboFont and friends |
+| `pens`    | the drawing pens             | drawing outlines from numbers                    |
 
 For most of this book you will use three or four of them. The others wait in the bag until a chore needs them.
 
@@ -81,16 +81,16 @@ Make a new folder somewhere you won't delete it by accident. Your home folder is
 
 Into that folder you will put eight packages, each in its own folder. Seven come from the `fontlabcom` account on GitHub. TypeRig comes from its author's account, `kateliev`.
 
-| Folder | What it is |
-|---|---|
-| `fontlab-fly` | Fly, the door to the rest |
-| `fontlab-echopy` | lets Fly reach `fl`, `fg` and `pr` |
-| `fontlab-fontlabapp` | the app helpers, `ap` |
+| Folder                | What it is                             |
+| --------------------- | -------------------------------------- |
+| `fontlab-fly`         | Fly, the door to the rest              |
+| `fontlab-echopy`      | lets Fly reach `fl`, `fg` and `pr`     |
+| `fontlab-fontlabapp`  | the app helpers, `ap`                  |
 | `fontlab-python-pens` | drawing tools that the app helpers use |
-| `TypeRig` | `tr` |
-| `pythonqtside` | `qs` |
-| `fontlab-glyport` | `gp` |
-| `fontlab-fontport` | `fp` |
+| `TypeRig`             | `tr`                                   |
+| `pythonqtside`        | `qs`                                   |
+| `fontlab-glyport`     | `gp`                                   |
+| `fontlab-fontport`    | `fp`                                   |
 
 For each one, open its page on GitHub, click the green **Code** button, and choose **Download ZIP**. Unzip it and drag the folder into `fontlab-scripting`. GitHub adds `-main` to the folder name. You can leave that or remove it. The installer doesn't go by folder names.
 
@@ -220,11 +220,13 @@ Mira runs it, reads the number, and crosses out the first line on Oskar's sheet:
 "I know," says Ines. "But now you know how you know."
 
 ??? info "Going deeper: where it all went"
-    The installer uses FontLab's data folder. On a Mac its default is `~/Library/Application Support/FontLab/FontLab 9`; on Windows it is normally `Documents/FontLab/FontLab 9`. The packages are in `python/3.11/site-packages` there. Instamix keeps extension payloads under `Extensions/Library` and ownership records in `Extensions/.instamix`.
+The installer uses FontLab's data folder. On a Mac its default is `~/Library/Application Support/FontLab/FontLab 9`; on Windows it is normally `Documents/FontLab/FontLab 9`. The packages are in `python/3.11/site-packages` there. Instamix keeps extension payloads under `Extensions/Library` and ownership records in `Extensions/.instamix`.
 
-    **Scripts > Instamix** contains **List Extensions** and uninstall commands. Uninstall removes recorded unchanged files and reports files it keeps because you changed them. Separately installed shared Python dependencies remain.
+```
+**Scripts > Instamix** contains **List Extensions** and uninstall commands. Uninstall removes recorded unchanged files and reports files it keeps because you changed them. Separately installed shared Python dependencies remain.
 
-    If you cloned the repositories with Git, the installer links to your folders and does not copy them. Move or delete `fontlab-scripting` and the packages stop working, so keep the folder where it is.
+If you cloned the repositories with Git, the installer links to your folders and does not copy them. Move or delete `fontlab-scripting` and the packages stop working, so keep the folder where it is.
+```
 
 ## What you learned
 
@@ -233,8 +235,8 @@ You can now install a FontLab package: open its `install.vfpy` in FontLab, then 
 ## Try it yourself
 
 1. Choose **Scripts > Instamix > List Extensions** and read the Output panel. Look for a line that mentions Fly. I haven't seen this list myself, so I can't tell you how many lines to expect.
-2. Run `from fly import fl, ap, tr` as a one-line script. Then change `tr` to `tR` and run it again. Which error do you get, and which rule from chapter 3 did you break?
-3. Open another font you have, any font, and run `count.py`. Write the number down. Then check it against what the Font window says. If the two numbers differ, look at how the Font window is filtered before you blame the script.
+1. Run `from fly import fl, ap, tr` as a one-line script. Then change `tr` to `tR` and run it again. Which error do you get, and which rule from chapter 3 did you break?
+1. Open another font you have, any font, and run `count.py`. Write the number down. Then check it against what the Font window says. If the two numbers differ, look at how the Font window is filtered before you blame the script.
 
 ## Next
 

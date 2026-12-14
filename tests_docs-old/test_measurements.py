@@ -8,7 +8,9 @@ from pathlib import Path
 import re
 import unittest
 
-CHAPTER = Path(__file__).resolve().parents[1] / "src_docs/md/22-measure-space-and-drawing.md"
+CHAPTER = (
+    Path(__file__).resolve().parents[1] / "src_docs/md/22-measure-space-and-drawing.md"
+)
 
 
 class MeasurementTests(unittest.TestCase):
@@ -28,7 +30,9 @@ class MeasurementTests(unittest.TestCase):
     def test_printed_report_matches_and_calls_only_pure_math(self) -> None:
         self.assertEqual(self.output, self.expected)
         tree = ast.parse(self.code)
-        imports = [n for n in ast.walk(tree) if isinstance(n, (ast.Import, ast.ImportFrom))]
+        imports = [
+            n for n in ast.walk(tree) if isinstance(n, (ast.Import, ast.ImportFrom))
+        ]
         self.assertEqual(len(imports), 1)
         self.assertIsInstance(imports[0], ast.ImportFrom)
         self.assertEqual(imports[0].module, "math")
@@ -58,18 +62,27 @@ class MeasurementTests(unittest.TestCase):
 
     def test_invalid_advance_is_rejected_even_without_bounds(self) -> None:
         for value in (-1, float("nan"), float("inf"), -float("inf")):
-            with self.subTest(value=value), self.assertRaisesRegex(ValueError, "advance"):
+            with (
+                self.subTest(value=value),
+                self.assertRaisesRegex(ValueError, "advance"),
+            ):
                 self.measure(value, None)
 
     def test_reversed_or_nonfinite_bounds_are_rejected(self) -> None:
         for bounds in ((10, 0, 0, 20), (0, 20, 10, 0)):
-            with self.subTest(bounds=bounds), self.assertRaisesRegex(ValueError, "ordered"):
+            with (
+                self.subTest(bounds=bounds),
+                self.assertRaisesRegex(ValueError, "ordered"),
+            ):
                 self.measure(100, bounds)
         for index in range(4):
             for invalid in (float("nan"), float("inf"), -float("inf")):
                 bounds = [0, 0, 10, 20]
                 bounds[index] = invalid
-                with self.subTest(index=index, invalid=invalid), self.assertRaisesRegex(ValueError, "finite"):
+                with (
+                    self.subTest(index=index, invalid=invalid),
+                    self.assertRaisesRegex(ValueError, "finite"),
+                ):
                     self.measure(100, tuple(bounds))
 
     def test_finite_inputs_that_overflow_differences_are_rejected(self) -> None:

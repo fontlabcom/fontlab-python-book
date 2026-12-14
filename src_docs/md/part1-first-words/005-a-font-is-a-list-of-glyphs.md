@@ -79,7 +79,7 @@ NameError: name 'glyph_count' is not defined
 You met `NameError` in chapter 3, when Python didn't know `Print`. It's the same complaint here. Python went looking for a box labeled `glyph_count` and nobody had made one.
 
 !!! tip "If it ran without an error"
-    FontLab can remember boxes from the script you ran a minute ago. If you got 615 again, open the Scripting panel's menu, choose **Clear Python Context**, and run the script once more. It's a good habit when a script behaves as if it knows something it shouldn't.
+FontLab can remember boxes from the script you ran a minute ago. If you got 615 again, open the Scripting panel's menu, choose **Clear Python Context**, and run the script once more. It's a good habit when a script behaves as if it knows something it shouldn't.
 
 The order matters. Python reads your script from the top, one line at a time, and a box exists only after the line that fills it has run. Put the line back.
 
@@ -244,8 +244,8 @@ A variable is a labeled box: `=` puts the value on the right into the box named 
 ## Try it yourself
 
 1. Add two lines to `count.py` that print the second glyph in the font and the one before the last. Check both against the Font window.
-2. Make a list of the names of five glyphs you'd put in a test word, and print its length, its first item and its last item. Use `len` for the last one, not a number you counted yourself.
-3. In the `names` script, change `names[0]` to `names[1.5]` and run it. Read the message from the bottom. What does Python want between the brackets? Two words in the message are new; the first half is enough.
+1. Make a list of the names of five glyphs you'd put in a test word, and print its length, its first item and its last item. Use `len` for the last one, not a number you counted yourself.
+1. In the `names` script, change `names[0]` to `names[1.5]` and run it. Read the message from the bottom. What does Python want between the brackets? Two words in the message are new; the first half is enough.
 
 ## Next
 

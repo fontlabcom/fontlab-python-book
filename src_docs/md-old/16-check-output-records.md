@@ -14,14 +14,14 @@ A source filename, a family name and a style name serve different purposes. Rena
 
 OpenType's `name` table stores strings in numbered categories. A **name ID** identifies a category of string; it is not a glyph ID.
 
-| Name ID | Category |
-| --- | --- |
-| 1 | Font family name, used with ID 2 for the legacy family grouping |
-| 2 | Font subfamily name, used for Regular, Italic, Bold and Bold Italic grouping |
-| 4 | Full font name |
-| 6 | PostScript name |
-| 16 | Typographic family name |
-| 17 | Typographic subfamily name |
+| Name ID | Category                                                                     |
+| ------- | ---------------------------------------------------------------------------- |
+| 1       | Font family name, used with ID 2 for the legacy family grouping              |
+| 2       | Font subfamily name, used for Regular, Italic, Bold and Bold Italic grouping |
+| 4       | Full font name                                                               |
+| 6       | PostScript name                                                              |
+| 16      | Typographic family name                                                      |
+| 17      | Typographic subfamily name                                                   |
 
 The typographic names support families broader than a four-style group. Do not generate every name by joining two labels: each category has its own role and constraints. [OpenType naming IDs](https://learn.microsoft.com/en-us/typography/opentype/spec/name#name-ids).
 
@@ -94,13 +94,13 @@ OpenType feature source uses **FEA**, a language different from Python. It descr
 
 Keep these stages separate:
 
-| Stage | What has happened |
-| --- | --- |
-| Store source | Feature text is present in the editing model |
-| Compile a candidate | A compiler has processed source and produced candidate layout data or diagnostics |
-| Apply compiled layout | The open model has received the compiled result |
-| Save source | A native project file has been written |
-| Export a font | An output font has been produced using an export configuration |
+| Stage                 | What has happened                                                                 |
+| --------------------- | --------------------------------------------------------------------------------- |
+| Store source          | Feature text is present in the editing model                                      |
+| Compile a candidate   | A compiler has processed source and produced candidate layout data or diagnostics |
+| Apply compiled layout | The open model has received the compiled result                                   |
+| Save source           | A native project file has been written                                            |
+| Export a font         | An output font has been produced using an export configuration                    |
 
 The inspected feature editor's Apply path stores and reads back code, then reports that the code is **not compiled**. Its optional callback is a separate action. Text readback and checks on feature-block names do not prove valid FEA or working substitutions. [Feature editor source](https://github.com/fontlabcom/fontlab-fontlabapp/blob/main/src/fontlabapp/fontui/features.py); [native feature storage](https://github.com/fontlabcom/fontlab-fontport/blob/main/src/fontlab_fontport/native_features.py).
 

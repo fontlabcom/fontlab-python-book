@@ -43,21 +43,26 @@ Later scripts will use an **application programming interface**, usually shorten
 The panel route below follows the FontLab 9 manual. The code and expected output have been checked in Python 3.11 outside FontLab; the panel procedure has not yet been independently tested for this book.
 
 1. Open **Window > Panels > Scripting**.
-2. If the editor contains code, choose **Save Script As...** from the panel's local menu and save it under a new `.py` filename. Before continuing, open that file in a text editor and confirm that the saved copy contains your existing work.
-3. Choose **New Script** from the panel's local menu.
-4. Check that the editor is empty, then enter this line:
 
-    ```python
-    print("My first FontLab script")
-    ```
+1. If the editor contains code, choose **Save Script As...** from the panel's local menu and save it under a new `.py` filename. Before continuing, open that file in a text editor and confirm that the saved copy contains your existing work.
 
-5. Confirm that the sample line is the only code in the editor.
-6. Click **Run**.
-7. Open **Window > Panels > Output** and look for this message:
+1. Choose **New Script** from the panel's local menu.
 
-    ```text
-    My first FontLab script
-    ```
+1. Check that the editor is empty, then enter this line:
+
+   ```python
+   print("My first FontLab script")
+   ```
+
+1. Confirm that the sample line is the only code in the editor.
+
+1. Click **Run**.
+
+1. Open **Window > Panels > Output** and look for this message:
+
+   ```text
+   My first FontLab script
+   ```
 
 The quoted text is a **string**, Python's type for text. The quotation marks tell Python where that text begins and ends. The parentheses supply it to `print`, which writes the message without the enclosing quotation marks. [Python tutorial: Text](https://docs.python.org/3.11/tutorial/introduction.html#text).
 

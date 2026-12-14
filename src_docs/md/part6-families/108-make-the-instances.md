@@ -249,9 +249,9 @@ The file is written the way chapter 26 wrote one, next to the font. A plan on pa
 Save the font first. Then:
 
 1. Open **Font Info** and go to **Axes**. Select the weight axis.
-2. Find the field for axis instances. Replace what's in it with the line from `instances-plan.txt`.
-3. Go to **Instances** and click **From Axes**. By the User Guide, that replaces the list of instances with one for each axis instance.
-4. Click **OK**.
+1. Find the field for axis instances. Replace what's in it with the line from `instances-plan.txt`.
+1. Go to **Instances** and click **From Axes**. By the User Guide, that replaces the list of instances with one for each axis instance.
+1. Click **OK**.
 
 I've read those pages and haven't clicked those buttons in FontLab 9. If a label differs on your screen, trust the screen.
 
@@ -293,8 +293,8 @@ A plan is the wanted table with a column added that says what to do about each r
 ## Try it yourself
 
 1. Add `("Extra Light", 350)` to the table, with the space. Where does it land in the line, and is that where you'd want it? Sort the rows by value inside `axis_line`, using a key function as chapter 36 did.
-2. Make `plan` notice two rows with one value. Keep a list of the values seen so far, and give the second row the status `same place as an earlier row`. `axis_line` should leave such rows out.
-3. The client's names have no spaces and Ines would like "Semi Bold" on the menu. Write `spaced(name)` that puts a space before each capital letter but the first, using `isupper()` on each character. Then `axis_line` has to quote the result.
+1. Make `plan` notice two rows with one value. Keep a list of the values seen so far, and give the second row the status `same place as an earlier row`. `axis_line` should leave such rows out.
+1. The client's names have no spaces and Ines would like "Semi Bold" on the menu. Write `spaced(name)` that puts a space before each capital letter but the first, using `isupper()` on each character. Then `axis_line` has to quote the result.
 
 ## Next
 

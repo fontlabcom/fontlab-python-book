@@ -286,8 +286,8 @@ A line edit holds text, a spin box holds a whole number within a range, and a ti
 ## Try it yourself
 
 1. Add a second tick box, **Both sides the same**. When it's ticked, `on_go` should hand `shift` the left number twice and ignore the right field.
-2. Make the last line of a rehearsal say how much wider the glyphs get in total: for the run above, `Regular: 3 would change, 60 units wider.`
-3. Type `n n` in the names field with the tick in, and read the two lines. Then decide what the tool should do about a name given twice, and make `shift` do it. A set, from chapter 25, loses the order; a loop that skips names it has seen keeps it.
+1. Make the last line of a rehearsal say how much wider the glyphs get in total: for the run above, `Regular: 3 would change, 60 units wider.`
+1. Type `n n` in the names field with the tick in, and read the two lines. Then decide what the tool should do about a name given twice, and make `shift` do it. A set, from chapter 25, loses the order; a loop that skips names it has seen keeps it.
 
 ## Next
 

@@ -216,8 +216,8 @@ A window is a widget that holds other widgets, and a layout arranges them so tha
 ## Try it yourself
 
 1. Add a second label under the first that shows the name of the font's file. The path is `font.path`, and chapter 26's `Path(...).name` cuts the folder off. Decide what it should say when the font has never been saved.
-2. Change `QVBoxLayout` to `QHBoxLayout` and run it. Describe in one sentence what the H stands for.
-3. Put the button first and the label second. You only need to swap two lines, and you never touch a position.
+1. Change `QVBoxLayout` to `QHBoxLayout` and run it. Describe in one sentence what the H stands for.
+1. Put the button first and the label second. You only need to swap two lines, and you never touch a position.
 
 ## Next
 

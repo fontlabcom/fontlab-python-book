@@ -24,12 +24,12 @@ The inspected FontLab UI guide instead targets embedded PythonQt and FontLab's e
 
 Use these distinctions when reading an example:
 
-| Approach | What the inspected sources describe | What remains separate |
-| --- | --- | --- |
-| Embedded PythonQt | Access to the Qt objects supplied by FontLab; App helpers organize native panels and their cleanup. | Actual constructors, callbacks and window lifetime in the installed host. |
-| `pythonqtside` | Native namespace routing and specific adaptations for PySide2-style code. | Full PySide2 compatibility; PySide6/Qt6 support is outside its stated scope. |
-| Glyport's Vanilla adapter | Supported Vanilla-style controls implemented with Qt, under an owned session. | The original Cocoa library, complete Vanilla coverage and arbitrary Cocoa/Qt mixing. |
-| External PySide6 | A separate application with its own Qt runtime and event loop. | Embedded PythonQt behavior and access to FontLab's native objects. |
+| Approach                  | What the inspected sources describe                                                                 | What remains separate                                                                |
+| ------------------------- | --------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------ |
+| Embedded PythonQt         | Access to the Qt objects supplied by FontLab; App helpers organize native panels and their cleanup. | Actual constructors, callbacks and window lifetime in the installed host.            |
+| `pythonqtside`            | Native namespace routing and specific adaptations for PySide2-style code.                           | Full PySide2 compatibility; PySide6/Qt6 support is outside its stated scope.         |
+| Glyport's Vanilla adapter | Supported Vanilla-style controls implemented with Qt, under an owned session.                       | The original Cocoa library, complete Vanilla coverage and arbitrary Cocoa/Qt mixing. |
+| External PySide6          | A separate application with its own Qt runtime and event loop.                                      | Embedded PythonQt behavior and access to FontLab's native objects.                   |
 
 The relevant FontLab documentation describes a FontLab 9, Python 3.11 and Qt 5 target. This chapter has not queried the installed application. An external test with PySide6 cannot establish which Qt version or binding is present inside FontLab.
 

@@ -347,8 +347,8 @@ A long text is one string with line-break characters in it, and `splitlines` tur
 ## Try it yourself
 
 1. Add `"languagesystem"` handling to `show_prefix`: collect the script tags, the second word of each such line, into a list and print one line, `scripts: DFLT latn`, in place of the two declarations.
-2. The grammar of the summary is off: `1 rules`. Write `plural(count, word)` that returns `1 rule` or `2 rules` and use it in both places. Then decide what it should do with `0`.
-3. Write `statements(code)` that removes comments line by line as `rule_lines` does, joins what's left with spaces, and cuts at `;`. Drop empty pieces. Test it on the two-line class above: you should get one statement. What happens to the `feature liga {` line now, and how would you take it out?
+1. The grammar of the summary is off: `1 rules`. Write `plural(count, word)` that returns `1 rule` or `2 rules` and use it in both places. Then decide what it should do with `0`.
+1. Write `statements(code)` that removes comments line by line as `rule_lines` does, joins what's left with spaces, and cuts at `;`. Drop empty pieces. Test it on the two-line class above: you should get one statement. What happens to the `feature liga {` line now, and how would you take it out?
 
 ## Next
 

@@ -263,8 +263,8 @@ A web page is a text file of tags, so a script can write one with a list of line
 ## Try it yourself
 
 1. Add the family's version to the page's heading, read from `package.info` as in `latest_export`.
-2. Make a second page for the Bold by turning `STYLE` and `PAGE_NAME` into arguments of a function, and call it for every style in a list.
-3. A browser switches a feature on with a rule such as `font-feature-settings: "smcp";`. For each leftover whose name ends in `.sc`, add a cell that shows the letter before the dot with that rule in a `style="..."` attribute on the `span`. I haven't tested this. It works only if the features were compiled before the export, which chapter 93 left to a button.
+1. Make a second page for the Bold by turning `STYLE` and `PAGE_NAME` into arguments of a function, and call it for every style in a list.
+1. A browser switches a feature on with a rule such as `font-feature-settings: "smcp";`. For each leftover whose name ends in `.sc`, add a cell that shows the letter before the dot with that rule in a `style="..."` attribute on the `span`. I haven't tested this. It works only if the features were compiled before the export, which chapter 93 left to a button.
 
 ## Next
 

@@ -231,7 +231,7 @@ Mira scrolls the Font window. The é is there. The euro is there. She can't see 
 She writes: *é and € yes. œ I can't find. I'll confirm tomorrow.*
 
 ??? info "Going deeper: glyphs with no number, and numbers above FFFF"
-    Not every glyph needs a Unicode value. Small caps, alternates and the parts of ligatures are reached through OpenType features, which Part 5 covers, and they usually have none. Going the other way, Unicode values can be longer than four hex digits. Emoji and many historic scripts sit above `U+FFFF` and are written with five or six digits. `:04X` handles them: four is the least it writes, not the most.
+Not every glyph needs a Unicode value. Small caps, alternates and the parts of ligatures are reached through OpenType features, which Part 5 covers, and they usually have none. Going the other way, Unicode values can be longer than four hex digits. Emoji and many historic scripts sit above `U+FFFF` and are written with five or six digits. `:04X` handles them: four is the least it writes, not the most.
 
 ## What you learned
 
@@ -240,8 +240,8 @@ Every character has a place in Unicode's list: `ord("é")` gives the number 233 
 ## Try it yourself
 
 1. Find the number and the `U+` form for these characters without opening FontLab: `ß`, `?`, a space, and the first letter of your own name.
-2. `ord("a") - ord("A")` gives a number. Work it out, then check whether `ord("z") - ord("Z")` gives the same. Use what you find to print the small letter for `"Q"` with `chr` and `ord` and a sum.
-3. Run `what_unicode.py` on the `space` glyph. The line that starts with `Character:` looks unfinished. Why isn't it? Change that line so that the character is printed between two quote marks.
+1. `ord("a") - ord("A")` gives a number. Work it out, then check whether `ord("z") - ord("Z")` gives the same. Use what you find to print the small letter for `"Q"` with `chr` and `ord` and a sum.
+1. Run `what_unicode.py` on the `space` glyph. The line that starts with `Character:` looks unfinished. Why isn't it? Change that line so that the character is printed between two quote marks.
 
 ## Next
 

@@ -10,7 +10,9 @@ from pathlib import Path
 from types import ModuleType
 from unittest.mock import Mock, patch
 
-CHAPTER = Path(__file__).resolve().parents[1] / "src_docs/md/05-inspect-the-current-font.md"
+CHAPTER = (
+    Path(__file__).resolve().parents[1] / "src_docs/md/05-inspect-the-current-font.md"
+)
 
 
 class SampleFont:

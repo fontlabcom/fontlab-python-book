@@ -103,12 +103,12 @@ print(wide)
 
 That's Oskar's line. Put the two versions side by side and you can see where each piece went:
 
-| In the loop | In the comprehension |
-|---|---|
-| `wide = []` and `wide.append(...)` | the square brackets |
-| `for glyph in font.glyphs:` | `for glyph in font.glyphs`, in the middle |
-| `if glyph.width > 800:` | `if glyph.width > 800`, at the end |
-| `glyph.name` | `glyph.name`, at the front |
+| In the loop                        | In the comprehension                      |
+| ---------------------------------- | ----------------------------------------- |
+| `wide = []` and `wide.append(...)` | the square brackets                       |
+| `for glyph in font.glyphs:`        | `for glyph in font.glyphs`, in the middle |
+| `if glyph.width > 800:`            | `if glyph.width > 800`, at the end        |
+| `glyph.name`                       | `glyph.name`, at the front                |
 
 So the order is: what you want, where it comes from, which ones. "The name of each glyph in the font, if it's wider than 800." The loop says the same things in the order a machine does them. The comprehension says them closer to the way you'd say the sentence.
 
@@ -311,13 +311,14 @@ A list comprehension folds the make-a-list loop into one line: what you want, th
 ## Try it yourself
 
 1. Write each of these as one line, and check the count against a loop you trust: the names of all glyphs with no Unicode value; the widths of all glyphs whose names start with a capital letter (the test is in chapter 13); a set of all the marks used in the font, which is the listing from chapter 32 in a single line.
-2. Unfold this line of Oskar's into a loop, then say in words what `pairs` holds:
 
-    ```python
-    pairs = [(name, name + ".sc") for name in names if name + ".sc" not in font_names]
-    ```
+1. Unfold this line of Oskar's into a loop, then say in words what `pairs` holds:
 
-3. `status_tally` from chapter 33 builds a dictionary with a loop. Try to write it as a dictionary comprehension. You'll find that you can't, at least not with what you know. Say why. What does the loop do on each pass that a comprehension has no way to do?
+   ```python
+   pairs = [(name, name + ".sc") for name in names if name + ".sc" not in font_names]
+   ```
+
+1. `status_tally` from chapter 33 builds a dictionary with a loop. Try to write it as a dictionary comprehension. You'll find that you can't, at least not with what you know. Say why. What does the loop do on each pass that a comprehension has no way to do?
 
 ## Next
 

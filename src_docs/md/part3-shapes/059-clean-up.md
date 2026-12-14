@@ -288,8 +288,8 @@ The `exclam` and the `exclamdown` are the two mixed glyphs. They're marked now. 
 ## Try it yourself
 
 1. Set `SHORT` to 10 and run the report without marking. Do you get more findings? Open one in the Glyph window and decide whether it's a fault.
-2. Swap the `if` and the `elif` test in `pair_faults`, so that the short-segment test comes first. What does the report say about the `Q` now, and what has been lost?
-3. Add a count by kind at the end, with a dictionary as in chapter 22: how many findings are stacked nodes, how many short segments, how many mixed glyphs? You can tell the kind from a word in the sentence, with `in`.
+1. Swap the `if` and the `elif` test in `pair_faults`, so that the short-segment test comes first. What does the report say about the `Q` now, and what has been lost?
+1. Add a count by kind at the end, with a dictionary as in chapter 22: how many findings are stacked nodes, how many short segments, how many mixed glyphs? You can tell the kind from a word in the sentence, with `in`.
 
 ## Next
 

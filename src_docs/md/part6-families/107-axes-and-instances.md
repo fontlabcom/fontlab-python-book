@@ -341,8 +341,8 @@ An axis has a name for people, a tag for the exported font and a short name for 
 ## Try it yourself
 
 1. Add a `"share"` key to each wanted weight's row: build a list of records from `WANTED` with `name`, `value` and the `t` from yesterday's `share`, or `None` when the weight is a master or outside. Print only the rows where it isn't `None`.
-2. The client's second thought: "and a Book, a little heavier than Regular". Add `("Book", 450)` to `WANTED`, keep the list in order of weight with `sorted` and a key function for tuples, and read where it falls. It should say `Regular to Bold, t 0.167`.
-3. Print `axis.designMin` and `axis.designMax` next to `minimal` and `maximum`. In Plum I expect the same numbers. A font can show its users one scale and draw on another, and you should know the two exist before you meet a font where they differ.
+1. The client's second thought: "and a Book, a little heavier than Regular". Add `("Book", 450)` to `WANTED`, keep the list in order of weight with `sorted` and a key function for tuples, and read where it falls. It should say `Regular to Bold, t 0.167`.
+1. Print `axis.designMin` and `axis.designMax` next to `minimal` and `maximum`. In Plum I expect the same numbers. A font can show its users one scale and draw on another, and you should know the two exist before you meet a font where they differ.
 
 ## Next
 

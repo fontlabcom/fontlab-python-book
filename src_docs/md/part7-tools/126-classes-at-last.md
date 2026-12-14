@@ -293,8 +293,8 @@ A class is the drawing for a kind of object, and calling it builds one, with `__
 ## Try it yourself
 
 1. Add a method `reset(self)` that sets both number boxes to 0 with `setValue(0)` and empties the label, and a **Reset** button connected to it. Remember `*args`.
-2. Add a drawer `self.last = ""` and store the names field's text in it after each run that works. When a run fails, show `Last good run: n o H` under the error.
-3. Turn chapter 125's `suffix_picker.py` into a class `SuffixPicker`. The dictionary `groups` becomes `self.groups`. Then look at `fill_choice`: now that it's a method, could it say `self.groups = by_suffix(...)` and do without `clear` and `update`? Try it, and say in one sentence why it works here and didn't in chapter 125.
+1. Add a drawer `self.last = ""` and store the names field's text in it after each run that works. When a run fails, show `Last good run: n o H` under the error.
+1. Turn chapter 125's `suffix_picker.py` into a class `SuffixPicker`. The dictionary `groups` becomes `self.groups`. Then look at `fill_choice`: now that it's a method, could it say `self.groups = by_suffix(...)` and do without `clear` and `update`? Try it, and say in one sentence why it works here and didn't in chapter 125.
 
 ## Next
 

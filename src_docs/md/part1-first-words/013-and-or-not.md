@@ -316,7 +316,7 @@ Save it as `wide_caps.py` in your `scripting-book` folder.
 Mira sends the list with a note: the *O* family and the *Q* are round, the *M* and the *W* have four strokes, and the two ligatures are two letters each. Wide is what they should be. The proofreader writes back that she'll stop worrying about the *W*.
 
 ??? info "Going deeper: the column for a missing value"
-    Chapter 12 left a table that broke on `.notdef`, because `None` can't be given a note about room. With `else` you can mend it. Before the `print` line, write `if glyph.unicode is None:` and under it `shown = "none"`, then `else:` and under it `shown = glyph.unicode`. Print `{shown:>6}` in place of `{glyph.unicode:>6}`. Now the box `shown` always holds something that can be printed, a word or a number.
+Chapter 12 left a table that broke on `.notdef`, because `None` can't be given a note about room. With `else` you can mend it. Before the `print` line, write `if glyph.unicode is None:` and under it `shown = "none"`, then `else:` and under it `shown = glyph.unicode`. Print `{shown:>6}` in place of `{glyph.unicode:>6}`. Now the box `shown` always holds something that can be printed, a word or a number.
 
 ## What you learned
 
@@ -325,8 +325,8 @@ Mira sends the list with a note: the *O* family and the *Q* are round, the *M* a
 ## Try it yourself
 
 1. Change `wide_caps.py` so it lists the uppercase glyphs narrower than 300. You should get seven: the *I*, five accented versions of it, and the *J*.
-2. List the glyphs whose names start with `O` and whose width is not 708. Use `!=`, or use `not` with `==`. There's one.
-3. In the three-bin script from step 6, add a fourth bin called `very wide` for widths over 850. Where in the ladder does the new rung have to go, and what happens if you put it last?
+1. List the glyphs whose names start with `O` and whose width is not 708. Use `!=`, or use `not` with `==`. There's one.
+1. In the three-bin script from step 6, add a fourth bin called `very wide` for widths over 850. Where in the ladder does the new rung have to go, and what happens if you put it last?
 
 ## Next
 

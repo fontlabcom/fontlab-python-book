@@ -231,8 +231,8 @@ A contour runs clockwise or counter-clockwise, and `contour.clockwise` tells you
 ## Try it yourself
 
 1. Add the direction to `anatomy.py`: each contour line should end with `clockwise` or `counter-clockwise`. Run it on `i`, `B` and `percent`, and say for each contour whether it's an outside or a hole.
-2. Open `b` and `d` side by side. Select everything in a copy of the `b` (make a new glyph called `b.test` and paste into it), flip it horizontally with FontLab's own tools, and run `check_direction.py`. Did the flip reverse it? Delete `b.test` when you're done.
-3. `check_direction.py` and `find_open.py` have the same skeleton: two loops, a helper, a counter, a last line. Write a third script on that skeleton, `find_tiny.py`, that reports contours whose `box_area` is under 100. On Plum it should find none. Plant a tiny triangle in `f.sc` and find it. Delete the triangle when you're done.
+1. Open `b` and `d` side by side. Select everything in a copy of the `b` (make a new glyph called `b.test` and paste into it), flip it horizontally with FontLab's own tools, and run `check_direction.py`. Did the flip reverse it? Delete `b.test` when you're done.
+1. `check_direction.py` and `find_open.py` have the same skeleton: two loops, a helper, a counter, a last line. Write a third script on that skeleton, `find_tiny.py`, that reports contours whose `box_area` is under 100. On Plum it should find none. Plant a tiny triangle in `f.sc` and find it. Delete the triangle when you're done.
 
 ## Next
 

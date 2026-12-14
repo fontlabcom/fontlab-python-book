@@ -283,8 +283,8 @@ A sidebearing has to serve every neighbor, and kerning is the list of exceptions
 ## Try it yourself
 
 1. Change `MASTER` to `"Light"` and then to `"Bold"`. You should get 100 pairs and 102. Then print the pairs that begin with `@L_A` in each of the two, side by side. Ten of the eleven values are the same. A Bold and a Light don't want the same kerning. What does that suggest about how the Bold's list was made?
-2. Write a loop that prints every pair whose first half is `T`, with its value, tightest first. There are fourteen. Which is tighter in the Regular: `T` before `a`, or `T` before `@R_aacute`? Keep your answer for chapter 71.
-3. Yesterday you gave the Bold `A` a right side of 9 where it had −33. Every Bold pair that begins with the `A` family was made for the old value. Print them. How many are there, and what would you have to do to each value to put the letters back where they stood on Tuesday? Don't do it. Chapter 79 comes back to this.
+1. Write a loop that prints every pair whose first half is `T`, with its value, tightest first. There are fourteen. Which is tighter in the Regular: `T` before `a`, or `T` before `@R_aacute`? Keep your answer for chapter 71.
+1. Yesterday you gave the Bold `A` a right side of 9 where it had −33. Every Bold pair that begins with the `A` family was made for the old value. Print them. How many are there, and what would you have to do to each value to put the letters back where they stood on Tuesday? Don't do it. Chapter 79 comes back to this.
 
 ## Next
 

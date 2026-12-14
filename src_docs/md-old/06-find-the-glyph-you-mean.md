@@ -10,11 +10,11 @@ This chapter builds on the current-font example in [Chapter 5](05-inspect-the-cu
 
 ## Choose an identifier
 
-| Identifier | Question it answers |
-| --- | --- |
-| Glyph name, such as `A` | Which glyph has this development name? |
-| Glyph index, such as `65` | Which glyph occupies this position in the font's glyph collection? |
-| Unicode codepoint, such as `U+0041` | Which glyphs carry an assignment for this character? |
+| Identifier                          | Question it answers                                                |
+| ----------------------------------- | ------------------------------------------------------------------ |
+| Glyph name, such as `A`             | Which glyph has this development name?                             |
+| Glyph index, such as `65`           | Which glyph occupies this position in the font's glyph collection? |
+| Unicode codepoint, such as `U+0041` | Which glyphs carry an assignment for this character?               |
 
 Names are case-sensitive: `A` and `a` differ. Indices start at zero and can change when glyphs are inserted, removed or reordered. Unicode assignments can be absent or multiple. The Font window can arrange cells in an order different from the font's glyph indices. [FontLab manual: Glyph identity](https://help.fontlab.com/fontlab/9/articles/glyph-identity/index.html).
 
@@ -26,10 +26,10 @@ A missing name returns `None` in this binding. An out-of-range numeric index rai
 
 An **attribute** is a named value read from an object. The following glyph attributes are used here:
 
-| Attribute | Meaning |
-| --- | --- |
-| `glyph.name` | The glyph's name. |
-| `glyph.index` | Its glyph index. |
+| Attribute        | Meaning                                        |
+| ---------------- | ---------------------------------------------- |
+| `glyph.name`     | The glyph's name.                              |
+| `glyph.index`    | Its glyph index.                               |
 | `glyph.unicodes` | A list of all its assigned integer codepoints. |
 
 These are attribute reads, so they have no trailing call parentheses. The related `glyph.unicode` attribute reports only the first assignment, or `None` when there is no assignment. Use the complete list when a report needs every assignment. [FontGate reference: fgGlyph](https://fontlabcom.github.io/fontlab-python-docs/reference/fontgate/fgGlyph.html#fontgate.fgGlyph).
@@ -235,12 +235,12 @@ The report currently writes only to Python output. Saving report files is a sepa
 
 These examples inspect stored glyph data. They do not read the selection. Before adapting a report, choose its scope explicitly:
 
-| Scope | Important distinction |
-| --- | --- |
-| All stored glyphs | The collection read by the index loop. |
-| Current glyph or cell | The immediate editing context; it need not belong to the selected set. |
-| Selected glyphs | Glyph-level membership may combine several displayed cells for one glyph. |
-| Displayed cells | The view's arrangement, including its encoding and filter choices. |
+| Scope                 | Important distinction                                                     |
+| --------------------- | ------------------------------------------------------------------------- |
+| All stored glyphs     | The collection read by the index loop.                                    |
+| Current glyph or cell | The immediate editing context; it need not belong to the selected set.    |
+| Selected glyphs       | Glyph-level membership may combine several displayed cells for one glyph. |
+| Displayed cells       | The view's arrangement, including its encoding and filter choices.        |
 
 A current cell can be deselected. A multi-encoded glyph can appear in several character cells without becoming several glyph records. A selection reader therefore needs a clear contract for context, identity and order; a list of selected glyph names is not automatically an ordered list of selected cells. [FontLab manual: Selecting glyphs](https://help.fontlab.com/fontlab/9/articles/selecting-glyphs/index.html), [Glyph identity](https://help.fontlab.com/fontlab/9/articles/glyph-identity/index.html).
 

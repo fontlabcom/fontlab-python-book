@@ -252,8 +252,8 @@ The `T`'s fourteen older pairs are still written for the glyph `T`, and `Ť` has
 ## Try it yourself
 
 1. The Regular has a pair `("questiondown", "exclamdown")` with the value 11, the Bold has it at 28, and the Light doesn't have it. A pair in one master only is a hazard for every weight in between. Decide whether to give it to all three or to none, and write the order. Check with `pair_value.py`, then undo: later chapters count the pairs as they are.
-2. Move the pair `T` before `o` to the class: for each master, remove `("T", "o")` and add `("@L_T", "o")` with the value the old pair had. Chapter 70 printed the three values. Write the six orders, read the plan, and run it. Then check `T o` and `Tcaron o`, and undo when you've seen them.
-3. Put `("@L_A", "V"): -27.5` into `EDITS` beside a good order and run the script. Which line does it print, and how many pairs were written?
+1. Move the pair `T` before `o` to the class: for each master, remove `("T", "o")` and add `("@L_T", "o")` with the value the old pair had. Chapter 70 printed the three values. Write the six orders, read the plan, and run it. Then check `T o` and `Tcaron o`, and undo when you've seen them.
+1. Put `("@L_A", "V"): -27.5` into `EDITS` beside a good order and run the script. Which line does it print, and how many pairs were written?
 
 ## Next
 

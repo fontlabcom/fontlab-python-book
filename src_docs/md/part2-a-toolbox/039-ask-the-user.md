@@ -349,8 +349,8 @@ A message box tells or asks in a small window, and its answer is a button code t
 ## Try it yourself
 
 1. Add `warn(text)` to `ask_first.py`. It's `tell` with `"Warning"` in the picture slot. Use it in `ask_first.py` for the message about renames that can't be done.
-2. Write `ask_number(label, start)` in `questions.py`. It calls `ask_text`, hands a `None` straight back, and otherwise returns `int(...)` of the text. Then type `fifteen` into its window and read the traceback. Chapter 19 showed you `try` and `except` in one simple form. Use it so that a word in place of a number makes `ask_number` return `None` as well. Then paste it, with `ask_text`, into `safe_edit.py` from chapter 29, so that Ines can type her own amount.
-3. Change `read_glyph_list.py` from chapter 27 so that it calls `choose_text_file` in place of the fixed name. Paste in `text_files_only` and `choose_text_file` from Step 5, with the imports they need. What should the script do if the answer is `None`? What if the chosen file turns out to be empty?
+1. Write `ask_number(label, start)` in `questions.py`. It calls `ask_text`, hands a `None` straight back, and otherwise returns `int(...)` of the text. Then type `fifteen` into its window and read the traceback. Chapter 19 showed you `try` and `except` in one simple form. Use it so that a word in place of a number makes `ask_number` return `None` as well. Then paste it, with `ask_text`, into `safe_edit.py` from chapter 29, so that Ines can type her own amount.
+1. Change `read_glyph_list.py` from chapter 27 so that it calls `choose_text_file` in place of the fixed name. Paste in `text_files_only` and `choose_text_file` from Step 5, with the imports they need. What should the script do if the answer is `None`? What if the chosen file turns out to be empty?
 
 ## Next
 

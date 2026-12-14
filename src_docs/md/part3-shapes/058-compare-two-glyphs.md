@@ -365,8 +365,8 @@ Two lists are equal when they hold the same items in the same order, and sorting
 ## Try it yourself
 
 1. In `PAIRS`, change `"flip"` to `"turn"` for `less` and `greater`. I get 0, 0, 0. So the `greater` was made by turning the `less` upside down, and the `less` isn't quite the same above and below its middle. Which of the two findings would you report to Mira, and what would you ask her?
-2. Add `("comma", "quoteright", "keep")` to the list. I get 20, 20 and 10. Is that a slip or a decision? Look at both glyphs in FontLab before you answer.
-3. Set `TOLERANCE` to 0 and then to 60, and run the script each time. Which verdicts change? What would a tolerance of 60 hide?
+1. Add `("comma", "quoteright", "keep")` to the list. I get 20, 20 and 10. Is that a slip or a decision? Look at both glyphs in FontLab before you answer.
+1. Set `TOLERANCE` to 0 and then to 60, and run the script each time. Which verdicts change? What would a tolerance of 60 hide?
 
 ## Next
 

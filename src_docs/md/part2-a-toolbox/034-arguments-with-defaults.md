@@ -281,8 +281,8 @@ A slot in a `def` line can carry a default, written `name=value`, and a call tha
 ## Try it yourself
 
 1. Copy `status_tally` and `LEGEND` from chapter 33 into `widest.py`, and give `status_tally` an `only_selected=False` slot, using `glyphs_of`. Select the capitals and print the tally for them alone. Which line of the function did you have to change, besides the `def` line?
-2. Write `narrower_than(font, limit=300, only_selected=False)`. Then look at it next to `wider_than`. They differ in one character. Is that worth a single function with a third knob, or are two functions clearer? There's no right answer, but decide, and say why in a comment.
-3. Call `wider_than(font, only_selected=True, limit=600)`, with the two named slots the other way around. Does it work? Then call `wider_than(limit=600, font=font)`. What does that tell you about slots filled by name?
+1. Write `narrower_than(font, limit=300, only_selected=False)`. Then look at it next to `wider_than`. They differ in one character. Is that worth a single function with a third knob, or are two functions clearer? There's no right answer, but decide, and say why in a comment.
+1. Call `wider_than(font, only_selected=True, limit=600)`, with the two named slots the other way around. Does it work? Then call `wider_than(limit=600, font=font)`. What does that tell you about slots filled by name?
 
 ## Next
 

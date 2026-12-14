@@ -171,14 +171,14 @@ Before the change they stood at 131 and 152. They went along with the stem, 10 u
 
 Here's the full account for a change to the left sidebearing:
 
-| Thing | What happens |
-|---|---|
-| The outline | moves right by the difference |
-| Anchors on the layer | move with it |
-| Components on the layer | move with it |
-| The advance width | grows by the difference |
-| The right sidebearing | stays |
-| The other masters | stay; you changed one layer |
+| Thing                   | What happens                  |
+| ----------------------- | ----------------------------- |
+| The outline             | moves right by the difference |
+| Anchors on the layer    | move with it                  |
+| Components on the layer | move with it                  |
+| The advance width       | grows by the difference       |
+| The right sidebearing   | stays                         |
+| The other masters       | stay; you changed one layer   |
 
 And for the right sidebearing: the width changes, and nothing else at all.
 
@@ -352,8 +352,8 @@ The right sidebearing changes when the width changes, and nothing moves. The lef
 ## Try it yourself
 
 1. Oskar once left a note that said "Give the H 60 on each side." Do it in the Bold: set `GLYPH = "H"`, `LEFT = 60` and `RIGHT = 60`. The Bold `H` starts at left 56, width 672, right 40. Work out the plan on paper before you run the script. You should get a move of 4 and a width of 696.
-2. Set the right sidebearing of the Bold `n` to 40, with `LEFT = None`. Then print the three numbers of the Bold `ntilde`. Its width is still 523. In one sentence: why does the script not warn you about `ntilde`, and should it?
-3. Set `GLYPH = "ij"` and run the script. It stops at the guard and says the glyph has no outline, since `ij` is two borrowed shapes. Now try the width alone, in the Scripting panel: `set_width(rich, layer, 470, allow_bases=True)` for the Bold layer of `ij`. By Fly's code that should stop with a refusal that begins `Refused: auto layer`. Why does `allow_bases=True` not help here? Chapter 55 has the answer.
+1. Set the right sidebearing of the Bold `n` to 40, with `LEFT = None`. Then print the three numbers of the Bold `ntilde`. Its width is still 523. In one sentence: why does the script not warn you about `ntilde`, and should it?
+1. Set `GLYPH = "ij"` and run the script. It stops at the guard and says the glyph has no outline, since `ij` is two borrowed shapes. Now try the width alone, in the Scripting panel: `set_width(rich, layer, 470, allow_bases=True)` for the Bold layer of `ij`. By Fly's code that should stop with a refusal that begins `Refused: auto layer`. Why does `allow_bases=True` not help here? Chapter 55 has the answer.
 
 ## Next
 

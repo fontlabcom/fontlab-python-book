@@ -308,8 +308,8 @@ A check that collects every problem in a list, as data, can report them all at o
 ## Try it yourself
 
 1. Add a fifth broken text to step 5: a rule that uses `@figs`, which nobody defined. What does the checker say, and on which line?
-2. `liga` needs its long rules before its short ones, as chapter 90 explained. Write `check_order(text)` that returns a problem when a `sub` rule with fewer glyphs before `by` stands above one with more. Test it on a string with the two rules in the wrong order.
-3. Change the printing in `main` so that a problem with line number 0 prints as `zero: empty`, without the words "line 0". One `if` will do it.
+1. `liga` needs its long rules before its short ones, as chapter 90 explained. Write `check_order(text)` that returns a problem when a `sub` rule with fewer glyphs before `by` stands above one with more. Test it on a string with the two rules in the wrong order.
+1. Change the printing in `main` so that a problem with line number 0 prints as `zero: empty`, without the words "line 0". One `if` will do it.
 
 ## Next
 

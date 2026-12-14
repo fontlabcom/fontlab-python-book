@@ -299,8 +299,8 @@ A component is an element that shows another glyph's outline, and it knows two t
 ## Try it yourself
 
 1. Change `MASTER` to `"Bold"` and run the script again. The counts stay the same and the shifts change. Find the acute over `e` in all three masters. How far does it travel from the Light to the Bold?
-2. Do the line Mira left. Write `mark_mixed.py`: for every glyph that has components and contours of its own, set the mark as you did in chapter 14. Pick the color yourself. Run it, look at the Font window, and count the marked cells before you cross anything out.
-3. From `users`, print every base that's borrowed by one glyph only. There are 16. For each, ask yourself whether borrowing saved anybody any work. Then look at `i` and `j`: each is borrowed once, by `ij`, while the accented `i` glyphs borrow `dotlessi`. Why can't `iacute` be built from `i`?
+1. Do the line Mira left. Write `mark_mixed.py`: for every glyph that has components and contours of its own, set the mark as you did in chapter 14. Pick the color yourself. Run it, look at the Font window, and count the marked cells before you cross anything out.
+1. From `users`, print every base that's borrowed by one glyph only. There are 16. For each, ask yourself whether borrowing saved anybody any work. Then look at `i` and `j`: each is borrowed once, by `ij`, while the accented `i` glyphs borrow `dotlessi`. Why can't `iacute` be built from `i`?
 
 ## Next
 

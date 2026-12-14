@@ -39,7 +39,7 @@ print(TTFont)
 `try` and `except` are chapter 19's, and `ImportError` is the error chapter 4 showed you when a name couldn't be imported. Put together they say: use your own copy if there is one, and FontLab's if not. If you see `fontlab_private` in the printed line, you're on FontLab's copy, and that's fine for everything in this chapter.
 
 !!! note "Installing your own"
-    FontLab's copy is an older one, kept for FontLab, and "private" is a fair warning that it may change. A newer copy goes into the `site-packages` folder in your user folder, where Fly lives (chapter 33), and the usual tool for that is `pip`, run in a terminal with its `--target` option pointing at that folder. I haven't done this with FontLab 9, so I'm not printing a command I can't vouch for. Nothing here needs it.
+FontLab's copy is an older one, kept for FontLab, and "private" is a fair warning that it may change. A newer copy goes into the `site-packages` folder in your user folder, where Fly lives (chapter 33), and the usual tool for that is `pip`, run in a terminal with its `--target` option pointing at that folder. I haven't done this with FontLab 9, so I'm not printing a command I can't vouch for. Nothing here needs it.
 
 ## Step 2: Open a file
 
@@ -285,8 +285,8 @@ A font file is a set of tables with four-character names, and fontTools opens it
 ## Try it yourself
 
 1. Print the family name and the style name of each file. They're texts 1 and 2 in the `name` table. Does each file's style name match the last part of its file name?
-2. `ttfont["hmtx"]["zero"]` gives a pair, the width and the left sidebearing. Print the width of `zero` in each of the five files and hold the three masters' values against chapter 104's table.
-3. The folder has a `ttf` subfolder too. Make the script look at both kinds, and expect `glyf` where an OTF has `CFF `.
+1. `ttfont["hmtx"]["zero"]` gives a pair, the width and the left sidebearing. Print the width of `zero` in each of the five files and hold the three masters' values against chapter 104's table.
+1. The folder has a `ttf` subfolder too. Make the script look at both kinds, and expect `glyf` where an OTF has `CFF `.
 
 ## Next
 

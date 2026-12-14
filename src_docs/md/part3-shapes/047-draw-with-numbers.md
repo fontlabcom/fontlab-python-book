@@ -259,8 +259,8 @@ Numbers that come from the font stay right when the font changes, so measure wha
 ## Try it yourself
 
 1. In the Bold the hole is 136 units wide. Make the stem absurd: call `inset(outer, 250)` and look at the tuple. What's wrong with it? Add a check to `notdef.py` that refuses to draw, with a clear message, when the hole would have no width or no height.
-2. Use `AreaPen` to answer a designer's question: what share of the frame's outer box is black, in each master? Divide the frame's area by the box's area and print it as a percentage with one decimal. You need no font for this, only the three stems.
-3. Draw Plum's present `.notdef` into a `RecordingPen`: a box and four triangles. To do that, write `triangle(pen, a, b, c)` in the style of `rect`, taking three points. Should it take a `clockwise` argument, or should the caller pass the points in the order it wants? Decide, and say why in a comment.
+1. Use `AreaPen` to answer a designer's question: what share of the frame's outer box is black, in each master? Divide the frame's area by the box's area and print it as a percentage with one decimal. You need no font for this, only the three stems.
+1. Draw Plum's present `.notdef` into a `RecordingPen`: a box and four triangles. To do that, write `triangle(pen, a, b, c)` in the style of `rect`, taking three points. Should it take a `clockwise` argument, or should the caller pass the points in the order it wants? Decide, and say why in a comment.
 
 ## Next
 

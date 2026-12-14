@@ -282,8 +282,8 @@ A table is a list of rows, and a row is a small list or tuple with the same fiel
 ## Try it yourself
 
 1. Add a fifth field to each row in `metrics_rows`: the width of the black part, which is the width minus both sidebearings. Which other lines of the script have to change? Run `metrics_rows.py` before you fix them and read the error.
-2. Print only the rows whose two sidebearings differ by more than 4 units. For the six glyphs in this chapter that should leave one or two rows. `abs()` turns a negative number into a positive one, so `abs(lsb - rsb)` is the size of the difference whichever side is bigger.
-3. Send the rows to a CSV file with the writer from chapter 28, with a header row. Then open the file in a spreadsheet. A writer takes a tuple as happily as a list.
+1. Print only the rows whose two sidebearings differ by more than 4 units. For the six glyphs in this chapter that should leave one or two rows. `abs()` turns a negative number into a positive one, so `abs(lsb - rsb)` is the size of the difference whichever side is bigger.
+1. Send the rows to a CSV file with the writer from chapter 28, with a header row. Then open the file in a spreadsheet. A writer takes a tuple as happily as a list.
 
 ## Next
 

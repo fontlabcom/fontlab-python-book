@@ -12,12 +12,12 @@ This chapter describes source inspected on 13 November 2026. **No remote connect
 
 These projects solve different parts of an automation task. The revisions below identify inspected source, not installed packages or a compatibility set.
 
-| Project and source revision | Role |
-| --- | --- |
-| FontLab Remopy, `624a9d56` | External Python client for FontLab's native tools and Python execution |
-| EchoPy, `957a8a3f` | Readable declarations and access to the host's native interfaces |
-| Fly, `e5180aa1` | Short, lazy import aliases for other packages |
-| GrabLab, `40bd2bd6` | Native application, widget and drawing captures |
+| Project and source revision | Role                                                                   |
+| --------------------------- | ---------------------------------------------------------------------- |
+| FontLab Remopy, `624a9d56`  | External Python client for FontLab's native tools and Python execution |
+| EchoPy, `957a8a3f`          | Readable declarations and access to the host's native interfaces       |
+| Fly, `e5180aa1`             | Short, lazy import aliases for other packages                          |
+| GrabLab, `40bd2bd6`         | Native application, widget and drawing captures                        |
 
 The repository sources establish these roles: [Remopy](https://github.com/fontlabcom/fontlab-remopy/tree/624a9d56a99610fc7fe203520eaa90ec39cd6f20), [EchoPy](https://github.com/fontlabcom/fontlab-echopy/tree/957a8a3fd46a0b238208e7723947d6b4d49f3dcb), [Fly](https://github.com/fontlabcom/fontlab-fly/tree/e5180aa1669a994d2a559d06288f23f90e63f71e), [GrabLab](https://github.com/fontlabcom/fontlab-grablab/tree/40bd2bd62b21fa8cf0bf29d70666f8bc4c638f63). Source access may require repository permission. None of these links is an installation instruction.
 

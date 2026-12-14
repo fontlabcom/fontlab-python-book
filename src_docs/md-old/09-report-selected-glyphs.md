@@ -26,15 +26,15 @@ Our report keeps the order in which each identity first occurs in a selected cel
 
 The inspected FontLab source defines a Font window method named `fontViewSelectionSnapshot`. Its records separate chart positions from glyph identities:
 
-| Field | Meaning in the inspected source |
-| --- | --- |
-| `schema` | Record format version, currently `1` in that source. |
-| `valid` | Whether a chart model is present. It does not mean that a glyph is selected. |
-| `packageIds` | Package IDs recorded by the chart model. |
-| `cells` | Cell records in model order, including empty cells. |
-| `cellIndex` | The cell's position in that model. |
-| `selected` | Whether that cell is selected. |
-| `glyphs` | The cell's list of `packageId` and `glyphId` pairs. |
+| Field        | Meaning in the inspected source                                              |
+| ------------ | ---------------------------------------------------------------------------- |
+| `schema`     | Record format version, currently `1` in that source.                         |
+| `valid`      | Whether a chart model is present. It does not mean that a glyph is selected. |
+| `packageIds` | Package IDs recorded by the chart model.                                     |
+| `cells`      | Cell records in model order, including empty cells.                          |
+| `cellIndex`  | The cell's position in that model.                                           |
+| `selected`   | Whether that cell is selected.                                               |
+| `glyphs`     | The cell's list of `packageId` and `glyphId` pairs.                          |
 
 This source path reads stored IDs and selection flags. It does not include glyph names, Unicode assignments, drawing layers or a current-cell field. The [native scripting guide](https://fontlabcom.github.io/fontlab-python-docs/guide/native.html) provides related selection guidance; the field details above were checked against the implementation. Source existence does not establish that the method is available through Python in your installed FontLab. No call to it is prescribed here.
 

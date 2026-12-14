@@ -16,13 +16,13 @@ A **shallow copy** creates a new container while retaining references to its con
 
 For native scripting, keep several questions separate:
 
-| Description | What it tells you |
-| --- | --- |
-| Python alias | Two names refer to the same Python object |
-| Wrapper or handle | A Python object provides access to another object or native data |
-| Retained reference | Some ownership mechanism keeps a particular object referenced |
+| Description           | What it tells you                                                          |
+| --------------------- | -------------------------------------------------------------------------- |
+| Python alias          | Two names refer to the same Python object                                  |
+| Wrapper or handle     | A Python object provides access to another object or native data           |
+| Retained reference    | Some ownership mechanism keeps a particular object referenced              |
 | Detached value record | The selected ordinary values no longer require access to the source object |
-| Saved font | A file contains data that must be checked independently |
+| Saved font            | A file contains data that must be checked independently                    |
 
 A retained native object is not necessarily a complete independent font, and retaining a wrapper does not establish that its document is still open or valid. A new container can also contain live handles. Its type alone cannot answer the ownership question.
 

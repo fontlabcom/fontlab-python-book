@@ -294,8 +294,8 @@ Take `encoding="utf-8"` away and this is the file that suffers. A file of plain 
 ## Try it yourself
 
 1. Add the line `A.sc` to `smallcaps.txt` and run the script. Then add `a.sc` a second time. What does the report say in each case? Change the script so that a name listed twice is reported once. A set can help, but check what it does to the order.
-2. Split "in the font" in two: glyphs that exist and are still empty, and glyphs that exist and have something in them. Use the test for empty from chapter 8. For the art director's list, all three existing glyphs should land in the first group.
-3. Put chapters 26 and 27 together. Read `smallcaps.txt`, and write the names that are still to make into `smallcaps-todo.txt` in the `reports` folder, one name to a line. Then point `read_glyph_list.py` at the file you wrote. A list your script wrote should be a list your script can read.
+1. Split "in the font" in two: glyphs that exist and are still empty, and glyphs that exist and have something in them. Use the test for empty from chapter 8. For the art director's list, all three existing glyphs should land in the first group.
+1. Put chapters 26 and 27 together. Read `smallcaps.txt`, and write the names that are still to make into `smallcaps-todo.txt` in the `reports` folder, one name to a line. Then point `read_glyph_list.py` at the file you wrote. A list your script wrote should be a list your script can read.
 
 ## Next
 

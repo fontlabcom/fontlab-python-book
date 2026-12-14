@@ -25,10 +25,10 @@ This chapter has one short script. I ran its plain-Python parts, and the outputs
 Here's what Mira wrote:
 
 1. *The variable font the publisher wants next.*
-2. *Greek, properly: spacing and kerning for the freelancer's glyphs.*
-3. *Rita wants the Shift tool in Portuguese.*
-4. *Tests for `accentkit`.*
-5. *Bold ellipsis: third dot outside the glyph.*
+1. *Greek, properly: spacing and kerning for the freelancer's glyphs.*
+1. *Rita wants the Shift tool in Portuguese.*
+1. *Tests for `accentkit`.*
+1. *Bold ellipsis: third dot outside the glyph.*
 
 The fifth is the pencil line from chapter 49, still waiting. The fourth you could start this afternoon, with chapter 139 open beside you. The other three have something in common: this book doesn't cover them. There's no chapter on exporting a variable font, none that kerns a script Mira can't read, and nowhere did I show how a tool's labels change language.
 
@@ -86,22 +86,22 @@ Read as chapter 135 did. First the imports, which say what the script depends on
 
 Chapter 133's installer, chapter 136's fontParts and chapter 138's GrabLab all came from other people. Before you start on a line of the new list, spend ten minutes finding out whether part of it exists. These are the pieces I know of around Fly, by the names of their folders:
 
-| Folder | What it is |
-|---|---|
-| `fontlab-fly` | The toolbag: short names for the packages below. |
-| `fontlab-fontlabapp` | Helpers for fonts, windows and dialogs: `ap`. |
-| `TypeRig` | Geometry and glyph tools, with its own panels: `tr`. |
-| `fontlab-python-pens` | Pens: `fly.pens`. |
-| (inside FontLab) | FontLab's own Qt, behind every window since chapter 121: `qt`. |
-| `pythonqtside` | For code written for PySide: `qs`. This book doesn't use it. |
-| `fontlab-glyport` | Runs scripts written for Glyphs: `gp`. |
-| `fontlab-fontport` | fontParts objects on FontLab's fonts: `fp`. |
-| `fontlab-python-plugmix` | Ready-made plugins, among them reporters like chapter 134's. |
+| Folder                     | What it is                                                     |
+| -------------------------- | -------------------------------------------------------------- |
+| `fontlab-fly`              | The toolbag: short names for the packages below.               |
+| `fontlab-fontlabapp`       | Helpers for fonts, windows and dialogs: `ap`.                  |
+| `TypeRig`                  | Geometry and glyph tools, with its own panels: `tr`.           |
+| `fontlab-python-pens`      | Pens: `fly.pens`.                                              |
+| (inside FontLab)           | FontLab's own Qt, behind every window since chapter 121: `qt`. |
+| `pythonqtside`             | For code written for PySide: `qs`. This book doesn't use it.   |
+| `fontlab-glyport`          | Runs scripts written for Glyphs: `gp`.                         |
+| `fontlab-fontport`         | fontParts objects on FontLab's fonts: `fp`.                    |
+| `fontlab-python-plugmix`   | Ready-made plugins, among them reporters like chapter 134's.   |
 | `fontlab-python-scriptmix` | A couple of hundred Scripts-menu scripts, sorted into folders. |
-| `fontlab-python-examples` | Example scripts and lessons. |
-| `fontlab-remopy` | FontLab driven from outside, as in chapter 137. |
-| `fontlab-grablab` | Pictures of windows and panels, as in chapter 138. |
-| `vfjLib` | Reads and writes FontLab's VFJ files without FontLab. |
+| `fontlab-python-examples`  | Example scripts and lessons.                                   |
+| `fontlab-remopy`           | FontLab driven from outside, as in chapter 137.                |
+| `fontlab-grablab`          | Pictures of windows and panels, as in chapter 138.             |
+| `vfjLib`                   | Reads and writes FontLab's VFJ files without FontLab.          |
 
 I have to be straight about this table. You downloaded Fly and its seven neighbors in chapter 4. When I wrote this, several of the other names weren't yet published where anybody can download them, and I can't tell you which are as you read it. If one isn't where you found Fly, ask on the forum from step 4, and don't trust a download of the same name from somewhere else.
 
@@ -114,9 +114,9 @@ When the object, the code and the folders haven't answered, ask people. FontLab 
 A question gets answered when it's cheap to answer. Chapter 38 taught you to read a traceback; now you write for somebody who'll read yours. Send four things:
 
 1. What you wanted, in one sentence.
-2. The smallest script that shows the trouble. Cut yours down until removing one more line makes the trouble go away. Half the time you find the answer while cutting.
-3. What happened: the last lines of the traceback, copied, never retyped.
-4. Your FontLab version, and whether Fly is installed.
+1. The smallest script that shows the trouble. Cut yours down until removing one more line makes the trouble go away. Half the time you find the answer while cutting.
+1. What happened: the last lines of the traceback, copied, never retyped.
+1. Your FontLab version, and whether Fly is installed.
 
 Oskar's rule for the studio is shorter: "Don't ask me until you can show me ten lines."
 
@@ -222,8 +222,8 @@ Across the whole book, you learned to hand a computer the part of your work that
 ## Try it yourself
 
 1. Run `show` on `fl.CurrentFont()`, with `"kern"` as the word. Compare what you find with what chapters 69 to 80 used.
-2. Pick one name from a glyph's list that this book never used. Find its note with `help`. Then search the folders from step 3 for a script that calls it.
-3. Take a sheet of paper. Write down the job in your own week that takes an afternoon, needs no talent and comes back every time something changes. Then write the questions the script has to answer, as chapter 20 did, before you write a line of code.
+1. Pick one name from a glyph's list that this book never used. Find its note with `help`. Then search the folders from step 3 for a script that calls it.
+1. Take a sheet of paper. Write down the job in your own week that takes an afternoon, needs no talent and comes back every time something changes. Then write the questions the script has to answer, as chapter 20 did, before you write a line of code.
 
 ## The sheet
 

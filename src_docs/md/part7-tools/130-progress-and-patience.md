@@ -245,8 +245,8 @@ FontLab's event loop does one thing at a time, so a slot that doesn't return lea
 ## Try it yourself
 
 1. Make the label say how far the job has got, as in `Measuring... 350 of 822`, by calling `setLabelText` in `on_tick`. Then change it to say which glyph is being measured. Which of the two would you rather watch?
-2. After a Cancel the window is gone, and the sentence about where the job stopped is in a panel Ines may not have open. Use the script's `tell`, chapter 39's message box, to say it in a message box as well. Where does the call go so that it appears once, and only after a Cancel?
-3. Give `finish` one more line of output: how many of the measured rows have a negative number on either side. Use the bracketed list from chapter 37 with an `if`.
+1. After a Cancel the window is gone, and the sentence about where the job stopped is in a panel Ines may not have open. Use the script's `tell`, chapter 39's message box, to say it in a message box as well. Where does the call go so that it appears once, and only after a Cancel?
+1. Give `finish` one more line of output: how many of the measured rows have a negative number on either side. Use the bracketed list from chapter 37 with an `if`.
 
 ## Next
 

@@ -241,8 +241,8 @@ A function's name without brackets is the function itself, a value you can hand 
 ## Try it yourself
 
 1. Add a third button, **Suffixes**, that shows how many glyphs have a dot in their name, and the first eight of them. Write `suffix_text`, write `on_suffix`, connect it, add the button to the layout.
-2. Inside `on_again`, add `print(args)` as the first line. Click the button and read the Output panel. You should see a tuple with one `False` in it.
-3. Make **No character** count its own clicks. Put `count = [0]` in `build`, and in `on_bare` add one to `count[0]` and print it. Then try it with `count = 0` and `count += 1`, and read the error. A function inside a function can read the outer boxes, and it can change what is in a list it finds there, but it can't put a new value in the box itself.
+1. Inside `on_again`, add `print(args)` as the first line. Click the button and read the Output panel. You should see a tuple with one `False` in it.
+1. Make **No character** count its own clicks. Put `count = [0]` in `build`, and in `on_bare` add one to `count[0]` and print it. Then try it with `count = 0` and `count += 1`, and read the error. A function inside a function can read the outer boxes, and it can change what is in a list it finds there, but it can't put a new value in the box itself.
 
 ## Next
 

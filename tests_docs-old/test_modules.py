@@ -9,7 +9,9 @@ import sys
 import tempfile
 import unittest
 
-CHAPTER = Path(__file__).resolve().parents[1] / "src_docs/md/10-organize-reusable-scripts.md"
+CHAPTER = (
+    Path(__file__).resolve().parents[1] / "src_docs/md/10-organize-reusable-scripts.md"
+)
 
 
 class ReusableScriptTests(unittest.TestCase):
@@ -30,7 +32,9 @@ class ReusableScriptTests(unittest.TestCase):
         self.env = dict(os.environ, PYTHONDONTWRITEBYTECODE="1")
         self.env.pop("PYTHONPATH", None)
 
-    def run_python(self, *arguments: str, cwd: Path | None = None) -> subprocess.CompletedProcess:
+    def run_python(
+        self, *arguments: str, cwd: Path | None = None
+    ) -> subprocess.CompletedProcess:
         return subprocess.run(
             [sys.executable, "-B", *arguments],
             cwd=cwd or self.project,
@@ -64,12 +68,16 @@ class ReusableScriptTests(unittest.TestCase):
         self.assertEqual(result.stderr, "")
 
     def test_explicit_main_can_run_twice_after_quiet_import(self) -> None:
-        result = self.run_python("-c", "import run_report; run_report.main(); run_report.main()")
+        result = self.run_python(
+            "-c", "import run_report; run_report.main(); run_report.main()"
+        )
         self.assertEqual(result.returncode, 0, result.stderr)
         self.assertEqual(result.stdout, self.expected * 2)
 
-    def test_formatter_keeps_empty_duplicate_and_unicode_records_without_mutation(self) -> None:
-        probe = '''from copy import deepcopy
+    def test_formatter_keeps_empty_duplicate_and_unicode_records_without_mutation(
+        self,
+    ) -> None:
+        probe = """from copy import deepcopy
 from orchard_report import glyph_lines
 assert glyph_lines([]) == ["Supplied glyph records: 0"]
 records = [
@@ -82,7 +90,7 @@ assert glyph_lines(records) == [
     "Supplied glyph records: 3", "A | U+0000 U+1F600", "A | unencoded", "A | unencoded"
 ]
 assert records == before
-'''
+"""
         result = self.run_python("-c", probe)
         self.assertEqual(result.returncode, 0, result.stderr)
         self.assertEqual(result.stdout, "")
@@ -96,11 +104,11 @@ assert records == before
         self.assertIn("orchard_report", result.stderr)
 
     def test_missing_record_field_fails_before_any_launcher_output(self) -> None:
-        probe = '''from orchard_report import glyph_lines
+        probe = """from orchard_report import glyph_lines
 records = [{"name": "A", "unicodes": [65]}, {"name": "B"}]
 for line in glyph_lines(records):
     print(line)
-'''
+"""
         result = self.run_python("-c", probe)
         self.assertNotEqual(result.returncode, 0)
         self.assertIn("KeyError", result.stderr)

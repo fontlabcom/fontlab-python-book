@@ -259,8 +259,8 @@ A class can be built on another class, keeping all of it and replacing a value o
 ## Try it yourself
 
 1. Add a fourth mark: the width, as text, at the top of the line. Use `snapshot.metrics.ascender` for the height.
-2. Mira wants a warning when the two sides of a round glyph differ. Give the two numbers a red colour, `(220, 50, 45)`, when they differ by more than 4, and keep them blue otherwise. Check with the `o`, and then with a made-up snapshot where they differ by 10.
-3. Make a second bundle, with its own folder, id and class, that draws one line at half the glyph's width. Work out which of the six values in `plugin.json` must change, and which may stay.
+1. Mira wants a warning when the two sides of a round glyph differ. Give the two numbers a red colour, `(220, 50, 45)`, when they differ by more than 4, and keep them blue otherwise. Check with the `o`, and then with a made-up snapshot where they differ by 10.
+1. Make a second bundle, with its own folder, id and class, that draws one line at half the glyph's width. Work out which of the six values in `plugin.json` must change, and which may stay.
 
 ## Next
 

@@ -287,8 +287,8 @@ A font's version lives in two whole numbers and a name, and a script that change
 ## Try it yourself
 
 1. Call `next_version` with minor 998, 999 and 0, for both steps, and check the six answers against what you expect before you run them.
-2. Write `parse_version(name)`, which takes `"Version 1.042"` and returns `(1, 42)`. Use `split`. What should it do with `"1.042"`, without the word?
-3. Print the Regular's note as a numbered list of releases, newest first. `splitlines` from chapter 87 gives the lines, and `reversed(lines)` hands a list over back to front.
+1. Write `parse_version(name)`, which takes `"Version 1.042"` and returns `(1, 42)`. Use `split`. What should it do with `"1.042"`, without the word?
+1. Print the Regular's note as a numbered list of releases, newest first. `splitlines` from chapter 87 gives the lines, and `reversed(lines)` hands a list over back to front.
 
 ## Next
 

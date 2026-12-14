@@ -329,8 +329,8 @@ Adding one amount to every sidebearing keeps every unevenness, and a script that
 ## Try it yourself
 
 1. Make `ask_factor` accept `0,8`. Chapter 30's `replace` can turn the comma into a point before `float` sees the text. Then type `0,8,5` and check that the person still gets the kind message.
-2. A factor of 8 is surely a slip for 0.8, and it would set the `n` to 528. Make `ask_factor` refuse anything below 0.5 or above 1.5, with a message that says what the limits are. Where does the test go: inside the `try`, or after it? Try both and say which reads better.
-3. Add `"germandbls"`, `"ae"` and `"oslash"` to the letters. `LETTERS` is a string and can't hold a ten-letter name as one thing, so turn it into a list first: `list(string.ascii_uppercase + string.ascii_lowercase) + ["germandbls", "ae", "oslash"]`. Run the script and answer No. Which of the three would change most?
+1. A factor of 8 is surely a slip for 0.8, and it would set the `n` to 528. Make `ask_factor` refuse anything below 0.5 or above 1.5, with a message that says what the limits are. Where does the test go: inside the `try`, or after it? Try both and say which reads better.
+1. Add `"germandbls"`, `"ae"` and `"oslash"` to the letters. `LETTERS` is a string and can't hold a ten-letter name as one thing, so turn it into a list first: `list(string.ascii_uppercase + string.ascii_lowercase) + ["germandbls", "ae", "oslash"]`. Run the script and answer No. Which of the three would change most?
 
 ## Next
 
