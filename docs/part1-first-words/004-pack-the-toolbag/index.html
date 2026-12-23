@@ -5556,13 +5556,13 @@
 <p>For most of this book you will use three or four of them. The others wait in the bag until a chore needs them.</p>
 <h2 id="step-1-install-the-installer">Step 1: Install the installer<a aria-label="Permanent link" class="headerlink" href="#step-1-install-the-installer" title="Permanent link">&para;</a></h2>
 <p>FontLab brings its own Python, but no package installer. <strong>Instamix</strong> supplies that missing piece. It sets up <strong>uv</strong>, the program that fetches Python packages, and a separate Python environment with the same version and architecture as FontLab. Both read the same package folder.</p>
-<p>Download the current <a href="https://code.fontlab.com/fontlab-python-instamix/install.vfpy">install.vfpy</a> from the Instamix documentation site. You need version <strong>1.0.13 or newer</strong>. In FontLab, choose <strong>File &gt; Open</strong> and select that file. You can also double-click it if your system opens <code>.vfpy</code> files with FontLab.</p>
+<p>Download the current <a href="https://code.fontlab.com/fontlab-python-instamix/install.vfpy">install.vfpy</a> from the Instamix documentation site. You need Instamix <strong>1.0.21 or newer</strong>. In FontLab, choose <strong>File &gt; Open</strong> and select that file. You can also double-click it if your system opens <code>.vfpy</code> files with FontLab.</p>
 <p>This file works before Instamix is installed. It fetches and checks the package, including its distribution metadata. Keep the internet connection open and read the Output panel. Once it finishes, check in the Scripting panel:</p>
 <div class="highlight"><pre><span></span><code><span class="kn">from</span><span class="w"> </span><span class="nn">importlib.metadata</span><span class="w"> </span><span class="kn">import</span> <span class="n">version</span>
 
 <span class="nb">print</span><span class="p">(</span><span class="n">version</span><span class="p">(</span><span class="s2">"fontlab-python-instamix"</span><span class="p">))</span>
 </code></pre></div>
-<p>If the number is below <code>1.0.13</code>, update Instamix before you continue. Version 1.0.9 fixed a problem that could remove files during a failed upgrade. Fly’s installer requires 1.0.13 or newer for reliable uv setup and reinstallation on Windows.</p>
+<p>If the number is below <code>1.0.21</code>, update Instamix before you continue. Version 1.0.9 fixed a problem that could remove files during a failed upgrade. Fly’s installer requires 1.0.21 or newer.</p>
 <p>You do not need to install uv separately. Instamix finds or downloads it when a package needs it.</p>
 <h2 id="step-2-put-the-packages-side-by-side">Step 2: Put the packages side by side<a aria-label="Permanent link" class="headerlink" href="#step-2-put-the-packages-side-by-side" title="Permanent link">&para;</a></h2>
 <p>Make a new folder somewhere you won't delete it by accident. Your home folder is a good place. Call it <code>fontlab-scripting</code>.</p>
