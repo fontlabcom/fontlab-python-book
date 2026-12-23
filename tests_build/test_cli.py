@@ -26,9 +26,9 @@ class BuildTests(unittest.TestCase):
     def test_instamix_chapters_use_fly_installer_minimum(self) -> None:
         source = Path(__file__).resolve().parents[1] / "src_docs/md"
         setup = next(source.glob("part1-*/004-*.md")).read_text()
-        self.assertIn("1.0.13 or newer", setup)
+        self.assertIn("1.0.21 or newer", setup)
         self.assertNotIn("    TypeRig/", setup)
-        prefix = 'uvx --from "fontlab-python-instamix>=1.0.13" fontlab-instamix'
+        prefix = 'uvx --from "fontlab-python-instamix>=1.0.21" fontlab-instamix'
         for chapter, actions in (("133", ["stub", "wrap"]), ("134", ["wrap"])):
             text = next(source.glob(f"part7-*/{chapter}-*.md")).read_text()
             for action in actions:
