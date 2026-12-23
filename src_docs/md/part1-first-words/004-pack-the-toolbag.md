@@ -61,7 +61,7 @@ For most of this book you will use three or four of them. The others wait in the
 
 FontLab brings its own Python, but no package installer. **Instamix** supplies that missing piece. It sets up **uv**, the program that fetches Python packages, and a separate Python environment with the same version and architecture as FontLab. Both read the same package folder.
 
-Download the current [install.vfpy](https://code.fontlab.com/fontlab-python-instamix/install.vfpy) from the Instamix documentation site. You need version **1.0.13 or newer**. In FontLab, choose **File > Open** and select that file. You can also double-click it if your system opens `.vfpy` files with FontLab.
+Download the current [install.vfpy](https://code.fontlab.com/fontlab-python-instamix/install.vfpy) from the Instamix documentation site. You need Instamix **1.0.21 or newer**. In FontLab, choose **File > Open** and select that file. You can also double-click it if your system opens `.vfpy` files with FontLab.
 
 This file works before Instamix is installed. It fetches and checks the package, including its distribution metadata. Keep the internet connection open and read the Output panel. Once it finishes, check in the Scripting panel:
 
@@ -71,7 +71,7 @@ from importlib.metadata import version
 print(version("fontlab-python-instamix"))
 ```
 
-If the number is below `1.0.13`, update Instamix before you continue. Version 1.0.9 fixed a problem that could remove files during a failed upgrade. Fly’s installer requires 1.0.13 or newer for reliable uv setup and reinstallation on Windows.
+If the number is below `1.0.21`, update Instamix before you continue. Version 1.0.9 fixed a problem that could remove files during a failed upgrade. Fly’s installer requires 1.0.21 or newer.
 
 You do not need to install uv separately. Instamix finds or downloads it when a package needs it.
 

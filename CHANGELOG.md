@@ -6,7 +6,7 @@ this_file: CHANGELOG.md
 
 ### Book
 
-- Reviewed chapters 4, 133 and 134 and corrected the Instamix 1.0.13 minimum, dependency setup and `uvx` commands. Clarified the FontLab 9.1 minimum, added F1 help in chapter 122 and removed obsolete manuscript tests.
+- Updated chapters 4, 133 and 134 to require Instamix 1.0.21 or later. Corrected dependency setup and `uvx` commands, clarified the FontLab 9.1 minimum, added F1 help in chapter 122 and removed obsolete manuscript tests.
 - Recorded the independent review of the Instamix setup, package checker and reporter delivery instructions.
 - Updated chapter 140 and the archived notes for the reorganized Scriptmix menu and F1 help. The chapter lists 47 tools in 14 categories.
 - Aligned the build instructions with the lockfile and theme configuration. Corrected the setup reference in chapter 140 and the FontLab instructions in chapters 1 and 133.
