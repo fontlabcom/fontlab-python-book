@@ -97,7 +97,7 @@ Chapter 133's installer, chapter 136's fontParts and chapter 138's GrabLab all c
 | `fontlab-glyport`          | Runs scripts written for Glyphs: `gp`.                         |
 | `fontlab-fontport`         | fontParts objects on FontLab's fonts: `fp`.                    |
 | `fontlab-python-plugmix`   | Ready-made plugins, among them reporters like chapter 134's.   |
-| `fontlab-python-scriptmix` | 48 tools in 14 categories on the Scripts menu. |
+| `fontlab-python-scriptmix` | 47 tools in 14 categories on the Scripts menu. |
 | `fontlab-python-examples`  | Example scripts and lessons.                                   |
 | `fontlab-remopy`           | FontLab driven from outside, as in chapter 137.                |
 | `fontlab-grablab`          | Pictures of windows and panels, as in chapter 138.             |
