@@ -5453,7 +5453,7 @@
 <p>Copying from a panel by hand is a small job, and small jobs done by hand are where the slips happen. The script already knows every word of the report. It can put them in a file.</p>
 <h2 id="what-you-need">What you need<a aria-label="Permanent link" class="headerlink" href="#what-you-need" title="Permanent link">&para;</a></h2>
 <ul>
-<li>FontLab 9 with Fly installed, and <code>Plum-practice</code> open.</li>
+<li>FontLab 9.1 or later with Fly installed, and <code>Plum-practice</code> open.</li>
 <li><code>Friday Report.py</code> from <a href="../../part1-first-words/018-save-it-run-it-again/">chapter 18</a>.</li>
 <li>The <code>scripting-book</code> folder where your practice font lives.</li>
 </ul>
@@ -5616,8 +5616,8 @@ Glyphs: 208
 <p>The script has one weak spot, and you should know about it. A font that's never been saved has no file, so it has no path to stand next to. Make a new font with <strong>File &gt; New Font</strong>, run the report on it, and see what the complaint says. Then close that font without saving. In chapter 19 you learned to guard against a missing font with <code>if font is None:</code>. A guard for a font with no path is the first exercise.</p>
 <details class="info">
 <summary>Going deeper: letting the user pick the folder</summary>
-<p>The script decides where the file goes, and for a weekly report that's what you want. For a tool that other people use, you'd let them choose, with the same Save window every program shows. FontLab scripts can open that window. It needs a few ideas you haven't met, so it waits for chapter 39, where your scripts start asking questions.</p>
 </details>
+<p>The script decides where the file goes, and for a weekly report that's what you want. For a tool that other people use, you'd let them choose, with the same Save window every program shows. FontLab scripts can open that window. It needs a few ideas you haven't met, so it waits for chapter 39, where your scripts start asking questions.</p>
 <h2 id="what-you-learned">What you learned<a aria-label="Permanent link" class="headerlink" href="#what-you-learned" title="Permanent link">&para;</a></h2>
 <p><code>font.path</code> is where the font file lives, and <code>Path</code> from <code>pathlib</code> takes that address apart and builds new ones with <code>/</code>. A file is written inside <code>with open(address, "w", encoding="utf-8") as f:</code>, which closes the file for you. <code>"w"</code> replaces whatever was there. <code>print(..., file=f)</code> sends a line to the file and not the Output panel, so any report you can print is a report you can save.</p>
 <h2 id="try-it-yourself">Try it yourself<a aria-label="Permanent link" class="headerlink" href="#try-it-yourself" title="Permanent link">&para;</a></h2>
@@ -5721,7 +5721,7 @@ Glyphs: 208
   
       <script src="../../assets/javascripts/bundle.fc193f93.min.js"></script>
       
-        <script src="../../assets/book.js?v=9c9f694a97"></script>
+        <script src="../../assets/book.js?v=296aba58ad"></script>
       
     
   <script src="https://fontlab.dev/fontlab-www-docstheme/fly/latest/fly-bridge.js"></script>

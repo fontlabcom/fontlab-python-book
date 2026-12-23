@@ -5548,6 +5548,8 @@
     <span class="n">label</span> <span class="o">=</span> <span class="n">gui</span><span class="o">.</span><span class="n">QLabel</span><span class="p">(</span><span class="n">font_text</span><span class="p">(),</span> <span class="n">panel</span><span class="p">)</span>
     <span class="n">again</span> <span class="o">=</span> <span class="n">gui</span><span class="o">.</span><span class="n">QPushButton</span><span class="p">(</span><span class="s2">"Look again"</span><span class="p">,</span> <span class="n">panel</span><span class="p">)</span>
     <span class="n">bare</span> <span class="o">=</span> <span class="n">gui</span><span class="o">.</span><span class="n">QPushButton</span><span class="p">(</span><span class="s2">"No character"</span><span class="p">,</span> <span class="n">panel</span><span class="p">)</span>
+    <span class="n">again</span><span class="o">.</span><span class="n">setStatusTip</span><span class="p">(</span><span class="s2">"Show the current font’s details."</span><span class="p">)</span>
+    <span class="n">bare</span><span class="o">.</span><span class="n">setStatusTip</span><span class="p">(</span><span class="s2">"Count glyphs without a Unicode value and list the first eight."</span><span class="p">)</span>
 
     <span class="k">def</span><span class="w"> </span><span class="nf">show</span><span class="p">(</span><span class="n">make_text</span><span class="p">):</span>
         <span class="k">try</span><span class="p">:</span>
@@ -5576,7 +5578,9 @@
 <p>The two slots are two lines each, and they look as if they could be one function. They can't yet. Each must remember which text to make, and a slot is called with a <code>False</code> and nothing else. Chapter 126 gives you a tidier place to keep such things.</p>
 <p>The key is a new one, <code>"tools.report"</code>. With chapter 121's key, running this script would close that chapter's window. With its own key, the two can be open side by side.</p>
 <h2 id="run-it">Run it<a aria-label="Permanent link" class="headerlink" href="#run-it" title="Permanent link">&para;</a></h2>
-<p>The window opens with the three lines you know. Click <strong>No character</strong>:</p>
+<p>The window opens with the three lines you know. Point at <strong>No character</strong> and hold down <strong>F1</strong>. Before you click, you can see what the button will do. Move over to <strong>Look again</strong> and watch the help change. Release <strong>F1</strong>.</p>
+<p>FontLab reads the <code>statusTip</code> of the button under the pointer. That's why we call <code>setStatusTip</code> on each button. The text appears in a balloon or in the Quick Help panel if it's open in help mode.</p>
+<p>Now click <strong>No character</strong>.</p>
 <div class="highlight"><pre><span></span><code>39 glyphs have no character.
 .notdef
 a.sc
@@ -5714,7 +5718,7 @@ AttributeError: 'flGlyph' object has no attribute 'unicod'
   
       <script src="../../assets/javascripts/bundle.fc193f93.min.js"></script>
       
-        <script src="../../assets/book.js?v=9c9f694a97"></script>
+        <script src="../../assets/book.js?v=296aba58ad"></script>
       
     
   <script src="https://fontlab.dev/fontlab-www-docstheme/fly/latest/fly-bridge.js"></script>

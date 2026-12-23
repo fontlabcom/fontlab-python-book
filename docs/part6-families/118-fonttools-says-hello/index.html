@@ -5409,7 +5409,7 @@
 <p>There's a Python package that reads font files with no font editor involved. It's called fontTools, and most of the type trade's checking tools are built on it, very likely the publisher's too. Today you open the exported files with it and hold what they say against what the open font says.</p>
 <h2 id="what-you-need">What you need<a aria-label="Permanent link" class="headerlink" href="#what-you-need" title="Permanent link">&para;</a></h2>
 <ul>
-<li><code>Plum-practice</code> open in FontLab 9, with Fly installed.</li>
+<li><code>Plum-practice</code> open in FontLab 9.1 or later, with Fly installed.</li>
 <li>The export folder for version 1.002 with five OTF files in it.</li>
 </ul>
 <p>I couldn't run the code in FontLab 9, and I don't have files that FontLab exported. I built five small OTF files with fontTools itself, with the reader's glyph names, characters and features, and ran the script on those in plain Python. So the fontTools calls below ran for real. What FontLab's export puts in a file is the part I haven't seen.</p>
@@ -5428,8 +5428,8 @@
 <p><code>try</code> and <code>except</code> are chapter 19's, and <code>ImportError</code> is the error chapter 4 showed you when a name couldn't be imported. Put together they say: use your own copy if there is one, and FontLab's if not. If you see <code>fontlab_private</code> in the printed line, you're on FontLab's copy, and that's fine for everything in this chapter.</p>
 <div class="admonition note">
 <p class="admonition-title">Installing your own</p>
-<p>FontLab's copy is an older one, kept for FontLab, and "private" is a fair warning that it may change. A newer copy goes into the <code>site-packages</code> folder in your user folder, where Fly lives (chapter 33), and the usual tool for that is <code>pip</code>, run in a terminal with its <code>--target</code> option pointing at that folder. I haven't done this with FontLab 9, so I'm not printing a command I can't vouch for. Nothing here needs it.</p>
 </div>
+<p>FontLab's copy is an older one, kept for FontLab, and "private" is a fair warning that it may change. A newer copy goes into the <code>site-packages</code> folder in your user folder, where Fly lives (chapter 33), and the usual tool for that is <code>pip</code>, run in a terminal with its <code>--target</code> option pointing at that folder. I haven't done this with FontLab 9, so I'm not printing a command I can't vouch for. Nothing here needs it.</p>
 <h2 id="step-2-open-a-file">Step 2: Open a file<a aria-label="Permanent link" class="headerlink" href="#step-2-open-a-file" title="Permanent link">&para;</a></h2>
 <div class="highlight"><pre><span></span><code><span class="kn">from</span><span class="w"> </span><span class="nn">pathlib</span><span class="w"> </span><span class="kn">import</span> <span class="n">Path</span>
 
@@ -5722,7 +5722,7 @@ Features in the last file: cpsp dnom frac kern liga numr smcp ss01 zero
   
       <script src="../../assets/javascripts/bundle.fc193f93.min.js"></script>
       
-        <script src="../../assets/book.js?v=9c9f694a97"></script>
+        <script src="../../assets/book.js?v=296aba58ad"></script>
       
     
   <script src="https://fontlab.dev/fontlab-www-docstheme/fly/latest/fly-bridge.js"></script>

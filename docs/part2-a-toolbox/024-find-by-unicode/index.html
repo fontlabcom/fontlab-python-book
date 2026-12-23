@@ -5432,7 +5432,7 @@
 <p>"You know its number," I say. "Yesterday you learned how to get the number of any character. Ask the font by number."</p>
 <h2 id="what-you-need">What you need<a aria-label="Permanent link" class="headerlink" href="#what-you-need" title="Permanent link">&para;</a></h2>
 <ul>
-<li>FontLab 9 with Fly installed, and <code>Plum-practice</code> open.</li>
+<li>FontLab 9.1 or later with Fly installed, and <code>Plum-practice</code> open.</li>
 <li>What you know about dictionaries from chapters 21 and 22, and about <code>def</code> from <a href="../../part1-first-words/016-name-your-steps/">chapter 16</a>.</li>
 </ul>
 <h2 id="step-1-the-slow-way-first">Step 1: The slow way first<a aria-label="Permanent link" class="headerlink" href="#step-1-the-slow-way-first" title="Permanent link">&para;</a></h2>
@@ -5567,8 +5567,8 @@ Missing: ő (U+0151)
 <p>The function sits at the top and uses <code>by_number</code>, which is filled further down. That works because Python only reads a function when it's defined. It looks for <code>by_number</code> later, at the moment the function is called, and by then the table exists.</p>
 <details class="info">
 <summary>Going deeper: FontLab can look up a Unicode value itself</summary>
-<p>The font object has its own way to find a glyph by Unicode value, and chapter 81 uses it when the book gets to encoding in earnest. I've built the table by hand here for two reasons. It's four lines you fully understand, and a table you built is one you can also loop over, count and compare, which is what chapter 25 does with it.</p>
 </details>
+<p>The font object has its own way to find a glyph by Unicode value, and chapter 81 uses it when the book gets to encoding in earnest. I've built the table by hand here for two reasons. It's four lines you fully understand, and a table you built is one you can also loop over, count and compare, which is what chapter 25 does with it.</p>
 <h2 id="what-you-learned">What you learned<a aria-label="Permanent link" class="headerlink" href="#what-you-learned" title="Permanent link">&para;</a></h2>
 <p>To find things fast, go through the font once and file each glyph under the thing you'll search by, here its Unicode value. <code>d.get(key)</code> hands back <code>None</code> when the key isn't there. A function with <code>return</code> hands its answer to the rest of the script, which <code>print</code> can't do, and a function that only finds something is easier to reuse than one that also reports. A script should say something when the answer is no.</p>
 <h2 id="try-it-yourself">Try it yourself<a aria-label="Permanent link" class="headerlink" href="#try-it-yourself" title="Permanent link">&para;</a></h2>
@@ -5672,7 +5672,7 @@ Missing: ő (U+0151)
   
       <script src="../../assets/javascripts/bundle.fc193f93.min.js"></script>
       
-        <script src="../../assets/book.js?v=9c9f694a97"></script>
+        <script src="../../assets/book.js?v=296aba58ad"></script>
       
     
   <script src="https://fontlab.dev/fontlab-www-docstheme/fly/latest/fly-bridge.js"></script>

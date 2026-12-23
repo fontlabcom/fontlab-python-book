@@ -5432,7 +5432,7 @@
 <p>Python's answer to copying between scripts is the module: one file that holds the shared parts, which other scripts borrow from. You've used modules since chapter 4 without calling them that. Today you find out how they work, write a small one, and see what it costs.</p>
 <h2 id="what-you-need">What you need<a aria-label="Permanent link" class="headerlink" href="#what-you-need" title="Permanent link">&para;</a></h2>
 <ul>
-<li>FontLab 9 with Fly installed, and <code>Plum-practice</code> open.</li>
+<li>FontLab 9.1 or later with Fly installed, and <code>Plum-practice</code> open.</li>
 <li><code>status_marks.py</code> from <a href="../032-tags-and-marks/">chapter 32</a>.</li>
 <li>Your <code>Friday Report.py</code> from <a href="../../part1-first-words/018-save-it-run-it-again/">chapter 18</a>, for the first exercise.</li>
 </ul>
@@ -5573,12 +5573,15 @@ done
 <p>The pairs come in the order the font first showed each status: <code>A</code> is green and comes before the odd <code>Q</code>, which comes before the yellow <code>a</code>.</p>
 <details class="info">
 <summary>Going deeper: lines that run only when a module is run directly</summary>
-<p>A module can hold a few lines that run only when you run the file directly, and not when another script imports it. You'll see them in other people's modules, looking like this:</p>
-<div class="highlight"><pre><span></span><code><span class="k">if</span> <span class="vm">__name__</span> <span class="o">==</span> <span class="s2">"__main__"</span><span class="p">:</span>
-    <span class="nb">print</span><span class="p">(</span><span class="n">LEGEND</span><span class="p">)</span>
-</code></pre></div>
-<p>Python puts the name of each module in a box called <code>__name__</code>. For the file you ran, the box holds <code>"__main__"</code>. For a file that was imported, it holds the module's own name. People use those lines for a quick test of the module. You can leave them alone for now.</p>
 </details>
+<p>A module can hold a few lines that run only when you run the file directly, and not when another script imports it. You'll see them in other people's modules, looking like this:</p>
+<div class="highlight"><pre><span></span><code>```python
+if __name__ == "__main__":
+    print(LEGEND)
+```
+
+Python puts the name of each module in a box called `__name__`. For the file you ran, the box holds `"__main__"`. For a file that was imported, it holds the module's own name. People use those lines for a quick test of the module. You can leave them alone for now.
+</code></pre></div>
 <h2 id="step-6-what-a-module-of-your-own-costs">Step 6: What a module of your own costs<a aria-label="Permanent link" class="headerlink" href="#step-6-what-a-module-of-your-own-costs" title="Permanent link">&para;</a></h2>
 <p>Now look at what's left of <code>status_marks.py</code> when the module does the shared work:</p>
 <div class="highlight"><pre><span></span><code><span class="c1"># Reports how many glyphs have each of Ines's statuses.</span>
@@ -5710,7 +5713,7 @@ unknown-color    1
   
       <script src="../../assets/javascripts/bundle.fc193f93.min.js"></script>
       
-        <script src="../../assets/book.js?v=9c9f694a97"></script>
+        <script src="../../assets/book.js?v=296aba58ad"></script>
       
     
   <script src="https://fontlab.dev/fontlab-www-docstheme/fly/latest/fly-bridge.js"></script>

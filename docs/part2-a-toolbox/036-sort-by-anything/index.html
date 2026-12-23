@@ -5452,7 +5452,7 @@
 <p>That's three orders for the same rows. You've had <code>sorted</code> since chapter 10, and it knows one order. Today you teach it the others. In chapter 29 you handed a function to <code>commit</code>. Today you hand one to <code>sorted</code>.</p>
 <h2 id="what-you-need">What you need<a aria-label="Permanent link" class="headerlink" href="#what-you-need" title="Permanent link">&para;</a></h2>
 <ul>
-<li>FontLab 9 with Fly installed, and <code>Plum-practice</code> open.</li>
+<li>FontLab 9.1 or later with Fly installed, and <code>Plum-practice</code> open.</li>
 <li><code>metrics_rows</code> and <code>glyphs_of</code> from <a href="../035-lists-of-lists/">chapter 35</a>. They're repeated below, so you don't need the old script.</li>
 <li>The same six glyphs selected: <code>H</code>, <code>O</code>, <code>A</code>, <code>n</code>, <code>o</code> and <code>v</code>.</li>
 </ul>
@@ -5629,11 +5629,14 @@ unknown-color    1
 <p>Each pair is <code>(status, count)</code>. The key picks the count, and <code>reverse=True</code> puts the biggest first. That's the pattern for every "top ten" you'll ever be asked for: count into a dictionary, take the items, sort by the second field, slice.</p>
 <details class="info">
 <summary>Going deeper: key functions in one line</summary>
-<p>When you read other people's scripts you'll see key functions written in one line, with no <code>def</code> and no name:</p>
-<div class="highlight"><pre><span></span><code><span class="nb">sorted</span><span class="p">(</span><span class="n">rows</span><span class="p">,</span> <span class="n">key</span><span class="o">=</span><span class="k">lambda</span> <span class="n">row</span><span class="p">:</span> <span class="n">row</span><span class="p">[</span><span class="mi">2</span><span class="p">])</span>
-</code></pre></div>
-<p><code>lambda</code> makes a small function on the spot. The part before the colon is its slot and the part after is what it returns. It does what <code>by_width</code> does. I've used <code>def</code> in this chapter because a name like <code>by_width</code> tells you what the sort is for, and because you can test a named function by itself. Use whichever you find easier to read.</p>
 </details>
+<p>When you read other people's scripts you'll see key functions written in one line, with no <code>def</code> and no name:</p>
+<div class="highlight"><pre><span></span><code>```python
+sorted(rows, key=lambda row: row[2])
+```
+
+`lambda` makes a small function on the spot. The part before the colon is its slot and the part after is what it returns. It does what `by_width` does. I've used `def` in this chapter because a name like `by_width` tells you what the sort is for, and because you can test a named function by itself. Use whichever you find easier to read.
+</code></pre></div>
 <h2 id="the-whole-script">The whole script<a aria-label="Permanent link" class="headerlink" href="#the-whole-script" title="Permanent link">&para;</a></h2>
 <p>Save this as <code>widest_first.py</code>. It carries its own copies of <code>glyphs_of</code> and <code>metrics_rows</code>, plus the two key functions, so it needs nothing but Fly:</p>
 <div class="highlight"><pre><span></span><code><span class="c1">#FLM: Widest First</span>
@@ -5808,7 +5811,7 @@ Most lopsided:
   
       <script src="../../assets/javascripts/bundle.fc193f93.min.js"></script>
       
-        <script src="../../assets/book.js?v=9c9f694a97"></script>
+        <script src="../../assets/book.js?v=296aba58ad"></script>
       
     
   <script src="https://fontlab.dev/fontlab-www-docstheme/fly/latest/fly-bridge.js"></script>

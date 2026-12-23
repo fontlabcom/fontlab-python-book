@@ -5456,7 +5456,7 @@
 <p>Oskar's scripts are full of lines like that one, and so are the scripts you'll find on the web. You need to be able to read them, and after today you'll write a few yourself. I'll also show you where I think they stop being a good idea.</p>
 <h2 id="what-you-need">What you need<a aria-label="Permanent link" class="headerlink" href="#what-you-need" title="Permanent link">&para;</a></h2>
 <ul>
-<li>FontLab 9 with Fly installed, and <code>Plum-practice</code> open.</li>
+<li>FontLab 9.1 or later with Fly installed, and <code>Plum-practice</code> open.</li>
 <li>The functions from chapters 33 to 36: <code>is_empty</code>, <code>glyphs_of</code> and <code>wider_than</code>. Where a listing needs one, it's shown.</li>
 </ul>
 <p>Every listing in this chapter starts with the usual two lines:</p>
@@ -5663,15 +5663,17 @@ space a.sc b.sc c.sc a.ss01 ampersand.ss01 g.ss01 y.ss01 zero.alt
 <p>A list comprehension folds the make-a-list loop into one line: what you want, then where it comes from, then an optional <code>if</code> that filters. An <code>if</code> at the front needs an <code>else</code> and picks between two values without filtering. Curly brackets make a dictionary or a set the same way. Use a comprehension to build something you can describe in one breath, and go back to a loop when the line gets long, needs a box in the middle or changes the font.</p>
 <h2 id="try-it-yourself">Try it yourself<a aria-label="Permanent link" class="headerlink" href="#try-it-yourself" title="Permanent link">&para;</a></h2>
 <ol>
-<li>Write each of these as one line, and check the count against a loop you trust: the names of all glyphs with no Unicode value; the widths of all glyphs whose names start with a capital letter (the test is in chapter 13); a set of all the marks used in the font, which is the listing from chapter 32 in a single line.</li>
+<li>
+<p>Write each of these as one line, and check the count against a loop you trust: the names of all glyphs with no Unicode value; the widths of all glyphs whose names start with a capital letter (the test is in chapter 13); a set of all the marks used in the font, which is the listing from chapter 32 in a single line.</p>
+</li>
 <li>
 <p>Unfold this line of Oskar's into a loop, then say in words what <code>pairs</code> holds:</p>
+</li>
+</ol>
 <div class="highlight"><pre><span></span><code><span class="n">pairs</span> <span class="o">=</span> <span class="p">[(</span><span class="n">name</span><span class="p">,</span> <span class="n">name</span> <span class="o">+</span> <span class="s2">".sc"</span><span class="p">)</span> <span class="k">for</span> <span class="n">name</span> <span class="ow">in</span> <span class="n">names</span> <span class="k">if</span> <span class="n">name</span> <span class="o">+</span> <span class="s2">".sc"</span> <span class="ow">not</span> <span class="ow">in</span> <span class="n">font_names</span><span class="p">]</span>
 </code></pre></div>
-</li>
-<li>
-<p><code>status_tally</code> from chapter 33 builds a dictionary with a loop. Try to write it as a dictionary comprehension. You'll find that you can't, at least not with what you know. Say why. What does the loop do on each pass that a comprehension has no way to do?</p>
-</li>
+<ol>
+<li><code>status_tally</code> from chapter 33 builds a dictionary with a loop. Try to write it as a dictionary comprehension. You'll find that you can't, at least not with what you know. Say why. What does the loop do on each pass that a comprehension has no way to do?</li>
 </ol>
 <h2 id="next">Next<a aria-label="Permanent link" class="headerlink" href="#next" title="Permanent link">&para;</a></h2>
 <p>Mira's scripts now call her own functions, which call Fly, which calls FontLab. When something breaks, the error message runs to eight lines and names more than one file. Chapter 38 reads one from end to end.</p>
@@ -5768,7 +5770,7 @@ space a.sc b.sc c.sc a.ss01 ampersand.ss01 g.ss01 y.ss01 zero.alt
   
       <script src="../../assets/javascripts/bundle.fc193f93.min.js"></script>
       
-        <script src="../../assets/book.js?v=9c9f694a97"></script>
+        <script src="../../assets/book.js?v=296aba58ad"></script>
       
     
   <script src="https://fontlab.dev/fontlab-www-docstheme/fly/latest/fly-bridge.js"></script>

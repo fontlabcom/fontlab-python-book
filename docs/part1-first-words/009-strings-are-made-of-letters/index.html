@@ -5434,7 +5434,7 @@
 <p>Yesterday's loop picked glyphs by a number: wider than 800, exactly 708. Today it picks them by their names. A glyph name looks like one solid thing, but Python sees it as a row of characters, and it can check how the row starts, how it ends and what's in the middle.</p>
 <h2 id="what-you-need">What you need<a aria-label="Permanent link" class="headerlink" href="#what-you-need" title="Permanent link">&para;</a></h2>
 <ul>
-<li>FontLab 9 with Fly installed, and <code>Plum-practice</code> open. It should have 208 glyphs, with the three small caps from <a href="../008-only-the-ones-i-want/">chapter 8</a>.</li>
+<li>FontLab 9.1 or later with Fly installed, and <code>Plum-practice</code> open. It should have 208 glyphs, with the three small caps from <a href="../008-only-the-ones-i-want/">chapter 8</a>.</li>
 <li>Nothing else. Today's script starts from an empty Scripting panel.</li>
 </ul>
 <h2 id="step-1-ask-a-name-how-it-ends">Step 1: Ask a name how it ends<a aria-label="Permanent link" class="headerlink" href="#step-1-ask-a-name-how-it-ends" title="Permanent link">&para;</a></h2>
@@ -5635,8 +5635,8 @@ c is the base of c.sc
 <p>Mira runs <code>find_suffix.py</code> once more and tells Ines: three. Then she puts a pencil dot next to line 9 on Oskar's sheet. She won't cross it out while the list is three glyphs long. But the script is ready for sixty.</p>
 <details class="info">
 <summary>Going deeper: a string is a row you can count and pick from</summary>
-<p><code>len("Aacute")</code> gives 6, the number of characters. <code>"Aacute"[0]</code> gives <code>A</code>, the first one. Counting and picking work on strings the way they work on lists. In the exercises of chapter 7 you walked through a string with a <code>for</code> loop for the same reason: to Python, a string is a row of characters in order.</p>
 </details>
+<p><code>len("Aacute")</code> gives 6, the number of characters. <code>"Aacute"[0]</code> gives <code>A</code>, the first one. Counting and picking work on strings the way they work on lists. In the exercises of chapter 7 you walked through a string with a <code>for</code> loop for the same reason: to Python, a string is a row of characters in order.</p>
 <h2 id="what-you-learned">What you learned<a aria-label="Permanent link" class="headerlink" href="#what-you-learned" title="Permanent link">&para;</a></h2>
 <p>A string can answer questions about itself: <code>endswith</code> and <code>startswith</code> check its two ends, and <code>in</code> checks whether a shorter string appears anywhere inside it. All three give <code>True</code> or <code>False</code>, so they fit after <code>if</code>. <code>split</code> cuts a string into a list of pieces, which is how you separate a base name from its suffix. A test on names does what you spell and not what you mean, so read the list it produces before you rely on it.</p>
 <h2 id="try-it-yourself">Try it yourself<a aria-label="Permanent link" class="headerlink" href="#try-it-yourself" title="Permanent link">&para;</a></h2>
@@ -5740,7 +5740,7 @@ c is the base of c.sc
   
       <script src="../../assets/javascripts/bundle.fc193f93.min.js"></script>
       
-        <script src="../../assets/book.js?v=9c9f694a97"></script>
+        <script src="../../assets/book.js?v=296aba58ad"></script>
       
     
   <script src="https://fontlab.dev/fontlab-www-docstheme/fly/latest/fly-bridge.js"></script>

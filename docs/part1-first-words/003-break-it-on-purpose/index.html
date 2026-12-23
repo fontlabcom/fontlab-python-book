@@ -5435,7 +5435,7 @@
 <p>That text is called an <strong>error</strong>, and an error is Python telling you what kind of problem it found, where, and often how to fix it. People who script for a living get these letters many times a day. They don't make fewer mistakes than a beginner. They've stopped being afraid of the letter, and they read it. So today you make mistakes on purpose, one at a time, with me standing next to you.</p>
 <h2 id="what-you-need">What you need<a aria-label="Permanent link" class="headerlink" href="#what-you-need" title="Permanent link">&para;</a></h2>
 <ul>
-<li>FontLab 9 with the <strong>Scripting</strong> and <strong>Output</strong> panels open, as in <a href="../002-say-hello/">chapter 2</a>.</li>
+<li>FontLab 9.1 or later with the <strong>Scripting</strong> and <strong>Output</strong> panels open, as in <a href="../002-say-hello/">chapter 2</a>.</li>
 <li><strong>Clear Output Panel</strong> turned on in the Scripting panel's ≡ menu, so each run starts clean.</li>
 </ul>
 <h2 id="names-python-doesnt-know">Names Python doesn't know<a aria-label="Permanent link" class="headerlink" href="#names-python-doesnt-know" title="Permanent link">&para;</a></h2>
@@ -5496,8 +5496,8 @@ NameError: name 'Oskar' is not defined
 <p>Keep that in mind when you begin changing fonts. A <code>SyntaxError</code> means nothing happened. Any other error means the script got some of the way and stopped, so some of your glyphs may be changed and others not. Part 2 shows you how to make that safe.</p>
 <div class="admonition tip">
 <p class="admonition-title">A quote mark inside the quotes</p>
-<p>At the end of chapter 2 I asked you to print <code>"Oskar's" list</code>. Whichever mark you put on the outside, the same mark inside ended the string too early. The way out is the backslash. <code>\'</code> means "this apostrophe is part of the text", so <code>print('"Oskar\'s" list')</code> works. The backslash itself isn't printed.</p>
 </div>
+<p>At the end of chapter 2 I asked you to print <code>"Oskar's" list</code>. Whichever mark you put on the outside, the same mark inside ended the string too early. The way out is the backslash. <code>\'</code> means "this apostrophe is part of the text", so <code>print('"Oskar\'s" list')</code> works. The backslash itself isn't printed.</p>
 <h2 id="the-quotes-a-type-designer-loves">The quotes a type designer loves<a aria-label="Permanent link" class="headerlink" href="#the-quotes-a-type-designer-loves" title="Permanent link">&para;</a></h2>
 <p>Copy this line from the page and paste it into the Scripting panel. Don't retype it.</p>
 <div class="highlight"><pre><span></span><code><span class="nb">print</span><span class="p">(</span><span class="err">“</span><span class="n">Oskar</span><span class="err">”</span><span class="p">)</span>
@@ -5606,19 +5606,21 @@ NameError: name 'Oskar' is not defined
 <p>You can read an error now: last line first, the kind before the colon, then the line number. You know that a <code>SyntaxError</code> means nothing ran, and that any other error means the script stopped part of the way through. The table above is your summary. Keep it where you can see it.</p>
 <h2 id="try-it-yourself">Try it yourself<a aria-label="Permanent link" class="headerlink" href="#try-it-yourself" title="Permanent link">&para;</a></h2>
 <ol>
-<li>
-<p>Each of these three lines has one mistake. Run them one at a time. Before you run a line, say out loud which error you expect, then see if you were right.</p>
+<li>Each of these three lines has one mistake. Run them one at a time. Before you run a line, say out loud which error you expect, then see if you were right.</li>
+</ol>
 <div class="highlight"><pre><span></span><code><span class="nb">print</span><span class="p">(</span><span class="s2">"Regular"</span><span class="p">,</span> <span class="s2">"Bold)</span>
 </code></pre></div>
 <div class="highlight"><pre><span></span><code><span class="nb">print</span><span class="p">(</span><span class="n">Light</span><span class="p">)</span>
 </code></pre></div>
 <div class="highlight"><pre><span></span><code><span class="n">pront</span><span class="p">(</span><span class="s2">"Bold"</span><span class="p">)</span>
 </code></pre></div>
-</li>
+<ol>
 <li>
 <p>Write a three-line script where the second line has a <code>NameError</code>. Run it and note which lines printed. Then change the mistake into a <code>SyntaxError</code> and run it again. What printed this time, and why?</p>
 </li>
-<li>Open <code>hello.py</code> from chapter 2 and add one of these lines at the end: <code>print(10 / 0)</code> or <code>print("Plum" * "3")</code>. Run it and read the message. Then add your own row to the table above.</li>
+<li>
+<p>Open <code>hello.py</code> from chapter 2 and add one of these lines at the end: <code>print(10 / 0)</code> or <code>print("Plum" * "3")</code>. Run it and read the message. Then add your own row to the table above.</p>
+</li>
 </ol>
 <h2 id="next">Next<a aria-label="Permanent link" class="headerlink" href="#next" title="Permanent link">&para;</a></h2>
 <p>In chapter 4 you install the toolbag that Oskar's scripts depend on, and FontLab counts the glyphs for you.</p>
@@ -5715,7 +5717,7 @@ NameError: name 'Oskar' is not defined
   
       <script src="../../assets/javascripts/bundle.fc193f93.min.js"></script>
       
-        <script src="../../assets/book.js?v=9c9f694a97"></script>
+        <script src="../../assets/book.js?v=296aba58ad"></script>
       
     
   <script src="https://fontlab.dev/fontlab-www-docstheme/fly/latest/fly-bridge.js"></script>

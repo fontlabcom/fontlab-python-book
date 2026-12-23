@@ -5431,7 +5431,7 @@
 <p>Plum is fine. The script met a situation Mira didn't plan for, and it answered in Python's words, not in hers. You saw this complaint at the end of chapter 18. Today you teach the script to notice trouble and to say something a person can act on.</p>
 <h2 id="what-you-need">What you need<a aria-label="Permanent link" class="headerlink" href="#what-you-need" title="Permanent link">&para;</a></h2>
 <ul>
-<li>FontLab 9 with Fly installed, and <code>Plum-practice</code> open.</li>
+<li>FontLab 9.1 or later with Fly installed, and <code>Plum-practice</code> open.</li>
 <li><code>Friday Report.py</code> from chapter 18, in the <code>Halfmoon</code> folder inside FontLab's <code>Scripts</code> folder.</li>
 </ul>
 <h2 id="step-1-find-where-the-nothing-came-from">Step 1: Find where the nothing came from<a aria-label="Permanent link" class="headerlink" href="#step-1-find-where-the-nothing-came-from" title="Permanent link">&para;</a></h2>
@@ -5573,9 +5573,10 @@ Skipped: 6
 <p>That's the letter of complaint you needed. It names the typo and even suggests the spelling. An error message is the most useful thing Python gives you, so catch only the one error you expect and can do something about. Let every other error through.</p>
 <details class="info">
 <summary>Going deeper: guard or try?</summary>
-<p>The two tools overlap, and you'll see both styles in other people's scripts. In this book the habit is: guard when a cheap question answers it (<code>is None</code>, <code>len(font) == 0</code>, <code>name in names</code>), and use <code>try</code> when the only way to find out is to attempt the thing: turning text into a number, opening a file, asking a server. Keep the <code>try</code> block short, one or two lines. The more lines it holds, the more unrelated mistakes it can hide.</p>
-<p>One more guard belongs in <code>Friday Report.py</code>. A new font with no glyphs in it isn't <code>None</code>, and I haven't tried what <code>font[0]</code> in <code>widest_glyph</code> does there. A second guard after the first, <code>if len(font) == 0:</code>, with its own message and its own <code>return</code>, covers that.</p>
 </details>
+<p>The two tools overlap, and you'll see both styles in other people's scripts. In this book the habit is: guard when a cheap question answers it (<code>is None</code>, <code>len(font) == 0</code>, <code>name in names</code>), and use <code>try</code> when the only way to find out is to attempt the thing: turning text into a number, opening a file, asking a server. Keep the <code>try</code> block short, one or two lines. The more lines it holds, the more unrelated mistakes it can hide.</p>
+<div class="highlight"><pre><span></span><code>One more guard belongs in `Friday Report.py`. A new font with no glyphs in it isn't `None`, and I haven't tried what `font[0]` in `widest_glyph` does there. A second guard after the first, `if len(font) == 0:`, with its own message and its own `return`, covers that.
+</code></pre></div>
 <h2 id="what-you-learned">What you learned<a aria-label="Permanent link" class="headerlink" href="#what-you-learned" title="Permanent link">&para;</a></h2>
 <p><code>None</code> travels quietly from the line that produced it to the first line that uses it, so when a complaint mentions <code>'NoneType'</code>, look upward for the box that was filled with nothing. A guard, <code>if font is None:</code> followed by a message and <code>return</code>, stops a script at the door with words a colleague can act on, and the same test keeps a loop alive when one glyph name is missing. When you can't ask beforehand, <code>try:</code> and <code>except ValueError:</code> let the script attempt something and handle the one failure you expect, and a bare <code>except:</code> hides the failures you didn't.</p>
 <h2 id="try-it-yourself">Try it yourself<a aria-label="Permanent link" class="headerlink" href="#try-it-yourself" title="Permanent link">&para;</a></h2>
@@ -5679,7 +5680,7 @@ Skipped: 6
   
       <script src="../../assets/javascripts/bundle.fc193f93.min.js"></script>
       
-        <script src="../../assets/book.js?v=9c9f694a97"></script>
+        <script src="../../assets/book.js?v=296aba58ad"></script>
       
     
   <script src="https://fontlab.dev/fontlab-www-docstheme/fly/latest/fly-bridge.js"></script>

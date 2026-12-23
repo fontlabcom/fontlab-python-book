@@ -5432,7 +5432,7 @@
 <p>Yesterday's script printed a glyph as <code>&lt;fgGlyph 'tilde'&gt;</code>: a tag on a closed door. Today you open the door.</p>
 <h2 id="what-you-need">What you need<a aria-label="Permanent link" class="headerlink" href="#what-you-need" title="Permanent link">&para;</a></h2>
 <ul>
-<li>FontLab 9 with Fly installed, and <code>Plum-practice</code> open.</li>
+<li>FontLab 9.1 or later with Fly installed, and <code>Plum-practice</code> open.</li>
 <li><code>count.py</code> from <a href="../005-a-font-is-a-list-of-glyphs/">chapter 5</a>, for reference.</li>
 </ul>
 <h2 id="step-1-take-one-glyph-out-by-name">Step 1: Take one glyph out by name<a aria-label="Permanent link" class="headerlink" href="#step-1-take-one-glyph-out-by-name" title="Permanent link">&para;</a></h2>
@@ -5563,8 +5563,8 @@ Width: 520.0
 <p>If you run it with no glyph open, you'll get the <code>NoneType</code> message from step 5, for the same reason.</p>
 <details class="info">
 <summary>Going deeper: two kinds of glyph object</summary>
-<p>The glyph you get from <code>fl.CurrentGlyph()</code> or <code>font["A"]</code> is the one FontLab's storage keeps. It's called <code>fgGlyph</code>, and it's good for reading names, Unicode values and widths. FontLab has a second, richer glyph object for work on layers and outlines. The friendly tools in the bag hand you that one when a chore needs it, starting in chapter 8.</p>
 </details>
+<p>The glyph you get from <code>fl.CurrentGlyph()</code> or <code>font["A"]</code> is the one FontLab's storage keeps. It's called <code>fgGlyph</code>, and it's good for reading names, Unicode values and widths. FontLab has a second, richer glyph object for work on layers and outlines. The friendly tools in the bag hand you that one when a chore needs it, starting in chapter 8.</p>
 <h2 id="what-you-learned">What you learned<a aria-label="Permanent link" class="headerlink" href="#what-you-learned" title="Permanent link">&para;</a></h2>
 <p>An object is a wardrobe with labeled drawers, and a dot opens a drawer: <code>glyph.name</code>, <code>glyph.unicode</code>, <code>glyph.width</code>. You can take a glyph out of a font by name with <code>font["A"]</code>, or ask FontLab for the one you're working on with <code>fl.CurrentGlyph()</code>. When either comes back as <code>None</code>, the next dot fails with <code>'NoneType' object has no attribute</code>, and the cause sits a line or two above.</p>
 <h2 id="try-it-yourself">Try it yourself<a aria-label="Permanent link" class="headerlink" href="#try-it-yourself" title="Permanent link">&para;</a></h2>
@@ -5668,7 +5668,7 @@ Width: 520.0
   
       <script src="../../assets/javascripts/bundle.fc193f93.min.js"></script>
       
-        <script src="../../assets/book.js?v=9c9f694a97"></script>
+        <script src="../../assets/book.js?v=296aba58ad"></script>
       
     
   <script src="https://fontlab.dev/fontlab-www-docstheme/fly/latest/fly-bridge.js"></script>

@@ -5455,7 +5455,7 @@
 <p>Nobody at Halfmoon knows. It's the kind of question you don't ask when the only way to answer it is by hand.</p>
 <h2 id="what-you-need">What you need<a aria-label="Permanent link" class="headerlink" href="#what-you-need" title="Permanent link">&para;</a></h2>
 <ul>
-<li>FontLab 9 with Fly installed, and <code>Plum-practice</code> open.</li>
+<li>FontLab 9.1 or later with Fly installed, and <code>Plum-practice</code> open.</li>
 <li><code>lookup.py</code> from <a href="../021-a-dictionary-of-glyphs/">chapter 21</a>, for the dictionary moves.</li>
 </ul>
 <h2 id="step-1-a-tally-sheet">Step 1: A tally sheet<a aria-label="Permanent link" class="headerlink" href="#step-1-a-tally-sheet" title="Permanent link">&para;</a></h2>
@@ -5597,8 +5597,8 @@ Euro
 <p>Put the script from step 3 together with the loop from step 5 and save it as <code>width_tally.py</code>. Keep the script from this step as <code>who_is.py</code>. The number on its <code>if</code> line is the part you change.</p>
 <details class="info">
 <summary>Going deeper: sorting the sheet by count</summary>
-<p>The lines in step 5 come out in the order the widths first turned up in the font, so 490 isn't at the top even though it's the biggest group. <code>sorted</code> on a dictionary sorts the keys, which here would sort by width. Sorting by the count takes one more idea, and chapter 36 has it.</p>
 </details>
+<p>The lines in step 5 come out in the order the widths first turned up in the font, so 490 isn't at the top even though it's the biggest group. <code>sorted</code> on a dictionary sorts the keys, which here would sort by width. Sorting by the count takes one more idea, and chapter 36 has it.</p>
 <h2 id="what-you-learned">What you learned<a aria-label="Permanent link" class="headerlink" href="#what-you-learned" title="Permanent link">&para;</a></h2>
 <p>A dictionary makes a tally sheet: the thing you count is the key and the count is the value. <code>d.get(key, 0)</code> asks for a value and takes 0 when the key is new, so <code>d[key] = d.get(key, 0) + 1</code> adds one stroke without tripping over the first one. <code>for key, value in d.items():</code> goes through the pairs. A count tells you how many, and a second pass over the font tells you which.</p>
 <h2 id="try-it-yourself">Try it yourself<a aria-label="Permanent link" class="headerlink" href="#try-it-yourself" title="Permanent link">&para;</a></h2>
@@ -5702,7 +5702,7 @@ Euro
   
       <script src="../../assets/javascripts/bundle.fc193f93.min.js"></script>
       
-        <script src="../../assets/book.js?v=9c9f694a97"></script>
+        <script src="../../assets/book.js?v=296aba58ad"></script>
       
     
   <script src="https://fontlab.dev/fontlab-www-docstheme/fly/latest/fly-bridge.js"></script>

@@ -5482,7 +5482,7 @@
 <p>Today you install things. No glyph gets counted until the last five minutes. But every chapter after this one starts with the line that failed on Mira's screen, so this is the day that makes the rest possible. Put the kettle on.</p>
 <h2 id="what-you-need">What you need<a aria-label="Permanent link" class="headerlink" href="#what-you-need" title="Permanent link">&para;</a></h2>
 <ul>
-<li>FontLab 9, and <code>Plum-practice</code> from <a href="../001-the-list-oskar-left/">chapter 1</a>.</li>
+<li>FontLab 9.1 or later, and <code>Plum-practice</code> from <a href="../001-the-list-oskar-left/">chapter 1</a>.</li>
 <li>An internet connection.</li>
 <li>About twenty minutes.</li>
 </ul>
@@ -5556,17 +5556,17 @@
 <p>For most of this book you will use three or four of them. The others wait in the bag until a chore needs them.</p>
 <h2 id="step-1-install-the-installer">Step 1: Install the installer<a aria-label="Permanent link" class="headerlink" href="#step-1-install-the-installer" title="Permanent link">&para;</a></h2>
 <p>FontLab brings its own Python, but no package installer. <strong>Instamix</strong> supplies that missing piece. It sets up <strong>uv</strong>, the program that fetches Python packages, and a separate Python environment with the same version and architecture as FontLab. Both read the same package folder.</p>
-<p>Download the current <a href="https://code.fontlab.com/fontlab-python-instamix/install.vfpy">install.vfpy</a> from the Instamix documentation site. You need version <strong>1.0.9 or newer</strong>. In FontLab, choose <strong>File &gt; Open</strong> and select that file. You can also double-click it if your system opens <code>.vfpy</code> files with FontLab.</p>
+<p>Download the current <a href="https://code.fontlab.com/fontlab-python-instamix/install.vfpy">install.vfpy</a> from the Instamix documentation site. You need version <strong>1.0.13 or newer</strong>. In FontLab, choose <strong>File &gt; Open</strong> and select that file. You can also double-click it if your system opens <code>.vfpy</code> files with FontLab.</p>
 <p>This file works before Instamix is installed. It fetches and checks the package, including its distribution metadata. Keep the internet connection open and read the Output panel. Once it finishes, check in the Scripting panel:</p>
 <div class="highlight"><pre><span></span><code><span class="kn">from</span><span class="w"> </span><span class="nn">importlib.metadata</span><span class="w"> </span><span class="kn">import</span> <span class="n">version</span>
 
 <span class="nb">print</span><span class="p">(</span><span class="n">version</span><span class="p">(</span><span class="s2">"fontlab-python-instamix"</span><span class="p">))</span>
 </code></pre></div>
-<p>You need <code>1.0.9</code> or a later version. This matters if you have an older installation: 1.0.8 had a failed-upgrade bug that could remove other files recorded by an old installer. Use the current standalone installer before upgrading those tools. A current generated installer also checks that its provider has the corrected rollback support.</p>
+<p>If the number is below <code>1.0.13</code>, update Instamix before you continue. Version 1.0.9 fixed a problem that could remove files during a failed upgrade. Fly’s installer requires 1.0.13 or newer for reliable uv setup and reinstallation on Windows.</p>
 <p>You do not need to install uv separately. Instamix finds or downloads it when a package needs it.</p>
 <h2 id="step-2-put-the-packages-side-by-side">Step 2: Put the packages side by side<a aria-label="Permanent link" class="headerlink" href="#step-2-put-the-packages-side-by-side" title="Permanent link">&para;</a></h2>
 <p>Make a new folder somewhere you won't delete it by accident. Your home folder is a good place. Call it <code>fontlab-scripting</code>.</p>
-<p>Into that folder you will put eight packages, each in its own folder. Seven come from the <code>fontlabcom</code> account on GitHub. TypeRig comes from its author's account, <code>kateliev</code>.</p>
+<p>Download these seven projects from the <code>fontlabcom</code> account on GitHub.</p>
 <table>
 <thead>
 <tr>
@@ -5592,10 +5592,6 @@
 <td>drawing tools that the app helpers use</td>
 </tr>
 <tr>
-<td><code>TypeRig</code></td>
-<td><code>tr</code></td>
-</tr>
-<tr>
 <td><code>pythonqtside</code></td>
 <td><code>qs</code></td>
 </tr>
@@ -5610,7 +5606,7 @@
 </tbody>
 </table>
 <p>For each one, open its page on GitHub, click the green <strong>Code</strong> button, and choose <strong>Download ZIP</strong>. Unzip it and drag the folder into <code>fontlab-scripting</code>. GitHub adds <code>-main</code> to the folder name. You can leave that or remove it. The installer doesn't go by folder names.</p>
-<p>What matters is that the eight folders are neighbors, all directly inside <code>fontlab-scripting</code>, like this:</p>
+<p>What matters is that the seven folders are neighbors, all directly inside <code>fontlab-scripting</code>, like this:</p>
 <div class="highlight"><pre><span></span><code>fontlab-scripting/
     fontlab-echopy/
     fontlab-fly/
@@ -5619,24 +5615,21 @@
     fontlab-glyport/
     fontlab-python-pens/
     pythonqtside/
-    TypeRig/
 </code></pre></div>
-<p>Here is why. When you install Fly in the next step, it looks at the folders next to its own and installs every neighbor it needs. One step, eight packages. If a folder is nested one level too deep, or sitting on your desktop, Fly won't see it.</p>
-<p>If you know Git, clone the eight repositories into the folder. The result is the same, and updating later takes one command per folder.</p>
+<p>Instamix looks next door for each dependency. It checks for <code>install.vfpy</code>, a matching package name and a valid <code>id</code> under <code>[tool.fontlab-install]</code> in <code>pyproject.toml</code>. It asks uv for the rest, including TypeRig. You don't need a TypeRig folder.</p>
+<p>If you know Git, clone the seven repositories into the folder. The result is the same, and updating later takes one command per folder.</p>
 <h2 id="step-3-run-the-installer">Step 3: Run the installer<a aria-label="Permanent link" class="headerlink" href="#step-3-run-the-installer" title="Permanent link">&para;</a></h2>
-<p>Open the <code>fontlab-fly</code> folder. Near the top is a file called <code>install.vfpy</code>.</p>
+<p>First open <code>fontlab-python-pens</code> and find <code>install.vfpy</code>.</p>
 <p>A <code>.vfpy</code> file is a Python script that belongs to FontLab. It is a plain text file like <code>hello.py</code>, but macOS knows to hand it to FontLab when you open it.</p>
 <p>Make sure FontLab is running and the <strong>Output</strong> panel is visible. Then double-click <code>install.vfpy</code>, or drag it onto the FontLab window.</p>
-<p>The script starts at once. Watch the Output panel. Lines appear, one group for each package, as Fly works through its neighbors:</p>
-<div class="highlight"><pre><span></span><code>Installing dependency fontlab-echopy&gt;=0.1.0 from /Users/mira/fontlab-scripting/fontlab-echopy
-</code></pre></div>
+<p>Watch the Output panel. Once Pens has installed successfully, open the <code>install.vfpy</code> in <code>fontlab-fly</code> the same way.</p>
 <p>A <strong>dependency</strong> is a package that another package needs. You will see that word a lot in the next minute. FontLab may stop responding while this runs. Leave it alone. A script and the FontLab window take turns, and while a script is busy, FontLab can't redraw itself or answer your clicks.</p>
-<p>Read the final result in the Output panel. A successful install records Fly under <code>com.fontlab.fly</code>; <strong>Scripts &gt; Instamix</strong> provides the list and uninstall commands. Use <strong>Refresh Scripts</strong> if that submenu is not visible yet.</p>
+<p>Check the installation message. A successful install records Fly under <code>com.fontlab.fly</code>; <strong>Scripts &gt; Instamix</strong> provides the list and uninstall commands. Use <strong>Refresh Scripts</strong> if that submenu is not visible yet.</p>
 <p>An error is a reason to read the named requirement or path before trying again. A missing or incompatible neighbor, an unavailable dependency version, or a file you edited can stop installation. Keep your edited files. Corrected Instamix restores the project's earlier files and receipts if its replacement fails; dependencies installed separately may remain. If restoration itself fails, the error names a retained recovery folder. Keep it.</p>
 <p>A timeout does not tell you whether work stopped. Check the output and installed records before repeating the operation.</p>
 <h2 id="step-4-restart-fontlab">Step 4: Restart FontLab<a aria-label="Permanent link" class="headerlink" href="#step-4-restart-fontlab" title="Permanent link">&para;</a></h2>
-<p>Do what the last line says. Quit FontLab and start it again.</p>
-<p>FontLab reads its list of packages once, when it starts. Until you restart, it doesn't know that anything new arrived.</p>
+<p>After a successful installation, quit FontLab and start it again.</p>
+<p>Restarting gives you a fresh Python session with the newly installed packages.</p>
 <p>Open <code>Plum-practice</code> again, and bring back the <strong>Scripting</strong> and <strong>Output</strong> panels if they aren't showing.</p>
 <h2 id="step-5-reach-into-the-bag">Step 5: Reach into the bag<a aria-label="Permanent link" class="headerlink" href="#step-5-reach-into-the-bag" title="Permanent link">&para;</a></h2>
 <p>Now type the line that failed for Mira this morning.</p>
@@ -5681,10 +5674,12 @@
 <p>"I know," says Ines. "But now you know how you know."</p>
 <details class="info">
 <summary>Going deeper: where it all went</summary>
-<p>The installer uses FontLab's data folder. On a Mac its default is <code>~/Library/Application Support/FontLab/FontLab 9</code>; on Windows it is normally <code>Documents/FontLab/FontLab 9</code>. The packages are in <code>python/3.11/site-packages</code> there. Instamix keeps extension payloads under <code>Extensions/Library</code> and ownership records in <code>Extensions/.instamix</code>.</p>
-<p><strong>Scripts &gt; Instamix</strong> contains <strong>List Extensions</strong> and uninstall commands. Uninstall removes recorded unchanged files and reports files it keeps because you changed them. Separately installed shared Python dependencies remain.</p>
-<p>If you cloned the repositories with Git, the installer links to your folders and does not copy them. Move or delete <code>fontlab-scripting</code> and the packages stop working, so keep the folder where it is.</p>
 </details>
+<p>The installer uses FontLab's data folder. On a Mac its default is <code>~/Library/Application Support/FontLab/FontLab 9</code>; on Windows it is normally <code>Documents/FontLab/FontLab 9</code>. The packages are in <code>python/3.11/site-packages</code> there. Instamix keeps extension payloads under <code>Extensions/Library</code> and ownership records in <code>Extensions/.instamix</code>.</p>
+<div class="highlight"><pre><span></span><code>**Scripts &gt; Instamix** contains **List Extensions** and uninstall commands. Uninstall removes recorded unchanged files and reports files it keeps because you changed them. Separately installed shared Python dependencies remain.
+
+If you cloned the repositories with Git, the installer links to your folders and does not copy them. Move or delete `fontlab-scripting` and the packages stop working, so keep the folder where it is.
+</code></pre></div>
 <h2 id="what-you-learned">What you learned<a aria-label="Permanent link" class="headerlink" href="#what-you-learned" title="Permanent link">&para;</a></h2>
 <p>You can now install a FontLab package: open its <code>install.vfpy</code> in FontLab, then restart. Fly is the one package your scripts ask, and <code>from fly import fl</code> is how they ask. You also know two new errors apart: <code>ModuleNotFoundError</code> means the package isn't installed, and <code>ImportError</code> means the package is there but the name you asked for isn't.</p>
 <h2 id="try-it-yourself">Try it yourself<a aria-label="Permanent link" class="headerlink" href="#try-it-yourself" title="Permanent link">&para;</a></h2>
@@ -5788,7 +5783,7 @@
   
       <script src="../../assets/javascripts/bundle.fc193f93.min.js"></script>
       
-        <script src="../../assets/book.js?v=9c9f694a97"></script>
+        <script src="../../assets/book.js?v=296aba58ad"></script>
       
     
   <script src="https://fontlab.dev/fontlab-www-docstheme/fly/latest/fly-bridge.js"></script>

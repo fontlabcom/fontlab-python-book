@@ -5438,7 +5438,7 @@ Adieresis 196 596.0
 <p>Mira knows how to lose the <code>.0</code> since this morning. The column is the last thing missing. It's also line 3 on Oskar's sheet: "Make a table of every glyph and its width." Today she crosses it out.</p>
 <h2 id="what-you-need">What you need<a aria-label="Permanent link" class="headerlink" href="#what-you-need" title="Permanent link">&para;</a></h2>
 <ul>
-<li>FontLab 9 with Fly installed, and <code>Plum-practice</code> open, with 208 glyphs.</li>
+<li>FontLab 9.1 or later with Fly installed, and <code>Plum-practice</code> open, with 208 glyphs.</li>
 <li>What you learned about floats in <a href="../011-numbers-with-units/">chapter 11</a>. No saved script is needed.</li>
 </ul>
 <h2 id="step-1-put-a-value-inside-a-sentence">Step 1: Put a value inside a sentence<a aria-label="Permanent link" class="headerlink" href="#step-1-put-a-value-inside-a-sentence" title="Permanent link">&para;</a></h2>
@@ -5585,8 +5585,8 @@ Aring              596
 <p>Then she takes Oskar's sheet and draws a line through number 3. Three of eleven.</p>
 <details class="info">
 <summary>Going deeper: a column for a value that might be missing</summary>
-<p>You might want a third column with the Unicode number: <code>{glyph.unicode:&gt;6}</code>. It stops at the first row with <code>TypeError: unsupported format string passed to NoneType.__format__</code>. The <code>.notdef</code> glyph has no Unicode value, so <code>glyph.unicode</code> is <code>None</code>, and <code>None</code> doesn't know what to do with a note about room. You need a way to say "if there's a number, show it, otherwise show something else". That's <code>else</code>, and it's in the next chapter.</p>
 </details>
+<p>You might want a third column with the Unicode number: <code>{glyph.unicode:&gt;6}</code>. It stops at the first row with <code>TypeError: unsupported format string passed to NoneType.__format__</code>. The <code>.notdef</code> glyph has no Unicode value, so <code>glyph.unicode</code> is <code>None</code>, and <code>None</code> doesn't know what to do with a note about room. You need a way to say "if there's a number, show it, otherwise show something else". That's <code>else</code>, and it's in the next chapter.</p>
 <h2 id="what-you-learned">What you learned<a aria-label="Permanent link" class="headerlink" href="#what-you-learned" title="Permanent link">&para;</a></h2>
 <p>An f-string is a string with an <code>f</code> in front, in which every pair of curly braces is replaced by the value of what's inside. After a colon, a note says how to show the value: <code>.0f</code> for a float without decimals, <code>&lt;16</code> for sixteen characters of room pushed left, <code>&gt;6</code> for six pushed right. Give every row the same notes, with the name column wider than the longest name, and the output is a table.</p>
 <h2 id="try-it-yourself">Try it yourself<a aria-label="Permanent link" class="headerlink" href="#try-it-yourself" title="Permanent link">&para;</a></h2>
@@ -5690,7 +5690,7 @@ Aring              596
   
       <script src="../../assets/javascripts/bundle.fc193f93.min.js"></script>
       
-        <script src="../../assets/book.js?v=9c9f694a97"></script>
+        <script src="../../assets/book.js?v=296aba58ad"></script>
       
     
   <script src="https://fontlab.dev/fontlab-www-docstheme/fly/latest/fly-bridge.js"></script>

@@ -5433,7 +5433,7 @@
 <p><em>Give it somewhere to put things,</em> he answers. <em>An empty list. Then append.</em></p>
 <h2 id="what-you-need">What you need<a aria-label="Permanent link" class="headerlink" href="#what-you-need" title="Permanent link">&para;</a></h2>
 <ul>
-<li>FontLab 9 with Fly installed, and <code>Plum-practice</code> open, with 208 glyphs.</li>
+<li>FontLab 9.1 or later with Fly installed, and <code>Plum-practice</code> open, with 208 glyphs.</li>
 <li>The "wider than 800" loop from <a href="../008-only-the-ones-i-want/">chapter 8</a>. You'll type it again in step 2.</li>
 </ul>
 <h2 id="step-1-start-empty-then-add">Step 1: Start empty, then add<a aria-label="Permanent link" class="headerlink" href="#step-1-start-empty-then-add" title="Permanent link">&para;</a></h2>
@@ -5584,8 +5584,8 @@ First three: ['AE', 'M', 'OE']
 <p>Mira sends the sorted list to the proofreader, with one line about capitals coming first. Then she starts the proof page with <em>AE</em>, <em>M</em> and <em>OE</em>.</p>
 <details class="info">
 <summary>Going deeper: <code>append</code> hands nothing back</summary>
-<p>Sooner or later you'll type <code>wide = wide.append("AE")</code>, by analogy with <code>count = count + 1</code>. Don't. <code>append</code> changes the list and hands back <code>None</code>. The line then puts that <code>None</code> into the box, your list is gone, and the next <code>append</code> fails with <code>AttributeError: 'NoneType' object has no attribute 'append'</code>. A bare <code>wide.append("AE")</code> is the whole instruction.</p>
 </details>
+<p>Sooner or later you'll type <code>wide = wide.append("AE")</code>, by analogy with <code>count = count + 1</code>. Don't. <code>append</code> changes the list and hands back <code>None</code>. The line then puts that <code>None</code> into the box, your list is gone, and the next <code>append</code> fails with <code>AttributeError: 'NoneType' object has no attribute 'append'</code>. A bare <code>wide.append("AE")</code> is the whole instruction.</p>
 <h2 id="what-you-learned">What you learned<a aria-label="Permanent link" class="headerlink" href="#what-you-learned" title="Permanent link">&para;</a></h2>
 <p>An empty list, <code>[]</code>, is a row you can fill, and <code>append</code> puts one more thing at its end. With the list made before the loop and the <code>append</code> inside the <code>if</code>, a loop collects what it finds instead of printing it and forgetting it. Once the names are in a list, <code>len</code> counts them, <code>sorted</code> hands back an ordered copy with capitals before lowercase, and a slice such as <code>[:3]</code> or <code>[-3:]</code> takes a stretch from either end.</p>
 <h2 id="try-it-yourself">Try it yourself<a aria-label="Permanent link" class="headerlink" href="#try-it-yourself" title="Permanent link">&para;</a></h2>
@@ -5689,7 +5689,7 @@ First three: ['AE', 'M', 'OE']
   
       <script src="../../assets/javascripts/bundle.fc193f93.min.js"></script>
       
-        <script src="../../assets/book.js?v=9c9f694a97"></script>
+        <script src="../../assets/book.js?v=296aba58ad"></script>
       
     
   <script src="https://fontlab.dev/fontlab-www-docstheme/fly/latest/fly-bridge.js"></script>

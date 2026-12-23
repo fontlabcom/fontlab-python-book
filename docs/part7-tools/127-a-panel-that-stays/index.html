@@ -5508,8 +5508,8 @@ panel 2 "Sidebearings" docked right
 <p>That's better for as long as the script runs, which is no time at all. Every run of a script starts with empty boxes. <code>owner</code> from the first run is gone before the second run starts, so the second run can't close what the first one opened.</p>
 <div class="admonition note">
 <p class="admonition-title">Who is holding it?</p>
-<p>Every object in Python lasts while something refers to it: a name, a list it sits in, another object's drawer. When the last reference goes, the object goes. A script's names all go when the script ends. That's the whole of the problem.</p>
 </div>
+<p>Every object in Python lasts while something refers to it: a name, a list it sits in, another object's drawer. When the last reference goes, the object goes. A script's names all go when the script ends. That's the whole of the problem.</p>
 <h2 id="step-4-a-place-that-outlasts-the-script">Step 4: A place that outlasts the script<a aria-label="Permanent link" class="headerlink" href="#step-4-a-place-that-outlasts-the-script" title="Permanent link">&para;</a></h2>
 <p>Something in FontLab does last longer than a script: every module Python has loaded. Chapter 33 showed that Python loads a module once and then hands every later <code>import</code> of it the same loaded module. <code>sys</code> is one of those. Python loaded it before your first script ran, and every script that says <code>import sys</code> gets that same module until FontLab quits. A dictionary put in one of its drawers lives as long.</p>
 <p>Put these lines near the top of the script, after the imports:</p>
@@ -5748,7 +5748,7 @@ Right 50
   
       <script src="../../assets/javascripts/bundle.fc193f93.min.js"></script>
       
-        <script src="../../assets/book.js?v=9c9f694a97"></script>
+        <script src="../../assets/book.js?v=296aba58ad"></script>
       
     
   <script src="https://fontlab.dev/fontlab-www-docstheme/fly/latest/fly-bridge.js"></script>

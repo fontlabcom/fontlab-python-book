@@ -5453,7 +5453,7 @@
 <p>Mira doesn't know what CSV is. She does know how to write a file, as of Friday. That's most of it.</p>
 <h2 id="what-you-need">What you need<a aria-label="Permanent link" class="headerlink" href="#what-you-need" title="Permanent link">&para;</a></h2>
 <ul>
-<li>FontLab 9 with Fly installed, and <code>Plum-practice</code> open.</li>
+<li>FontLab 9.1 or later with Fly installed, and <code>Plum-practice</code> open.</li>
 <li>The <code>reports</code> folder next to your font, which the Friday report made in <a href="../026-write-it-to-a-file/">chapter 26</a>.</li>
 <li>A spreadsheet program to open the result: Numbers, Excel, LibreOffice or Google Sheets.</li>
 </ul>
@@ -5609,8 +5609,8 @@ Abreve,U+0102,596
 </code></pre></div>
 <details class="info">
 <summary>Going deeper: semicolons, tabs and Excel</summary>
-<p>In countries that write decimal numbers with a comma, some spreadsheet programs expect a semicolon between cells. If Tomas's copy of Excel shows everything in one column, that's why. The writer takes a second argument for it: <code>csv.writer(f, delimiter=";")</code>. For a tab between cells, use <code>delimiter="\t"</code>. And if accented names look wrong in an older Excel, open the file with <code>encoding="utf-8-sig"</code>, which adds a mark at the start of the file that Excel looks for.</p>
 </details>
+<p>In countries that write decimal numbers with a comma, some spreadsheet programs expect a semicolon between cells. If Tomas's copy of Excel shows everything in one column, that's why. The writer takes a second argument for it: <code>csv.writer(f, delimiter=";")</code>. For a tab between cells, use <code>delimiter="\t"</code>. And if accented names look wrong in an older Excel, open the file with <code>encoding="utf-8-sig"</code>, which adds a mark at the start of the file that Excel looks for.</p>
 <h2 id="what-you-learned">What you learned<a aria-label="Permanent link" class="headerlink" href="#what-you-learned" title="Permanent link">&para;</a></h2>
 <p>A CSV file is text with one row to a line and commas between the cells, and the <code>csv</code> module writes and reads it so that you never place a comma or a quote yourself. <code>csv.writer(f).writerow([...])</code> takes a list and writes a row. <code>csv.reader(f)</code> gives the rows back as lists of strings. Open the file with <code>newline=""</code> both ways, and remember that everything read from a CSV is text until you turn it into a number.</p>
 <h2 id="try-it-yourself">Try it yourself<a aria-label="Permanent link" class="headerlink" href="#try-it-yourself" title="Permanent link">&para;</a></h2>
@@ -5714,7 +5714,7 @@ Abreve,U+0102,596
   
       <script src="../../assets/javascripts/bundle.fc193f93.min.js"></script>
       
-        <script src="../../assets/book.js?v=9c9f694a97"></script>
+        <script src="../../assets/book.js?v=296aba58ad"></script>
       
     
   <script src="https://fontlab.dev/fontlab-www-docstheme/fly/latest/fly-bridge.js"></script>

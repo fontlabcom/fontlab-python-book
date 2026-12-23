@@ -5433,7 +5433,7 @@
 <p>Yesterday's loop treats every glyph the same way. It prints all 205 of them. Today the loop learns to ask a question about each glyph and to act only when the answer is yes.</p>
 <h2 id="what-you-need">What you need<a aria-label="Permanent link" class="headerlink" href="#what-you-need" title="Permanent link">&para;</a></h2>
 <ul>
-<li>FontLab 9 with Fly installed, and <code>Plum-practice</code> open in a Font window.</li>
+<li>FontLab 9.1 or later with Fly installed, and <code>Plum-practice</code> open in a Font window.</li>
 <li><code>list_names.py</code> from <a href="../007-do-it-to-all-of-them/">chapter 7</a>. You won't change it, but today's script starts the same way.</li>
 </ul>
 <h2 id="step-1-ask-a-question-that-has-two-answers">Step 1: Ask a question that has two answers<a aria-label="Permanent link" class="headerlink" href="#step-1-ask-a-question-that-has-two-answers" title="Permanent link">&para;</a></h2>
@@ -5629,8 +5629,8 @@ c.sc
 <p>Notice that the two lists overlap but aren't the same. <code>space</code> is empty and has a Unicode value. <code>.notdef</code> has a drawing and no Unicode value. "Empty" and "has no Unicode value" are different questions, and now you can ask either.</p>
 <details class="info">
 <summary>Going deeper: <code>is None</code></summary>
-<p>When you read other people's scripts, you'll see <code>if glyph.unicode is None:</code> more often than <code>== None</code>. Both work here. <code>is</code> asks "is this the very same thing?", and since Python keeps exactly one <code>None</code>, that's the stricter and more usual way to ask. Use whichever you can read aloud more comfortably. I'll write <code>is None</code> from now on.</p>
 </details>
+<p>When you read other people's scripts, you'll see <code>if glyph.unicode is None:</code> more often than <code>== None</code>. Both work here. <code>is</code> asks "is this the very same thing?", and since Python keeps exactly one <code>None</code>, that's the stricter and more usual way to ask. Use whichever you can read aloud more comfortably. I'll write <code>is None</code> from now on.</p>
 <h2 id="what-you-learned">What you learned<a aria-label="Permanent link" class="headerlink" href="#what-you-learned" title="Permanent link">&para;</a></h2>
 <p>A comparison such as <code>glyph.width &gt; 800</code> is a question, and Python answers it with <code>True</code> or <code>False</code>. Put <code>if</code> in front of the question and a colon behind it, and the indented lines below run only when the answer is <code>True</code>. Inside a loop, that turns "do it to all of them" into "do it to the ones I want". One <code>=</code> gives an order and two ask a question, and when you mix them up, Python tells you before anything runs.</p>
 <h2 id="try-it-yourself">Try it yourself<a aria-label="Permanent link" class="headerlink" href="#try-it-yourself" title="Permanent link">&para;</a></h2>
@@ -5734,7 +5734,7 @@ c.sc
   
       <script src="../../assets/javascripts/bundle.fc193f93.min.js"></script>
       
-        <script src="../../assets/book.js?v=9c9f694a97"></script>
+        <script src="../../assets/book.js?v=296aba58ad"></script>
       
     
   <script src="https://fontlab.dev/fontlab-www-docstheme/fly/latest/fly-bridge.js"></script>

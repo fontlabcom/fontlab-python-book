@@ -4,6 +4,7 @@ this_file: CHANGELOG.md
 
 ## Unreleased
 
+- Rebuilt the site from the current chapters. The commit for 1.0.7 had reformatted the generated scripts and pages, so the committed output no longer matched the build.
 - Reviewed chapters 4, 133 and 134 and corrected the Instamix 1.0.13 minimum, dependency setup and `uvx` commands. Clarified the FontLab 9.1 minimum, added F1 help in chapter 122 and removed obsolete manuscript tests.
 
 - Use fly-january 0.4.0 or later (remote theme assets) for the book.

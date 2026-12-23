@@ -5456,7 +5456,7 @@
 <p>Line 3 of the sheet says: <em>Make a table of every glyph and its width.</em></p>
 <h2 id="what-you-need">What you need<a aria-label="Permanent link" class="headerlink" href="#what-you-need" title="Permanent link">&para;</a></h2>
 <ul>
-<li>FontLab 9 with Fly installed, and <code>Plum-practice</code> open.</li>
+<li>FontLab 9.1 or later with Fly installed, and <code>Plum-practice</code> open.</li>
 <li><code>this_glyph.py</code> from <a href="../006-ask-a-glyph-its-name/">chapter 6</a>.</li>
 </ul>
 <h2 id="step-1-say-it-once-run-it-three-times">Step 1: Say it once, run it three times<a aria-label="Permanent link" class="headerlink" href="#step-1-say-it-once-run-it-three-times" title="Permanent link">&para;</a></h2>
@@ -5590,22 +5590,24 @@ o 520.0
 <p>Try the mistake that everybody makes once. Push the <code>print</code> line in by four spaces and run it. You get 205 lines, counting up from 1. Nothing's broken. The line moved inside the loop, so it runs every time around. Pull it back out.</p>
 <details class="info">
 <summary>Going deeper: the font itself as a list</summary>
-<p>You can count a font with <code>len(font)</code> and pick from it with <code>font[0]</code>, so you might expect <code>for glyph in font:</code> to work as well. It may; I haven't tried it. Use <code>font.glyphs</code> in a loop. It's the form the tools in the bag use themselves, and it says what you mean.</p>
 </details>
+<p>You can count a font with <code>len(font)</code> and pick from it with <code>font[0]</code>, so you might expect <code>for glyph in font:</code> to work as well. It may; I haven't tried it. Use <code>font.glyphs</code> in a loop. It's the form the tools in the bag use themselves, and it says what you mean.</p>
 <h2 id="what-you-learned">What you learned<a aria-label="Permanent link" class="headerlink" href="#what-you-learned" title="Permanent link">&para;</a></h2>
 <p>A <code>for</code> loop takes the things in a list one at a time, puts each in a box you name, and runs the indented lines below it once for each. The colon opens the block and the indentation marks what's in it, so four spaces decide whether a line runs 205 times or once. With <code>for glyph in font.glyphs:</code> every question you can ask one glyph becomes a question you can ask the whole font.</p>
 <h2 id="try-it-yourself">Try it yourself<a aria-label="Permanent link" class="headerlink" href="#try-it-yourself" title="Permanent link">&para;</a></h2>
 <ol>
-<li>Change <code>list_names.py</code> so that each line shows the glyph's width first and its name second.</li>
+<li>
+<p>Change <code>list_names.py</code> so that each line shows the glyph's width first and its name second.</p>
+</li>
 <li>
 <p>A piece of text is a row of characters, so a loop can walk through it. Run this, then put a glyph name from Plum in place of <code>"Plum"</code>:</p>
+</li>
+</ol>
 <div class="highlight"><pre><span></span><code><span class="k">for</span> <span class="n">letter</span> <span class="ow">in</span> <span class="s2">"Plum"</span><span class="p">:</span>
     <span class="nb">print</span><span class="p">(</span><span class="n">letter</span><span class="p">)</span>
 </code></pre></div>
-</li>
-<li>
-<p>Before the loop in step 6, make a second box called <code>total</code> and set it to 0. Inside the loop, add each glyph's width to it. After the loop, print it. You've measured how wide a line would be if somebody typed every glyph in the font once. With the Regular master showing, <code>Plum-practice</code> gives 102107.0.</p>
-</li>
+<ol>
+<li>Before the loop in step 6, make a second box called <code>total</code> and set it to 0. Inside the loop, add each glyph's width to it. After the loop, print it. You've measured how wide a line would be if somebody typed every glyph in the font once. With the Regular master showing, <code>Plum-practice</code> gives 102107.0.</li>
 </ol>
 <h2 id="next">Next<a aria-label="Permanent link" class="headerlink" href="#next" title="Permanent link">&para;</a></h2>
 <p>Chapter 8 teaches the loop to be choosy: do something for a glyph only if it passes a test.</p>
@@ -5702,7 +5704,7 @@ o 520.0
   
       <script src="../../assets/javascripts/bundle.fc193f93.min.js"></script>
       
-        <script src="../../assets/book.js?v=9c9f694a97"></script>
+        <script src="../../assets/book.js?v=296aba58ad"></script>
       
     
   <script src="https://fontlab.dev/fontlab-www-docstheme/fly/latest/fly-bridge.js"></script>

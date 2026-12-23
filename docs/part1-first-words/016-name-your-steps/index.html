@@ -5431,7 +5431,7 @@
 <p>She sends the file to Oskar with one word: <em>Help.</em> The answer: "You've written one thing three times. Write it once and give it a name."</p>
 <h2 id="what-you-need">What you need<a aria-label="Permanent link" class="headerlink" href="#what-you-need" title="Permanent link">&para;</a></h2>
 <ul>
-<li>FontLab 9 with Fly installed, and <code>Plum-practice</code> open.</li>
+<li>FontLab 9.1 or later with Fly installed, and <code>Plum-practice</code> open.</li>
 <li>The long script below. Type it, or build it from <code>empty_glyphs.py</code> and <code>find_suffix.py</code>. Save it as <code>three_lists.py</code>. One spelling in it is new: <code>glyph.unicode is None</code> asks the same question as <code>== None</code> did in chapter 8. It's the usual way to write that test, and chapter 18 explains it.</li>
 </ul>
 <div class="highlight"><pre><span></span><code><span class="kn">from</span><span class="w"> </span><span class="nn">fly</span><span class="w"> </span><span class="kn">import</span> <span class="n">fl</span>
@@ -5608,8 +5608,8 @@ Good morning, Tomas.
 <p>It's the complaint from chapter 3: Python doesn't know the name yet. So the custom is imports first, then the functions, then the work.</p>
 <details class="info">
 <summary>Going deeper: boxes inside a function</summary>
-<p>A box you make inside a function lives only while the function runs. If <code>is_empty</code> made a box called <code>rich</code>, the rest of the script couldn't see it: asking for <code>rich</code> afterwards gives a <code>NameError</code>. That's a feature. It means two functions can each have a box called <code>name</code> or <code>count</code> without disturbing each other, and that you can read a function without wondering what the rest of the script does to its boxes. The slots are the way in, and <code>return</code> is the way out.</p>
 </details>
+<p>A box you make inside a function lives only while the function runs. If <code>is_empty</code> made a box called <code>rich</code>, the rest of the script couldn't see it: asking for <code>rich</code> afterwards gives a <code>NameError</code>. That's a feature. It means two functions can each have a box called <code>name</code> or <code>count</code> without disturbing each other, and that you can read a function without wondering what the rest of the script does to its boxes. The slots are the way in, and <code>return</code> is the way out.</p>
 <h2 id="what-you-learned">What you learned<a aria-label="Permanent link" class="headerlink" href="#what-you-learned" title="Permanent link">&para;</a></h2>
 <p><code>def name(slots):</code> teaches Python a step and gives it a name; the indented lines run only when you call the function with <code>name(...)</code>. The values you pass go into the function's own boxes by position, and <code>return</code> hands a value back to the caller, while a function without <code>return</code> hands back <code>None</code>. A script made of small named functions, defined above the work that calls them, says what it does in its last few lines.</p>
 <h2 id="try-it-yourself">Try it yourself<a aria-label="Permanent link" class="headerlink" href="#try-it-yourself" title="Permanent link">&para;</a></h2>
@@ -5713,7 +5713,7 @@ Good morning, Tomas.
   
       <script src="../../assets/javascripts/bundle.fc193f93.min.js"></script>
       
-        <script src="../../assets/book.js?v=9c9f694a97"></script>
+        <script src="../../assets/book.js?v=296aba58ad"></script>
       
     
   <script src="https://fontlab.dev/fontlab-www-docstheme/fly/latest/fly-bridge.js"></script>

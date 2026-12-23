@@ -5431,7 +5431,7 @@
 <p>Every script so far has read the font. This is the first one that writes to it, so we start with a precaution.</p>
 <h2 id="what-you-need">What you need<a aria-label="Permanent link" class="headerlink" href="#what-you-need" title="Permanent link">&para;</a></h2>
 <ul>
-<li>FontLab 9 with Fly installed, and <code>Plum-practice</code> open in a Font window.</li>
+<li>FontLab 9.1 or later with Fly installed, and <code>Plum-practice</code> open in a Font window.</li>
 <li><code>empty_glyphs.py</code> from <a href="../008-only-the-ones-i-want/">chapter 8</a>.</li>
 </ul>
 <h2 id="step-1-save-first">Step 1: Save first<a aria-label="Permanent link" class="headerlink" href="#step-1-save-first" title="Permanent link">&para;</a></h2>
@@ -5547,9 +5547,10 @@ Marked 4 of 208
 <p>When Mira draws the <code>a.sc</code>, the cell will stay red until somebody changes it. A mark doesn't follow the drawing, and it only changes when a person or a script sets it again. That's why a marking script is one you run again and again, and why it should also clear the marks that are no longer true. Exercise 3 does that.</p>
 <details class="info">
 <summary>Going deeper: grays, and marks on layers</summary>
-<p>The numbers 1 to 360 are the color wheel. The numbers from 1001 to 1255 are a scale of grays, from dark to light, for marks that should stay quiet. Other numbers aren't valid marks.</p>
-<p>The plain glyph you get from <code>font["space"]</code> has a <code>mark</code> drawer of its own, and it holds the same value. This book writes marks through the richer glyph, because the richer glyph is what you'll use for every other change to a glyph in parts 2 and 3. A glyph can also carry a different mark on each of its layers. Part 6 is about fonts with more than one layer.</p>
 </details>
+<p>The numbers 1 to 360 are the color wheel. The numbers from 1001 to 1255 are a scale of grays, from dark to light, for marks that should stay quiet. Other numbers aren't valid marks.</p>
+<div class="highlight"><pre><span></span><code>The plain glyph you get from `font["space"]` has a `mark` drawer of its own, and it holds the same value. This book writes marks through the richer glyph, because the richer glyph is what you'll use for every other change to a glyph in parts 2 and 3. A glyph can also carry a different mark on each of its layers. Part 6 is about fonts with more than one layer.
+</code></pre></div>
 <h2 id="what-you-learned">What you learned<a aria-label="Permanent link" class="headerlink" href="#what-you-learned" title="Permanent link">&para;</a></h2>
 <p>A drawer on the left side of <code>=</code> gets a new value, in the same way a box does, and that's how a script changes a font. A glyph's mark is one number: <code>0</code> for none, and a position on the color wheel plus one for a color, so <code>1</code> is red and <code>121</code> is green. Marks set by a script don't go through Undo, so you save before you run and use <strong>File &gt; Revert Font</strong> to go back. Writing to a misspelled drawer raises no error, so a script that writes should print what it did.</p>
 <h2 id="try-it-yourself">Try it yourself<a aria-label="Permanent link" class="headerlink" href="#try-it-yourself" title="Permanent link">&para;</a></h2>
@@ -5653,7 +5654,7 @@ Marked 4 of 208
   
       <script src="../../assets/javascripts/bundle.fc193f93.min.js"></script>
       
-        <script src="../../assets/book.js?v=9c9f694a97"></script>
+        <script src="../../assets/book.js?v=296aba58ad"></script>
       
     
   <script src="https://fontlab.dev/fontlab-www-docstheme/fly/latest/fly-bridge.js"></script>

@@ -5454,7 +5454,7 @@
 <p>Last Wednesday the same wall came up with glyph names. A test that was too loose let an asterisk in among the versions of the letter <em>a</em>, and there was no way to add a second condition. Today you get three small words that join tests together, and two more that say what to do when a test fails.</p>
 <h2 id="what-you-need">What you need<a aria-label="Permanent link" class="headerlink" href="#what-you-need" title="Permanent link">&para;</a></h2>
 <ul>
-<li>FontLab 9 with Fly installed, and <code>Plum-practice</code> open, with 208 glyphs.</li>
+<li>FontLab 9.1 or later with Fly installed, and <code>Plum-practice</code> open, with 208 glyphs.</li>
 <li>The f-string notes from <a href="../012-the-width-report/">chapter 12</a>, for the table at the end.</li>
 </ul>
 <h2 id="step-1-two-tests-joined-with-and">Step 1: Two tests joined with <code>and</code><a aria-label="Permanent link" class="headerlink" href="#step-1-two-tests-joined-with-and" title="Permanent link">&para;</a></h2>
@@ -5668,8 +5668,8 @@ Wgrave             859
 <p>Mira sends the list with a note: the <em>O</em> family and the <em>Q</em> are round, the <em>M</em> and the <em>W</em> have four strokes, and the two ligatures are two letters each. Wide is what they should be. The proofreader writes back that she'll stop worrying about the <em>W</em>.</p>
 <details class="info">
 <summary>Going deeper: the column for a missing value</summary>
-<p>Chapter 12 left a table that broke on <code>.notdef</code>, because <code>None</code> can't be given a note about room. With <code>else</code> you can mend it. Before the <code>print</code> line, write <code>if glyph.unicode is None:</code> and under it <code>shown = "none"</code>, then <code>else:</code> and under it <code>shown = glyph.unicode</code>. Print <code>{shown:&gt;6}</code> in place of <code>{glyph.unicode:&gt;6}</code>. Now the box <code>shown</code> always holds something that can be printed, a word or a number.</p>
 </details>
+<p>Chapter 12 left a table that broke on <code>.notdef</code>, because <code>None</code> can't be given a note about room. With <code>else</code> you can mend it. Before the <code>print</code> line, write <code>if glyph.unicode is None:</code> and under it <code>shown = "none"</code>, then <code>else:</code> and under it <code>shown = glyph.unicode</code>. Print <code>{shown:&gt;6}</code> in place of <code>{glyph.unicode:&gt;6}</code>. Now the box <code>shown</code> always holds something that can be printed, a word or a number.</p>
 <h2 id="what-you-learned">What you learned<a aria-label="Permanent link" class="headerlink" href="#what-you-learned" title="Permanent link">&para;</a></h2>
 <p><code>and</code> joins two tests into one that passes only when both pass, <code>or</code> makes one that passes when either does, and <code>not</code> flips an answer. Each side of <code>and</code> and <code>or</code> has to be a whole question. When you mix them, parentheses say which parts belong together. <code>else</code> gives an <code>if</code> a second block for the times its test fails, and <code>elif</code> adds further tests in between, tried from the top until one is <code>True</code>.</p>
 <h2 id="try-it-yourself">Try it yourself<a aria-label="Permanent link" class="headerlink" href="#try-it-yourself" title="Permanent link">&para;</a></h2>
@@ -5773,7 +5773,7 @@ Wgrave             859
   
       <script src="../../assets/javascripts/bundle.fc193f93.min.js"></script>
       
-        <script src="../../assets/book.js?v=9c9f694a97"></script>
+        <script src="../../assets/book.js?v=296aba58ad"></script>
       
     
   <script src="https://fontlab.dev/fontlab-www-docstheme/fly/latest/fly-bridge.js"></script>

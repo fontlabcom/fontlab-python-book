@@ -5435,7 +5435,7 @@
 <p>Two things are wrong with that number, and this chapter fixes both. The <code>.0</code> is about how Python keeps numbers. The missing unit is about how a font keeps sizes. After today a width means something you can say on the phone.</p>
 <h2 id="what-you-need">What you need<a aria-label="Permanent link" class="headerlink" href="#what-you-need" title="Permanent link">&para;</a></h2>
 <ul>
-<li>FontLab 9 with Fly installed, and <code>Plum-practice</code> open.</li>
+<li>FontLab 9.1 or later with Fly installed, and <code>Plum-practice</code> open.</li>
 <li>Nothing saved from earlier chapters. You'll use <code>font["n"]</code> from <a href="../006-ask-a-glyph-its-name/">chapter 6</a> and the loop over a string from the exercises of <a href="../007-do-it-to-all-of-them/">chapter 7</a>.</li>
 </ul>
 <h2 id="step-1-two-kinds-of-number">Step 1: Two kinds of number<a aria-label="Permanent link" class="headerlink" href="#step-1-two-kinds-of-number" title="Permanent link">&para;</a></h2>
@@ -5585,8 +5585,8 @@ At 72 pt that is 145.8 pt
 <p>"Before what?" says Tomas.</p>
 <details class="info">
 <summary>Going deeper: why round(2.5) is 2</summary>
-<p>Try <code>print(round(2.5))</code> and <code>print(round(3.5))</code>. You get <code>2</code> and <code>4</code>. When a number sits exactly halfway, Python rounds to the nearest even number, not always upward as you learned at school. Over many numbers, that keeps the rounding errors from piling up in one direction. It only affects exact halves, and it won't change a width report. But it explains a result that would otherwise look like a bug.</p>
 </details>
+<p>Try <code>print(round(2.5))</code> and <code>print(round(3.5))</code>. You get <code>2</code> and <code>4</code>. When a number sits exactly halfway, Python rounds to the nearest even number, not always upward as you learned at school. Over many numbers, that keeps the rounding errors from piling up in one direction. It only affects exact halves, and it won't change a width report. But it explains a result that would otherwise look like a bug.</p>
 <h2 id="what-you-learned">What you learned<a aria-label="Permanent link" class="headerlink" href="#what-you-learned" title="Permanent link">&para;</a></h2>
 <p>Python has whole numbers and floats, division always gives a float, and FontLab keeps widths as floats, which is where the <code>.0</code> comes from. <code>int</code> cuts the decimals off and <code>round</code> goes to the nearest value, with an optional second number for how many decimals to keep. A width is counted in font units, and <code>font.info.unitsPerEm</code> says how many units make one em, so a width divided by the UPM and multiplied by the type size gives a real measurement.</p>
 <h2 id="try-it-yourself">Try it yourself<a aria-label="Permanent link" class="headerlink" href="#try-it-yourself" title="Permanent link">&para;</a></h2>
@@ -5690,7 +5690,7 @@ At 72 pt that is 145.8 pt
   
       <script src="../../assets/javascripts/bundle.fc193f93.min.js"></script>
       
-        <script src="../../assets/book.js?v=9c9f694a97"></script>
+        <script src="../../assets/book.js?v=296aba58ad"></script>
       
     
   <script src="https://fontlab.dev/fontlab-www-docstheme/fly/latest/fly-bridge.js"></script>

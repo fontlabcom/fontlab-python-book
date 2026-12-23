@@ -5433,7 +5433,7 @@
 <p>She isn't. There's one Unicode, and two ways of writing its numbers down. Today you learn to read both, and you teach your scripts to speak the proofreader's.</p>
 <h2 id="what-you-need">What you need<a aria-label="Permanent link" class="headerlink" href="#what-you-need" title="Permanent link">&para;</a></h2>
 <ul>
-<li>FontLab 9 with Fly installed, and <code>Plum-practice</code> open.</li>
+<li>FontLab 9.1 or later with Fly installed, and <code>Plum-practice</code> open.</li>
 <li><code>this_glyph.py</code> from <a href="../../part1-first-words/006-ask-a-glyph-its-name/">chapter 6</a>. You'll improve it.</li>
 </ul>
 <h2 id="step-1-every-character-has-a-number">Step 1: Every character has a number<a aria-label="Permanent link" class="headerlink" href="#step-1-every-character-has-a-number" title="Permanent link">&para;</a></h2>
@@ -5563,8 +5563,8 @@ U+20AC is 8364, the character €
 <p>She writes: <em>é and € yes. œ I can't find. I'll confirm tomorrow.</em></p>
 <details class="info">
 <summary>Going deeper: glyphs with no number, and numbers above FFFF</summary>
-<p>Not every glyph needs a Unicode value. Small caps, alternates and the parts of ligatures are reached through OpenType features, which Part 5 covers, and they usually have none. Going the other way, Unicode values can be longer than four hex digits. Emoji and many historic scripts sit above <code>U+FFFF</code> and are written with five or six digits. <code>:04X</code> handles them: four is the least it writes, not the most.</p>
 </details>
+<p>Not every glyph needs a Unicode value. Small caps, alternates and the parts of ligatures are reached through OpenType features, which Part 5 covers, and they usually have none. Going the other way, Unicode values can be longer than four hex digits. Emoji and many historic scripts sit above <code>U+FFFF</code> and are written with five or six digits. <code>:04X</code> handles them: four is the least it writes, not the most.</p>
 <h2 id="what-you-learned">What you learned<a aria-label="Permanent link" class="headerlink" href="#what-you-learned" title="Permanent link">&para;</a></h2>
 <p>Every character has a place in Unicode's list: <code>ord("é")</code> gives the number 233 and <code>chr(233)</code> gives the character back. Type people write that number in hex with <code>U+</code> in front, and you translate with <code>f"U+{number:04X}"</code> in one direction and <code>int("00E9", 16)</code> in the other. A glyph name, a Unicode value and a character are three different things, and a font is what ties them together.</p>
 <h2 id="try-it-yourself">Try it yourself<a aria-label="Permanent link" class="headerlink" href="#try-it-yourself" title="Permanent link">&para;</a></h2>
@@ -5668,7 +5668,7 @@ U+20AC is 8364, the character €
   
       <script src="../../assets/javascripts/bundle.fc193f93.min.js"></script>
       
-        <script src="../../assets/book.js?v=9c9f694a97"></script>
+        <script src="../../assets/book.js?v=296aba58ad"></script>
       
     
   <script src="https://fontlab.dev/fontlab-www-docstheme/fly/latest/fly-bridge.js"></script>
