@@ -25,7 +25,7 @@ Nothing in the script is wrong. Python reads it without complaint. The reader it
 
 ## What you need
 
-- FontLab 9 with Fly installed, and `Plum-practice` open.
+- FontLab 9.1 or later with Fly installed, and `Plum-practice` open.
 - The eight lines above. Type them into a new script and save it as `w2.py`, so you have Mira's problem in front of you.
 
 ## Step 1: Lines that Python skips

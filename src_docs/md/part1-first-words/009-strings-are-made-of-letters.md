@@ -18,7 +18,7 @@ Yesterday's loop picked glyphs by a number: wider than 800, exactly 708. Today i
 
 ## What you need
 
-- FontLab 9 with Fly installed, and `Plum-practice` open. It should have 208 glyphs, with the three small caps from [chapter 8](008-only-the-ones-i-want.md).
+- FontLab 9.1 or later with Fly installed, and `Plum-practice` open. It should have 208 glyphs, with the three small caps from [chapter 8](008-only-the-ones-i-want.md).
 - Nothing else. Today's script starts from an empty Scripting panel.
 
 ## Step 1: Ask a name how it ends

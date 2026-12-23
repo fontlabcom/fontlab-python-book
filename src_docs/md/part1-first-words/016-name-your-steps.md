@@ -12,7 +12,7 @@ She sends the file to Oskar with one word: *Help.* The answer: "You've written o
 
 ## What you need
 
-- FontLab 9 with Fly installed, and `Plum-practice` open.
+- FontLab 9.1 or later with Fly installed, and `Plum-practice` open.
 - The long script below. Type it, or build it from `empty_glyphs.py` and `find_suffix.py`. Save it as `three_lists.py`. One spelling in it is new: `glyph.unicode is None` asks the same question as `== None` did in chapter 8. It's the usual way to write that test, and chapter 18 explains it.
 
 ```python

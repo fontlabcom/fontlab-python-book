@@ -14,7 +14,7 @@ So before she lets a script do that, she wants an answer to one question. If it 
 
 ## What you need
 
-- FontLab 9 with Fly installed, and `Plum-practice` open. The practice copy, not the real font. That's what a practice copy is for.
+- FontLab 9.1 or later with Fly installed, and `Plum-practice` open. The practice copy, not the real font. That's what a practice copy is for.
 - The Font window in front, with the `space` cell clicked so that `space` is the current glyph.
 - The Regular master showing. If you aren't sure, look at the Layers & Masters panel.
 

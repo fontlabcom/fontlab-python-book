@@ -12,7 +12,7 @@ There's almost no new Python in this chapter: one conversion, `tuple(...)`, whic
 
 ## What you need
 
-- FontLab 9 with Fly installed, and `Plum-practice` open in the Font window.
+- FontLab 9.1 or later with Fly installed, and `Plum-practice` open in the Font window.
 - The window helpers from [chapter 39](039-ask-the-user.md). They're repeated below, so you don't need the old scripts.
 - `smallcaps.txt` from chapter 27, in your `scripting-book` folder.
 - Save the font before you start. This script adds glyphs.

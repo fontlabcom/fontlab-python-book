@@ -12,7 +12,7 @@ Today you read those numbers in every master, measure the tallest and lowest gly
 
 ## What you need
 
-- `Plum-practice` open in FontLab 9, with Fly installed.
+- `Plum-practice` open in FontLab 9.1 or later, with Fly installed.
 - The `tell` function from [chapter 39](../part2-a-toolbox/039-ask-the-user.md). The script below defines it again, so it runs by itself.
 
 I couldn't run the code in FontLab 9. The Font Info values are the ones in Plum's source file. The glyph heights I computed from the same file, adding each component's shift to the outline it borrows. If you built accented capitals in Part 3, one of yours may tie with `Aring` for the tallest. The way the script asks a layer for its box is the way Fly's metrics panel asks.

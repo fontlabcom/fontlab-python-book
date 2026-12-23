@@ -14,7 +14,7 @@ It's good advice, and it's the plan for this chapter. You ran one line yesterday
 
 ## What you need
 
-- FontLab 9, running.
+- FontLab 9.1 or later, running.
 - `Plum-practice` open, from [chapter 1](001-the-list-oskar-left.md). We won't touch it today, but it's a good habit.
 
 ## The two panels, properly this time

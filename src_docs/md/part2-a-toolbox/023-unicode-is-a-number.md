@@ -16,7 +16,7 @@ She isn't. There's one Unicode, and two ways of writing its numbers down. Today 
 
 ## What you need
 
-- FontLab 9 with Fly installed, and `Plum-practice` open.
+- FontLab 9.1 or later with Fly installed, and `Plum-practice` open.
 - `this_glyph.py` from [chapter 6](../part1-first-words/006-ask-a-glyph-its-name.md). You'll improve it.
 
 ## Step 1: Every character has a number

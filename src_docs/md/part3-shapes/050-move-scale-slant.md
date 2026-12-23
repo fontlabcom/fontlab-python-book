@@ -12,7 +12,7 @@ Mira could draw three rectangles; she knows how since chapter 46. But the dashes
 
 ## What you need
 
-- `Plum-practice` open in FontLab 9, with Fly installed.
+- `Plum-practice` open in FontLab 9.1 or later, with Fly installed.
 - `box` from chapter 43 and `set_width` from chapter 49. You'll write them out again here.
 - Three new empty glyphs: `hyphen.case`, `endash.case` and `emdash.case`. Put the three names in a text file and run **Add Glyphs From List**.
 

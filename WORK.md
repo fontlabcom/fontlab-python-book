@@ -4,6 +4,22 @@ this_file: WORK.md
 
 # Current work
 
+## 2026-12-23 — Book cleanup
+
+Independent review of chapters 4, 133 and 134 checked Fly’s `install.vfpy`
+minimum, Instamix’s `bootstrap.py` sibling selection and uv fallback, install
+messages, stub and wrap commands, project metadata and reporter manifest.
+The new chapter test failed on the old minimum and passed after correction.
+
+All 9 original tests passed before the edits and all 10 passed after with Python 3.13,
+including the strict build in a temporary directory. Chapter 122's two
+buttons received distinct status tips and handled clicks with stand-in
+widgets. F1 display in FontLab remains untested.
+
+Only the historical changelog referenced `tests_docs-old/`. The Book build
+workflow runs `tests_build/`. The earlier main-branch run does not establish
+pull-request parity. The released Instamix workflow still needs a native run.
+
 ## 2026-11-24 — Book theme update
 
 The book now uses fly-january 0.2.1. The strict build completed without warnings

@@ -12,7 +12,7 @@ Nobody at Halfmoon knows the answer. To find it, a script has to open every glyp
 
 ## What you need
 
-- `Plum-practice` open in FontLab 9, with Fly installed.
+- `Plum-practice` open in FontLab 9.1 or later, with Fly installed.
 - The functions and loops from Part 2.
 - Yesterday's idea of layer, contour and node.
 

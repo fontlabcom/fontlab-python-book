@@ -12,7 +12,7 @@ You marked cells red in [chapter 14](../part1-first-words/014-mark-them-red.md).
 
 ## What you need
 
-- FontLab 9 with Fly installed, and `Plum-practice` open and saved.
+- FontLab 9.1 or later with Fly installed, and `Plum-practice` open and saved.
 - A font with some colors in it. Your practice copy has whatever earlier chapters left behind, so start from a known state. Run this once:
 
 ```python

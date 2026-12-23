@@ -12,7 +12,7 @@ A pair of constants you edit six times is a table that hasn't been written down 
 
 ## What you need
 
-- `Plum-practice` open in FontLab 9, with Fly installed.
+- `Plum-practice` open in FontLab 9.1 or later, with Fly installed.
 - Your suffixed glyphs from Part 2: ten ending in `.sc`, four in `.ss01` (`a`, `g`, `y`, `ampersand`), and `zero.alt`.
 - `rename_suffix.py` from chapter 31. The script below defines `tell` and `ask` from [chapter 39](../part2-a-toolbox/039-ask-the-user.md) again, so it runs by itself.
 - The `smcp` feature from chapter 88. If you skipped the write there, today's script adds it.

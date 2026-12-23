@@ -16,7 +16,7 @@ Three dots are three circles, and you could call `circle` three times. Today you
 
 ## What you need
 
-- `Plum-practice` open in FontLab 9, with Fly installed.
+- `Plum-practice` open in FontLab 9.1 or later, with Fly installed.
 - `box` from chapter 43 and `circle` from chapter 48. You'll write them out again here.
 - A new empty glyph called `leader`, made with **Add Glyphs From List** as in the last two chapters.
 

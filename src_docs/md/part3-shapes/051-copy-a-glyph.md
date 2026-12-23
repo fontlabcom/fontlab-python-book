@@ -12,7 +12,7 @@ So today a script copies each capital into its small-cap glyph, scaled down. Tha
 
 ## What you need
 
-- `Plum-practice` open in FontLab 9, with Fly installed.
+- `Plum-practice` open in FontLab 9.1 or later, with Fly installed.
 - `box` from chapter 43 and `set_width` from chapter 49. You'll write them out again here.
 - The small-cap glyphs from chapters 8 and 40: `a.sc` to `h.sc`, `zero.sc` and `one.sc`. Leave the box in `e.sc` where it is. It has a part to play. Every other `.sc` glyph has to be empty in all three masters. If you drew boxes in `f.sc` or `g.sc`, did exercise 2 of chapter 46 without undoing it, or left a practice sketch from chapters 44 and 45, delete those outlines first. If you don't, your run will say `already has outlines, skipped` where this chapter shows a draft.
 

@@ -12,7 +12,7 @@ Today you'll open one. Double-click the `o` in the Font window, so that it fills
 
 ## What you need
 
-- FontLab 9 with Fly installed, and `Plum-practice` open.
+- FontLab 9.1 or later with Fly installed, and `Plum-practice` open.
 - The `o` open in a Glyph window, with the Regular master showing.
 - Nothing else. The scripts in this chapter only read.
 

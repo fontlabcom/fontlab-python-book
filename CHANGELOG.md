@@ -4,6 +4,8 @@ this_file: CHANGELOG.md
 
 ## Unreleased
 
+- Reviewed chapters 4, 133 and 134 and corrected the Instamix 1.0.13 minimum, dependency setup and `uvx` commands. Clarified the FontLab 9.1 minimum, added F1 help in chapter 122 and removed obsolete manuscript tests.
+
 - Use fly-january 0.4.0 or later (remote theme assets) for the book.
 - Require fly-january 0.3.0 or later and rebuild the book with 0.3.0.
 

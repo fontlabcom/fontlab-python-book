@@ -10,7 +10,7 @@ Eleven steps is eleven places to go wrong, and Rita will go wrong at step three,
 
 ## What you need
 
-`shift_tool.py` and the two launchers from chapter 132, and `suffix_picker.py` with its launcher, from chapter 132's first exercise. If you skipped that exercise, leave those two files out, and your output will have no Suffix Picker lines. You also need Instamix 1.0.9 or newer, installed as in chapter 4. It will generate the current `install.vfpy` for this folder.
+`shift_tool.py` and the two launchers from chapter 132, and `suffix_picker.py` with its launcher, from chapter 132's first exercise. If you skipped that exercise, leave those two files out, and your output will have no Suffix Picker lines. You also need Instamix 1.0.13 or newer, installed as in chapter 4. It will generate the current `install.vfpy` for this folder.
 
 I haven't run this chapter in FontLab 9. The checking script is plain Python and I ran it as printed, on a folder built the way this chapter describes. The check below reads the project with Instamix's parser, without installing it. These checks do not establish that the windows and menus work in FontLab.
 
@@ -122,10 +122,10 @@ print(project["tool"]["fontlab-install"]["packages"])
 
 `tomllib.loads` takes text and gives a dictionary, as `json.load` gave you one from a file. A table is a dictionary, and the dot in `[tool.fontlab-install]` makes one inside another, so you go down through three keys to reach the list.
 
-Now generate the installer from a terminal where Instamix is available:
+Use a terminal with [uv](https://docs.astral.sh/uv/) installed. Its `uvx` command runs Instamix separately from the copy inside FontLab. Generate the installer with this command.
 
 ```sh
-uvx --from "fontlab-python-instamix>=1.0.9" fontlab-instamix stub spacing-tools
+uvx --from "fontlab-python-instamix>=1.0.13" fontlab-instamix stub spacing-tools
 ```
 
 Run that command from the folder containing `spacing-tools`. It writes `spacing-tools/install.vfpy`. If a previous installer is there, inspect it first; add `--force` only when you intend to replace that file. The generated bootstrap checks the provider's migration and rollback capabilities before deploying the project.
@@ -235,7 +235,7 @@ Now zip the folder and send it, with a note of three lines, not eleven:
 3. Restart FontLab. The tools are in Scripts > Halfmoon.
 ```
 
-Line one makes the dependency explicit for Rita. The metadata also declares `fontlab-fly>=1.3.0`. Instamix can use a compatible sibling checkout or ask uv to resolve a distribution requirement; it refuses an incompatible source instead of silently changing it. Check the release instructions for any version not yet available from PyPI.
+Line one makes the dependency explicit for Rita. The metadata also declares `fontlab-fly>=1.3.0`. Instamix looks for a sibling checkout by name and installer metadata. Check its version yourself. If there is no matching checkout, Instamix asks uv to resolve the requirement. Check the release instructions for any version not yet available from PyPI.
 
 For a plain unzipped source folder, Instamix copies the package into FontLab's data folder. Rita's tools stay at the version you sent. A Git checkout can be installed editably, so its folder must stay in place. This example declares version `1.0.0`; increase it for the next delivery. Other projects can derive a version from their build metadata or Git history. There is no universal `0.0.0` rule.
 
@@ -246,12 +246,12 @@ This chapter sends a source project with `pyproject.toml`. Instamix also install
 For a single script, Instamix can build that second form without running the script:
 
 ```sh
-fontlab-instamix wrap width_report.py --out dist --id com.example.width-report --name "Width Report" --version 1.0.0 --zip
+uvx --from "fontlab-python-instamix>=1.0.13" fontlab-instamix wrap width_report.py --out dist --id com.example.width-report --name "Width Report" --version 1.0.0 --zip
 ```
 
 That creates a manifest and a script deployment rule. It does not package the imported `spacing_tools` module automatically: send this chapter's complete source project when its launchers need that package. For several ready extensions, `fontlab-instamix pack` puts their whole folders into one `.fontlabextz`. Inside FontLab, `fontlab_instamix.gui.install_selected()` can select archives or manifests; `folder=True` selects an extension folder.
 
-An upgrade can refuse an owner-edited or unowned conflicting path. Keep the files it names; do not delete them merely to make the installer green. Instamix 1.0.9 restores the project's earlier deployed files and receipts on failure. Separately installed dependencies can remain. If restoration fails, keep the recovery directory named in the error. A timeout is an unknown outcome, so inspect the installation before retrying.
+An upgrade can refuse an owner-edited or unowned conflicting path. Keep the files it names; do not delete them merely to make the installer green. Instamix restores the project's earlier deployed files and receipts on failure. Separately installed dependencies can remain. If restoration fails, keep the recovery directory named in the error. A timeout is an unknown outcome, so inspect the installation before retrying.
 
 ## Break it on purpose
 

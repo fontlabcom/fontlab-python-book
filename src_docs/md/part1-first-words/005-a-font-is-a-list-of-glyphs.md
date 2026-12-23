@@ -21,7 +21,7 @@ So today we take those four lines apart. By the end you'll have answered the pub
 
 ## What you need
 
-- FontLab 9 with Fly installed, from [chapter 4](004-pack-the-toolbag.md).
+- FontLab 9.1 or later with Fly installed, from [chapter 4](004-pack-the-toolbag.md).
 - `Plum-practice` open, and your `count.py`.
 
 ## Step 1: Put a number in a box

@@ -12,7 +12,7 @@ For five chapters your scripts have read outlines. Today one draws. The tool for
 
 ## What you need
 
-- `Plum-practice` open in FontLab 9, with Fly installed.
+- `Plum-practice` open in FontLab 9.1 or later, with Fly installed.
 - `anatomy.py` and `check_direction.py`.
 - The empty `e.sc` open in a Glyph window. Its width is 500 in each master, from chapter 40.
 

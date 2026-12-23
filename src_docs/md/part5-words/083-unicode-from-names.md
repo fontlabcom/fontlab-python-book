@@ -12,7 +12,7 @@ Yesterday the number was trusted and the name was made from it. Today the name i
 
 ## What you need
 
-- `Plum-practice` open in FontLab 9, with Fly installed. Chapter 82's three planted names should be mended, so that the font has `asciicircum`, `bar` and `numbersign` again.
+- `Plum-practice` open in FontLab 9.1 or later, with Fly installed. Chapter 82's three planted names should be mended, so that the font has `asciicircum`, `bar` and `numbersign` again.
 - The `tell` function from [chapter 39](../part2-a-toolbox/039-ask-the-user.md). The script below defines it again, so it runs by itself.
 - The Font window in front, and no Glyph window or glyph tab open. Fly refuses to write code points while a glyph is open for editing.
 

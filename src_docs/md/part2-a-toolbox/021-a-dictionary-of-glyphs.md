@@ -20,7 +20,7 @@ A translator needs a dictionary. Python has one.
 
 ## What you need
 
-- FontLab 9 with Fly installed, and `Plum-practice` open. Since chapter 8 it has 208 glyphs.
+- FontLab 9.1 or later with Fly installed, and `Plum-practice` open. Since chapter 8 it has 208 glyphs.
 - Nothing else. This chapter starts a new script.
 
 ## Step 1: A list where you choose the labels

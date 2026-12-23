@@ -14,7 +14,7 @@ That's a subtraction. Python has a container you can subtract.
 
 ## What you need
 
-- FontLab 9 with Fly installed, and `Plum-practice` open.
+- FontLab 9.1 or later with Fly installed, and `Plum-practice` open.
 - `have_we_got.py` from [chapter 24](024-find-by-unicode.md).
 
 ## Step 1: A bag with no doubles

@@ -21,7 +21,7 @@ Error messages got longer when you started writing functions, and they got longe
 
 ## What you need
 
-- FontLab 9 with Fly installed, and `Plum-practice` open.
+- FontLab 9.1 or later with Fly installed, and `Plum-practice` open.
 - `widest_first.py` from [chapter 36](036-sort-by-anything.md).
 - Step 1 below replaces it. Do it whether or not you did the exercise in chapter 35, so that your script matches mine line for line.
 

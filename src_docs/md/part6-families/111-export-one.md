@@ -12,7 +12,7 @@ This chapter exports one font. It's also the chapter where I have to tell you th
 
 ## What you need
 
-- `Plum-practice` open in FontLab 9 and saved, with Fly installed.
+- `Plum-practice` open in FontLab 9.1 or later and saved, with Fly installed.
 - Chapter 26's `Path`, and chapter 97's version number.
 
 I couldn't run the code in FontLab 9. The script's file handling is plain Python, and I ran it on a folder of stand-in files. The steps in FontLab's export window come from the FontLab User Guide, and I haven't clicked them in version 9.

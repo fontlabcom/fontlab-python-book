@@ -12,7 +12,7 @@ Copying from a panel by hand is a small job, and small jobs done by hand are whe
 
 ## What you need
 
-- FontLab 9 with Fly installed, and `Plum-practice` open.
+- FontLab 9.1 or later with Fly installed, and `Plum-practice` open.
 - `Friday Report.py` from [chapter 18](../part1-first-words/018-save-it-run-it-again.md).
 - The `scripting-book` folder where your practice font lives.
 

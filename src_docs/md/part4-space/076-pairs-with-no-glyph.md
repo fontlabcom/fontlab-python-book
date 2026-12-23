@@ -14,7 +14,7 @@ Today's script looks for three kinds of loose end and changes nothing.
 
 ## What you need
 
-- `Plum-practice` open in FontLab 9, with Fly installed.
+- `Plum-practice` open in FontLab 9.1 or later, with Fly installed.
 - The helper `tell` from chapter 39. The scripts below write it out again, so each one runs by itself.
 - The kerning as chapter 75 left it: 101, 104 and 102 pairs.
 

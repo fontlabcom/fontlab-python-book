@@ -22,7 +22,7 @@ This book is about handing those jobs to FontLab.
 
 ## What you need
 
-- FontLab 9.
+- FontLab 9.1 or later.
 - An internet connection, to download one practice font.
 - No Python and no programming. We start from nothing.
 

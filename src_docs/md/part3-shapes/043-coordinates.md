@@ -12,7 +12,7 @@ She could click on the top node of the `O`, read its position, write it down, cl
 
 ## What you need
 
-- `Plum-practice` open in FontLab 9, with Fly installed.
+- `Plum-practice` open in FontLab 9.1 or later, with Fly installed.
 - The `node_counts` function from the last chapter, for the pattern it uses.
 
 The outputs below were computed from Plum's source file, not copied from FontLab's Output panel.

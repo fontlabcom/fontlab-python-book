@@ -12,7 +12,7 @@ Chapter 61 tested sidebearings with one such word, `minimum`, typed by hand. Tod
 
 ## What you need
 
-- `Plum-practice` open in FontLab 9, with Fly installed.
+- `Plum-practice` open in FontLab 9.1 or later, with Fly installed.
 - The helper `tell` from chapter 39. The scripts below write it out again, so each one runs by itself.
 - The kerning as chapter 75 left it. The Regular has 104 pairs.
 

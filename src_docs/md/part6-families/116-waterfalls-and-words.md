@@ -12,7 +12,7 @@ That makes five styles, nine lines each, and every line is the same piece of HTM
 
 ## What you need
 
-- `Plum-practice` open in FontLab 9, with Fly installed.
+- `Plum-practice` open in FontLab 9.1 or later, with Fly installed.
 - The export folder for version 1.002 with five OTF files in it.
 - `proof_html.py` from chapter 115, to borrow from.
 

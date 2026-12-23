@@ -14,7 +14,7 @@ Yesterday's script printed a glyph as `<fgGlyph 'tilde'>`: a tag on a closed doo
 
 ## What you need
 
-- FontLab 9 with Fly installed, and `Plum-practice` open.
+- FontLab 9.1 or later with Fly installed, and `Plum-practice` open.
 - `count.py` from [chapter 5](005-a-font-is-a-list-of-glyphs.md), for reference.
 
 ## Step 1: Take one glyph out by name

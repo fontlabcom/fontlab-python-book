@@ -12,7 +12,7 @@ The build finished. That says the machine's part was done. A release is a claim 
 
 ## What you need
 
-- `Plum-practice` open in FontLab 9, with Fly installed.
+- `Plum-practice` open in FontLab 9.1 or later, with Fly installed.
 - Friday's export folder from chapter 119, with the build's log beside it.
 
 I couldn't run the code in FontLab 9. I ran the script in plain Python on a folder laid out like the one chapter 119's build leaves behind. Nothing here asks FontLab for more than the path of the open font, so this chapter leans on FontLab less than any other in the part.

@@ -12,7 +12,7 @@ She could click three anchors into three masters. That's nine clicks, each one p
 
 ## What you need
 
-- `Plum-practice` open in FontLab 9, with Fly installed.
+- `Plum-practice` open in FontLab 9.1 or later, with Fly installed.
 - `box` from chapter 43. The scripts below write it out again.
 - `list_anchors.py` from chapter 54, for the check at the end.
 

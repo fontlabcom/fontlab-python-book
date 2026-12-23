@@ -12,7 +12,7 @@ Chapter 25 saw this coming. Its script compared the characters a language needs 
 
 ## What you need
 
-- `Plum-practice` open in FontLab 9, with Fly installed.
+- `Plum-practice` open in FontLab 9.1 or later, with Fly installed.
 - `box` from chapter 43. You'll write it out again here.
 - The Font window in front when you run the last two steps. The tool that adds glyphs refuses to work while a Glyph window is the active one.
 

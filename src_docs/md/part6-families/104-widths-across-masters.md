@@ -12,7 +12,7 @@ Looking at it needs a table with two directions: glyphs down the side, masters a
 
 ## What you need
 
-- `Plum-practice` open in FontLab 9, with Fly installed.
+- `Plum-practice` open in FontLab 9.1 or later, with Fly installed.
 - The figures as chapter 66 left them.
 
 I couldn't run the code in FontLab 9. The widths below are read from Plum's source file, with the four currency signs at the widths chapter 66 gave them. The widths of `period` and `hyphen` in step 3 are the shipped ones. If you've changed those, your numbers differ and the lesson doesn't.

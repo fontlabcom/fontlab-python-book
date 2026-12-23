@@ -12,7 +12,7 @@ Legal text is the one kind of text in a font that nobody at the studio is allowe
 
 ## What you need
 
-- `Plum-practice` open in FontLab 9, with Fly installed.
+- `Plum-practice` open in FontLab 9.1 or later, with Fly installed.
 - The `tell` function from [chapter 39](../part2-a-toolbox/039-ask-the-user.md). The script below defines it again, so it runs by itself.
 
 I couldn't run the code in FontLab 9. I ran the script in plain Python against a stand-in with Plum's legal fields, which are all empty except the designer's web address. The copyright field is one that Fly's guarded writer accepts. I haven't seen FontLab store the line.

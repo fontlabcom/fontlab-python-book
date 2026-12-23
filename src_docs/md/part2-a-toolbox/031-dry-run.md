@@ -12,7 +12,7 @@ What she wants is a rehearsal. The script should go through every motion except 
 
 ## What you need
 
-- FontLab 9 with Fly installed, and `Plum-practice` open and saved.
+- FontLab 9.1 or later with Fly installed, and `Plum-practice` open and saved.
 - `rename_suffix.py` from [chapter 30](030-rename-with-care.md).
 - The four `.alt` glyphs from chapter 30. If you renamed them and didn't undo it, run exercise 2 of that chapter, or rename them back by hand.
 - One more glyph: choose **Font > New Glyph…** and add `zero.alt`. You'll see why in Step 4.

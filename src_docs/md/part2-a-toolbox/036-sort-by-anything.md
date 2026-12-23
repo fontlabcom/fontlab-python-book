@@ -10,7 +10,7 @@ That's three orders for the same rows. You've had `sorted` since chapter 10, and
 
 ## What you need
 
-- FontLab 9 with Fly installed, and `Plum-practice` open.
+- FontLab 9.1 or later with Fly installed, and `Plum-practice` open.
 - `metrics_rows` and `glyphs_of` from [chapter 35](035-lists-of-lists.md). They're repeated below, so you don't need the old script.
 - The same six glyphs selected: `H`, `O`, `A`, `n`, `o` and `v`.
 

@@ -12,7 +12,7 @@ The answer is a property of a contour that you can't see in the finished letter.
 
 ## What you need
 
-- `Plum-practice` open in FontLab 9, with Fly installed.
+- `Plum-practice` open in FontLab 9.1 or later, with Fly installed.
 - `box` and `contours_of` from the last two chapters. You'll write them out again here.
 - The `o` open in a Glyph window, Regular master.
 

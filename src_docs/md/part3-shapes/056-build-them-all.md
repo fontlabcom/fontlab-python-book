@@ -12,7 +12,7 @@ So the page shouldn't live inside a script. It should be a text file that Mira c
 
 ## What you need
 
-- `Plum-practice` open in FontLab 9, with Fly installed.
+- `Plum-practice` open in FontLab 9.1 or later, with Fly installed.
 - `tell`, `ask` and `choose_text_file` from chapter 39. The whole script writes them out again.
 - The anchors on `dotlessi` from chapter 55, and the `nacute` from chapter 53. The script copes if either is missing, and your numbers will differ from mine.
 - Bring the Font window to the front before you run the whole script. The tool that makes glyphs refuses while a Glyph window is the active one.

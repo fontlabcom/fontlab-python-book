@@ -14,7 +14,7 @@ She has three drawings. How many weights the font can make from them is another 
 
 ## What you need
 
-- `Plum-practice` open in FontLab 9, with Fly installed.
+- `Plum-practice` open in FontLab 9.1 or later, with Fly installed.
 - Yesterday's `share`, which turned a weight into a part of the way between two masters.
 
 I couldn't run the code in FontLab 9. I ran it against a stand-in built from Plum's source file, and the output below comes from there.

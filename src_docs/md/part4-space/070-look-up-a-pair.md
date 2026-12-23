@@ -12,7 +12,7 @@ Today's script takes two glyph names and says what the font does with them, in e
 
 ## What you need
 
-- `Plum-practice` open in FontLab 9, with Fly installed.
+- `Plum-practice` open in FontLab 9.1 or later, with Fly installed.
 - The helpers `ask_text` and `tell` from chapter 39. The scripts below write them out again, so each one runs by itself.
 
 Nothing is changed today. I couldn't run the code in FontLab 9. The values come from Plum's source file, with the classes worked out by hand, so today's outputs lean on one assumption: that FontLab looks a pair up the way step 2 describes: the two glyphs first, then their classes.

@@ -16,7 +16,7 @@ Nobody at Halfmoon knows. It's the kind of question you don't ask when the only 
 
 ## What you need
 
-- FontLab 9 with Fly installed, and `Plum-practice` open.
+- FontLab 9.1 or later with Fly installed, and `Plum-practice` open.
 - `lookup.py` from [chapter 21](021-a-dictionary-of-glyphs.md), for the dictionary moves.
 
 ## Step 1: A tally sheet

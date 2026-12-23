@@ -14,7 +14,7 @@ The names are already in a file. Last chapter the script wrote one. Today it rea
 
 ## What you need
 
-- FontLab 9 with Fly installed, and `Plum-practice` open.
+- FontLab 9.1 or later with Fly installed, and `Plum-practice` open.
 - A plain text file to read. Make it now: open a text editor, type the lines below, and save the file as `smallcaps.txt` in your `scripting-book` folder, next to the font. On a Mac, TextEdit needs **Format > Make Plain Text** first.
 
 ```text

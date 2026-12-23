@@ -12,7 +12,7 @@ Mira doesn't know what CSV is. She does know how to write a file, as of Friday. 
 
 ## What you need
 
-- FontLab 9 with Fly installed, and `Plum-practice` open.
+- FontLab 9.1 or later with Fly installed, and `Plum-practice` open.
 - The `reports` folder next to your font, which the Friday report made in [chapter 26](026-write-it-to-a-file.md).
 - A spreadsheet program to open the result: Numbers, Excel, LibreOffice or Google Sheets.
 

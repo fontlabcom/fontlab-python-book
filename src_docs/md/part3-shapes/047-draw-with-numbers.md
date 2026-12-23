@@ -12,7 +12,7 @@ That last word is why this is a job for a script. Mira could draw a frame by eye
 
 ## What you need
 
-- `Plum-practice` open in FontLab 9, with Fly installed.
+- `Plum-practice` open in FontLab 9.1 or later, with Fly installed.
 - `box` from chapter 43 and `rect` from yesterday. You'll write them out again here.
 - A new empty glyph called `notdef.new`. Make it the way chapter 40 did: put that one name in a text file and run **Add Glyphs From List**. It will be 500 wide in all three masters.
 

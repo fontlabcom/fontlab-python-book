@@ -14,7 +14,7 @@ That file is today's new thing. Until now a script's settings sat at its top, in
 
 ## What you need
 
-- `Plum-practice` open in FontLab 9, with Fly installed.
+- `Plum-practice` open in FontLab 9.1 or later, with Fly installed.
 - The `tell` function from [chapter 39](../part2-a-toolbox/039-ask-the-user.md). The script below defines it again, so it runs by itself.
 - A second font to compare. Close FontLab's font, copy `Plum-practice.vfj` in your file manager, name the copy `Plum-practice-copy.vfj`, and open both. In the copy, open **File > Font Info**, change the designer to `S. Sagano` and empty the copyright line. Now you have a family of two that disagrees.
 

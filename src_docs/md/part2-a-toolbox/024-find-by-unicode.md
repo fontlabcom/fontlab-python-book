@@ -14,7 +14,7 @@ Mira scrolls the Font window again. She's hunting through 208 cells for one smal
 
 ## What you need
 
-- FontLab 9 with Fly installed, and `Plum-practice` open.
+- FontLab 9.1 or later with Fly installed, and `Plum-practice` open.
 - What you know about dictionaries from chapters 21 and 22, and about `def` from [chapter 16](../part1-first-words/016-name-your-steps.md).
 
 ## Step 1: The slow way first

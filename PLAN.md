@@ -6,8 +6,7 @@ this_file: PLAN.md
 
 ## Instamix chapters
 
-Review the Instamix updates in chapters 4, 133 and 134 and record the result.
-In FontLab, run the released bootstrap, the package check and the reporter
+In FontLab, follow chapters 4, 133 and 134 to run the released bootstrap, the package check and the reporter
 delivery steps with the released provider. Record the provider version and results.
 
 ## Book build CI

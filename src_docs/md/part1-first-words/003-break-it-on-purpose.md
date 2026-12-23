@@ -20,7 +20,7 @@ That text is called an **error**, and an error is Python telling you what kind o
 
 ## What you need
 
-- FontLab 9 with the **Scripting** and **Output** panels open, as in [chapter 2](002-say-hello.md).
+- FontLab 9.1 or later with the **Scripting** and **Output** panels open, as in [chapter 2](002-say-hello.md).
 - **Clear Output Panel** turned on in the Scripting panel's ≡ menu, so each run starts clean.
 
 ## Names Python doesn't know

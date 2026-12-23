@@ -12,7 +12,7 @@ A contour is supposed to come back to where it started. One that doesn't is call
 
 ## What you need
 
-- `Plum-practice` open in FontLab 9, with Fly installed.
+- `Plum-practice` open in FontLab 9.1 or later, with Fly installed.
 - `anatomy.py` from chapter 41.
 - The seven small-cap glyphs you added in chapter 40. They're still empty.
 

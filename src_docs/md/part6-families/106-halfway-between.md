@@ -12,7 +12,7 @@ It can, and chapter 110 will ask it to. But first I'd like you to do it yourself
 
 ## What you need
 
-- `Plum-practice` open in FontLab 9, with Fly installed.
+- `Plum-practice` open in FontLab 9.1 or later, with Fly installed.
 - Chapter 102's result: every glyph you compare has the same skeleton in all three masters.
 
 I couldn't run the code in FontLab 9. The sums are plain Python and I ran those. The glyph's coordinates come from Plum's source file.

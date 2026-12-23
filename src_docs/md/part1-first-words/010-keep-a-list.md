@@ -16,7 +16,7 @@ She writes to Oskar: *How do I make it remember?*
 
 ## What you need
 
-- FontLab 9 with Fly installed, and `Plum-practice` open, with 208 glyphs.
+- FontLab 9.1 or later with Fly installed, and `Plum-practice` open, with 208 glyphs.
 - The "wider than 800" loop from [chapter 8](008-only-the-ones-i-want.md). You'll type it again in step 2.
 
 ## Step 1: Start empty, then add

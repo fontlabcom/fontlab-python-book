@@ -10,7 +10,7 @@ Every script so far worked on the font you had open. Today's script opens fonts 
 
 ## What you need
 
-- FontLab 9 with Fly installed.
+- FontLab 9.1 or later with Fly installed.
 - A folder of FontLab files to try it on. Three copies of `Plum-practice` under different names will do.
 - Chapter 95's `try` and `finally`, and chapter 112's `rglob`.
 

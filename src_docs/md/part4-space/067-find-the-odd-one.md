@@ -10,7 +10,7 @@ So today's question is put differently. It isn't "does this letter match its mod
 
 ## What you need
 
-- `Plum-practice` open in FontLab 9, with Fly installed.
+- `Plum-practice` open in FontLab 9.1 or later, with Fly installed.
 - The helper `tell` from chapter 39. The scripts below write it out again, so each one runs by itself.
 
 Today's script reads and prints. It changes nothing. I couldn't run it in FontLab 9; the numbers come from Plum's source file, with the changes of chapters 62 and 63 worked in. If you did the exercises of those chapters, a few of your lines will differ, and I'll say where.

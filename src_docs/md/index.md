@@ -4,9 +4,7 @@ this_file: src_docs/md/index.md
 
 # Scripting FontLab
 
-A year at a small type studio, told one script at a time.
-
-This book teaches you to write Python scripts for FontLab 9. You do not need to know Python. You do not need to know much about FontLab, or about how fonts work inside. The book explains all three as it goes, in plain English.
+Learn to write Python scripts for FontLab 9.1 or later as you follow a year at a small type studio. You do not need to know Python. You do not need to know much about FontLab, or about how fonts work inside. The book explains all three as it goes, in plain English.
 
 You learn by doing small jobs. Each chapter starts with a chore that a type designer meets in a normal week: count the glyphs, find the empty ones, copy the spacing from one letter to twenty others, build the accented letters, check the kerning, export the family. You write a short script that does the chore. By the end of the chapter the script works and you keep it.
 
@@ -30,5 +28,4 @@ There are seven parts with twenty chapters each.
 
 Read the parts in order the first time. Later chapters use the scripts you wrote in earlier ones.
 
-!!! note "This book is being written"
-Chapters appear in the menu as they are finished. A chapter that is not in the menu does not exist yet.
+Start with [chapter 1](part1-first-words/001-the-list-oskar-left.md) to make your practice copy of GG Plum.

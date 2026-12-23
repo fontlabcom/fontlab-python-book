@@ -45,6 +45,7 @@ htmlcov/
 .cache
 nosetests.xml
 coverage.xml
+coverage.json
 *.cover
 *.py.cover
 *.lcov
@@ -224,6 +225,7 @@ vendor/
 
 # Python and macOS (pypitrust)
 *.py[cod]
+*.vfpyc
 .venv/
 __version__.py
 _version.py

@@ -12,7 +12,7 @@ It's a sensible line. The `d`, the `q` and the `g` all begin with the same round
 
 ## What you need
 
-- `Plum-practice` open in FontLab 9, with Fly installed, and the Font window in front.
+- `Plum-practice` open in FontLab 9.1 or later, with Fly installed, and the Font window in front.
 - The helpers `ask` and `tell` from chapter 39. The scripts below write them out again, so each one runs by itself.
 - The font as chapter 62 left it. The exercises there are optional, and this chapter says where they'd show.
 

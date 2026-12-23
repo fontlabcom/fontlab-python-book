@@ -16,7 +16,7 @@ Today you read the list. You change nothing.
 
 ## What you need
 
-- `Plum-practice` open in FontLab 9, with Fly installed.
+- `Plum-practice` open in FontLab 9.1 or later, with Fly installed.
 - The helper `tell` from chapter 39. The scripts below write it out again, so each one runs by itself.
 
 I couldn't run today's code in FontLab 9. The pairs and values come from Plum's source file, and your font should print the same. The practice font's kerning hasn't been touched by any chapter so far.

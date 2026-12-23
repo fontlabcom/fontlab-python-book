@@ -14,7 +14,7 @@ That's a question with numbers in it, so it's a question for a script.
 
 ## What you need
 
-- `Plum-practice` open in FontLab 9, with Fly installed, and the Font window in front.
+- `Plum-practice` open in FontLab 9.1 or later, with Fly installed, and the Font window in front.
 - The helpers `ask` and `tell` from chapter 39. The scripts below write them out again, so each one runs by itself.
 
 The script at the end changes the font, in one Undo step. I couldn't run it in FontLab 9. The measurements come from Plum's source file.

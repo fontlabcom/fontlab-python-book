@@ -12,7 +12,7 @@ Nine files had arrived, and nobody had counted them, because nine files in a fol
 
 ## What you need
 
-- `Plum-practice` open in FontLab 9, with Fly installed.
+- `Plum-practice` open in FontLab 9.1 or later, with Fly installed.
 - Chapter 111's dated folder, and chapter 108's five instances if you want to do the export for real.
 
 I couldn't run the code in FontLab 9. The script reads a folder and never asks FontLab to export, so I ran it in plain Python on stand-in files with names I made up. What FontLab calls its exported files, I haven't seen.

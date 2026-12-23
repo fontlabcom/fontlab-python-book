@@ -18,7 +18,7 @@ Line 3 of the sheet says: *Make a table of every glyph and its width.*
 
 ## What you need
 
-- FontLab 9 with Fly installed, and `Plum-practice` open.
+- FontLab 9.1 or later with Fly installed, and `Plum-practice` open.
 - `this_glyph.py` from [chapter 6](006-ask-a-glyph-its-name.md).
 
 ## Step 1: Say it once, run it three times

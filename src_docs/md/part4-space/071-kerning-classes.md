@@ -23,7 +23,7 @@ The `é` is pulled in under the bar of the `T`. The `ě` isn't. They're the same
 
 ## What you need
 
-- `Plum-practice` open in FontLab 9, with Fly installed.
+- `Plum-practice` open in FontLab 9.1 or later, with Fly installed.
 - The helper `tell` from chapter 39. The scripts below write it out again, so each one runs by itself.
 - The `Uring` and `uring` from chapter 56 and the `ecaron` from chapter 60. If you skipped those chapters, the last part of today's report will be empty, and the rest holds.
 

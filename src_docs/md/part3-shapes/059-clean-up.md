@@ -14,7 +14,7 @@ Today's script looks for three such faults and writes them into one list. To fin
 
 ## What you need
 
-- `Plum-practice` open in FontLab 9, with Fly installed.
+- `Plum-practice` open in FontLab 9.1 or later, with Fly installed.
 - `contours_of` from chapter 44. The scripts below write it out again.
 
 The script reads the font. One step at the end marks glyphs, and it asks first. The outputs below were computed from Plum's source file, not copied from FontLab's Output panel.

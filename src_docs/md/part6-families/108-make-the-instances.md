@@ -12,7 +12,7 @@ Five instances could be typed by hand in two minutes. Oskar's old families had n
 
 ## What you need
 
-- `Plum-practice` open in FontLab 9, with Fly installed, and saved.
+- `Plum-practice` open in FontLab 9.1 or later, with Fly installed, and saved.
 - `list_instances.py` from chapter 107.
 
 I couldn't run the code in FontLab 9. The planning is plain Python and I ran it. What FontLab does with the result I describe from the User Guide, and I say where I'm guessing.

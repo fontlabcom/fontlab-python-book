@@ -14,7 +14,7 @@ A contour is a ring, and a ring has no beginning. A list has one. So FontLab pic
 
 ## What you need
 
-- `Plum-practice` open in FontLab 9 with the Regular showing, and Fly installed.
+- `Plum-practice` open in FontLab 9.1 or later with the Regular showing, and Fly installed.
 
 I couldn't run the code in FontLab 9. I computed the outputs in plain Python from the outlines in Plum's source file, for the 205 glyphs Plum came with, and I moved the start points in a stand-in, not in FontLab.
 

@@ -12,7 +12,7 @@ It's a fair way to check a hundred pairs when you have time for ten. This chapte
 
 ## What you need
 
-- `Plum-practice` open in FontLab 9, with Fly installed.
+- `Plum-practice` open in FontLab 9.1 or later, with Fly installed.
 - The helper `tell` from chapter 39. The scripts below write it out again, so each one runs by itself.
 - The font as chapters 68, 72 and 73 left it. If you skipped one of them, your numbers will differ from mine, and the method won't. The Bold table in step 3 also assumes you ran `copy_sb.py` on the Bold's accented letters, as chapter 68 suggested.
 

@@ -156,7 +156,7 @@ Use lowercase suffixes for every new bundle: `.fontlabreporter`, `.fontlabfilter
 Instamix can wrap this draft for delivery after you have saved `sidebearings.py`:
 
 ```sh
-fontlab-instamix wrap sidebearings.py --out dist --id com.example.sidebearings --name "Halfmoon Sidebearings" --version 1.0.0 --kind reporter --plugin-id spacing_sidebearings --entry sidebearings:Sidebearings --min-app-version 1.2.31 --zip
+uvx --from "fontlab-python-instamix>=1.0.13" fontlab-instamix wrap sidebearings.py --out dist --id com.example.sidebearings --name "Halfmoon Sidebearings" --version 1.0.0 --kind reporter --plugin-id spacing_sidebearings --entry sidebearings:Sidebearings --min-app-version 1.2.31 --zip
 ```
 
 The wrapper validates this metadata without importing the draft. It puts the canonical reporter bundle inside a `.fontlabext` with a manifest, then packs the whole extension folder into `.fontlabextz`. It does not prove that the reporter draws correctly; the Glyph-window check below is still needed.

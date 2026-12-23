@@ -12,7 +12,7 @@ Every script so far has read the font. This is the first one that writes to it, 
 
 ## What you need
 
-- FontLab 9 with Fly installed, and `Plum-practice` open in a Font window.
+- FontLab 9.1 or later with Fly installed, and `Plum-practice` open in a Font window.
 - `empty_glyphs.py` from [chapter 8](008-only-the-ones-i-want.md).
 
 ## Step 1: Save first

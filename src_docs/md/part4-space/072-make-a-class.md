@@ -12,7 +12,7 @@ It's the first script of this part that changes the kerning.
 
 ## What you need
 
-- `Plum-practice` open in FontLab 9, with Fly installed.
+- `Plum-practice` open in FontLab 9.1 or later, with Fly installed.
 - The helpers `ask` and `tell` from chapter 39. The scripts below write them out again, so each one runs by itself.
 - The accented letters of chapters 56 and 60. Without them the script finds nothing to add.
 - A saved copy of the font from before today.

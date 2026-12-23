@@ -12,7 +12,7 @@ So two glyphs now have an anchor in one master out of three. Chapter 102's check
 
 ## What you need
 
-- `Plum-practice` open in FontLab 9, with Fly installed.
+- `Plum-practice` open in FontLab 9.1 or later, with Fly installed.
 - Chapter 55 fresh in your mind: an edit is `("set", name, (x, y))`, and a row of work is a glyph, a layer and a list of edits.
 
 I couldn't run the code in FontLab 9. I ran the arithmetic on the anchors and widths in Plum's source file, and the numbers below come from there.

@@ -12,7 +12,7 @@ She messages Oskar. The answer comes back before lunch: "Put it in the menu. The
 
 ## What you need
 
-- FontLab 9 with Fly installed, and `Plum-practice` open.
+- FontLab 9.1 or later with Fly installed, and `Plum-practice` open.
 - `template.py` from chapter 17. If you skipped it, an empty script will do.
 
 ## Step 1: Write the report

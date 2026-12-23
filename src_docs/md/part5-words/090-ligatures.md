@@ -12,7 +12,7 @@ A ligature's name already says what it's made of. Today a script reads the rule 
 
 ## What you need
 
-- `Plum-practice` open in FontLab 9, with Fly installed.
+- `Plum-practice` open in FontLab 9.1 or later, with Fly installed.
 - Two new, empty glyphs called `f_f` and `f_f_i`. Make them as you made the small caps in chapter 8, with **Font > New Glyph…**. They don't need drawings today.
 - `list_features.py` from chapter 87. The script below defines `tell` and `ask` from [chapter 39](../part2-a-toolbox/039-ask-the-user.md) again, so it runs by itself.
 

@@ -12,7 +12,7 @@ It's also the first step toward writing features, which starts tomorrow. Nobody 
 
 ## What you need
 
-- `Plum-practice` open in FontLab 9, with Fly installed.
+- `Plum-practice` open in FontLab 9.1 or later, with Fly installed.
 - The `tell` function from [chapter 39](../part2-a-toolbox/039-ask-the-user.md). The script below defines it again, so it runs by itself.
 
 I couldn't run the code in FontLab 9. I ran the text handling in plain Python on the feature text stored in Plum's source file, and the output below comes from that. I'm assuming Fly's reader hands back that same text, wrapper lines included. If your first printout looks different from mine, trust yours and adjust the tests in Step 4.

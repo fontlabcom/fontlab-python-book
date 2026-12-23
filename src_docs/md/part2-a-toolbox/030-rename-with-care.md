@@ -14,7 +14,7 @@ A name is the handle that everything else in the font holds a glyph by. Changing
 
 ## What you need
 
-- FontLab 9 with Fly installed, and `Plum-practice` open and saved.
+- FontLab 9.1 or later with Fly installed, and `Plum-practice` open and saved.
 - Four glyphs to rename. The practice font has no alternates, so make some, as you made the small caps in [chapter 8](../part1-first-words/008-only-the-ones-i-want.md): click the Font window, choose **Font > New Glyph…**, and type `a.alt`. Do it three more times for `g.alt`, `y.alt` and `ampersand.alt`.
 - The Font window in front when you run the scripts.
 

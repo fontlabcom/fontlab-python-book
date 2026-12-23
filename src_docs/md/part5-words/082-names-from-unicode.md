@@ -12,7 +12,7 @@ She doesn't have to. A glyph that knows its code point can be given a name by lo
 
 ## What you need
 
-- `Plum-practice` open in FontLab 9, with Fly installed.
+- `Plum-practice` open in FontLab 9.1 or later, with Fly installed.
 - The `tell` function from [chapter 39](../part2-a-toolbox/039-ask-the-user.md). The script below defines it again, so it runs by itself.
 - `rename_suffix.py` from [chapter 31](../part2-a-toolbox/031-dry-run.md), to remind you of its shape. You'll build this chapter's script on it.
 

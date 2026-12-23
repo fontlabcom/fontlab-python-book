@@ -19,4 +19,4 @@ Then you start keeping what you write. You learn how Python finds modules, and y
 
 Oskar's sheet waits through these four weeks. The chores come from Ines, from Tomas and from the publisher, and the sheet still has four lines crossed out and seven open when the part ends. What changes is that you now have the tools for the seven.
 
-You need the practice copy of Plum from Part 1 and Fly installed in FontLab 9.
+You need the practice copy of Plum from Part 1 and Fly installed in FontLab 9.1 or later.

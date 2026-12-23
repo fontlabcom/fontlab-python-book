@@ -16,7 +16,7 @@ Yesterday's loop treats every glyph the same way. It prints all 205 of them. Tod
 
 ## What you need
 
-- FontLab 9 with Fly installed, and `Plum-practice` open in a Font window.
+- FontLab 9.1 or later with Fly installed, and `Plum-practice` open in a Font window.
 - `list_names.py` from [chapter 7](007-do-it-to-all-of-them.md). You won't change it, but today's script starts the same way.
 
 ## Step 1: Ask a question that has two answers

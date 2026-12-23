@@ -12,7 +12,7 @@ That's two rules, one inside the other. In chapter 36 you sorted a table by one 
 
 ## What you need
 
-- `Plum-practice` open in FontLab 9, with Fly installed. The font must be saved, because the script writes a text file next to it.
+- `Plum-practice` open in FontLab 9.1 or later, with Fly installed. The font must be saved, because the script writes a text file next to it.
 - The `tell` function from [chapter 39](../part2-a-toolbox/039-ask-the-user.md). The script below defines it again, so it runs by itself.
 
 I couldn't run the code in FontLab 9. The sorting is plain Python, and I ran it on the glyph names and code points in Plum's source file. The numbers below are for Plum as it ships, 205 glyphs. Yours will be higher: by the small caps and alternates from Part 2, which have no code points, and by the letters Part 3 built, which have. Part 3's two stand-in accents land in odd places too, as the notes below say.

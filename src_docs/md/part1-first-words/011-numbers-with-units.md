@@ -20,7 +20,7 @@ Two things are wrong with that number, and this chapter fixes both. The `.0` is 
 
 ## What you need
 
-- FontLab 9 with Fly installed, and `Plum-practice` open.
+- FontLab 9.1 or later with Fly installed, and `Plum-practice` open.
 - Nothing saved from earlier chapters. You'll use `font["n"]` from [chapter 6](006-ask-a-glyph-its-name.md) and the loop over a string from the exercises of [chapter 7](007-do-it-to-all-of-them.md).
 
 ## Step 1: Two kinds of number

@@ -14,7 +14,7 @@ Last Wednesday the same wall came up with glyph names. A test that was too loose
 
 ## What you need
 
-- FontLab 9 with Fly installed, and `Plum-practice` open, with 208 glyphs.
+- FontLab 9.1 or later with Fly installed, and `Plum-practice` open, with 208 glyphs.
 - The f-string notes from [chapter 12](012-the-width-report.md), for the table at the end.
 
 ## Step 1: Two tests joined with `and`

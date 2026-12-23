@@ -21,7 +21,7 @@ Mira knows how to lose the `.0` since this morning. The column is the last thing
 
 ## What you need
 
-- FontLab 9 with Fly installed, and `Plum-practice` open, with 208 glyphs.
+- FontLab 9.1 or later with Fly installed, and `Plum-practice` open, with 208 glyphs.
 - What you learned about floats in [chapter 11](011-numbers-with-units.md). No saved script is needed.
 
 ## Step 1: Put a value inside a sentence

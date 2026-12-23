@@ -12,7 +12,7 @@ Today's change is small. The script will stop treating a recipe it can't follow 
 
 ## What you need
 
-- `Plum-practice` open in FontLab 9, with Fly installed, in the state chapter 56 left it. The outputs assume you didn't build `racute` and `Racute` in exercise 2 of that chapter. If you did, your row for `Racute` will say `fine`.
+- `Plum-practice` open in FontLab 9.1 or later, with Fly installed, in the state chapter 56 left it. The outputs assume you didn't build `racute` and `Racute` in exercise 2 of that chapter. If you did, your row for `Racute` will say `fine`.
 - `build_accents.py` and `accents.txt` from chapter 56.
 - The Font window in front when you run the whole script.
 

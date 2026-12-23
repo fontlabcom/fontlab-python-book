@@ -12,7 +12,7 @@ Yesterday's dictionary had one entry for each follower: `d` follows `o`, `q` fol
 
 ## What you need
 
-- `Plum-practice` open in FontLab 9, with Fly installed.
+- `Plum-practice` open in FontLab 9.1 or later, with Fly installed.
 - The helper `tell` from chapter 39. The scripts below write it out again, so each one runs by itself.
 - The font as chapters 62 and 63 left it: the Bold `m` with 32 on the right, the Bold `i` with 56 on the left, and the Light `d`, `g` and `q` with 50 on the left.
 

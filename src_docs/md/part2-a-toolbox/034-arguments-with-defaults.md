@@ -12,7 +12,7 @@ What she wants is one function with a knob on it. Most days the knob stays where
 
 ## What you need
 
-- FontLab 9 with Fly installed, and `Plum-practice` open.
+- FontLab 9.1 or later with Fly installed, and `Plum-practice` open.
 - An empty window in the Scripting panel. Today's functions and the calls that test them all go in that one script. Save it as `widest.py` so you can come back to it. Each new call goes at the bottom, below the functions.
 - The selection helper, `names_selected_names`, from [chapter 15](../part1-first-words/015-the-selection.md).
 

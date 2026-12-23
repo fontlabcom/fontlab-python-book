@@ -18,7 +18,7 @@ Oskar's scripts are full of lines like that one, and so are the scripts you'll f
 
 ## What you need
 
-- FontLab 9 with Fly installed, and `Plum-practice` open.
+- FontLab 9.1 or later with Fly installed, and `Plum-practice` open.
 - The functions from chapters 33 to 36: `is_empty`, `glyphs_of` and `wider_than`. Where a listing needs one, it's shown.
 
 Every listing in this chapter starts with the usual two lines:

@@ -146,6 +146,8 @@ def build(parent):
     label = gui.QLabel(font_text(), panel)
     again = gui.QPushButton("Look again", panel)
     bare = gui.QPushButton("No character", panel)
+    again.setStatusTip("Show the current font’s details.")
+    bare.setStatusTip("Count glyphs without a Unicode value and list the first eight.")
 
     def show(make_text):
         try:
@@ -179,7 +181,11 @@ The key is a new one, `"tools.report"`. With chapter 121's key, running this scr
 
 ## Run it
 
-The window opens with the three lines you know. Click **No character**:
+The window opens with the three lines you know. Point at **No character** and hold down **F1**. Before you click, you can see what the button will do. Move over to **Look again** and watch the help change. Release **F1**.
+
+FontLab reads the `statusTip` of the button under the pointer. That's why we call `setStatusTip` on each button. The text appears in a balloon or in the Quick Help panel if it's open in help mode.
+
+Now click **No character**.
 
 ```text
 39 glyphs have no character.

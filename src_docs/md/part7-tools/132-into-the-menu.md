@@ -10,7 +10,7 @@ She's right. A tool you have to hunt for is a tool you'll stop using. Today the 
 
 ## What you need
 
-FontLab 9 with Fly installed, and `shift_tool.py` from chapter 131. No font has to be open to follow the steps.
+FontLab 9.1 or later with Fly installed, and `shift_tool.py` from chapter 131. No font has to be open to follow the steps.
 
 I haven't run this chapter in FontLab 9. I ran the three files in plain Python against stand-ins for the windows and for FontLab's menu bar. What the real menu shows, and whether the key works on your keyboard, are things I haven't seen.
 

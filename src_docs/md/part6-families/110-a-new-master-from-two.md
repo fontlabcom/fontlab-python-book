@@ -12,7 +12,7 @@ One limit before you start. The chapter's title says a master, and what you'll m
 
 ## What you need
 
-- `Plum-practice` open in FontLab 9, saved, with Fly installed.
+- `Plum-practice` open in FontLab 9.1 or later, saved, with Fly installed.
 - Chapter 106's sum and chapter 55's rule about borrowed glyphs.
 
 I couldn't run the code in FontLab 9. The two calls that make and attach the layer are the ones Fly's Layer Manager uses, and I've followed its order. The output is from a stand-in.

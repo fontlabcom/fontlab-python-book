@@ -12,7 +12,7 @@ Remembering an order is work for a script. Today you write the one that calls th
 
 ## What you need
 
-- `Plum-practice` open in FontLab 9 and saved, with Fly installed.
+- `Plum-practice` open in FontLab 9.1 or later and saved, with Fly installed.
 - The scripts from chapters 97, 112, 114, 115, 116 and 118.
 
 I couldn't run the code in FontLab 9. I ran today's script and the six it calls in plain Python, with stand-ins for FontLab and with font files I built myself, through a whole Friday: a refusal, a first half, an export and a second half. Every block of output below comes from those runs.

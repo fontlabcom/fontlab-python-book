@@ -12,7 +12,7 @@ A class in feature code is a list of glyph names with a name of its own. Nothing
 
 ## What you need
 
-- `Plum-practice` open in FontLab 9, with Fly installed.
+- `Plum-practice` open in FontLab 9.1 or later, with Fly installed.
 - `list_features.py` from chapter 87. The script below defines `tell` and `ask` from [chapter 39](../part2-a-toolbox/039-ask-the-user.md) again, so it runs by itself.
 - The accented capitals you built in Part 3. If you built fewer than I did, your counts will be smaller than mine.
 

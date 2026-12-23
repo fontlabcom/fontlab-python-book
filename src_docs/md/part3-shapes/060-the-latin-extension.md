@@ -12,7 +12,7 @@ There's no new font work in this chapter and very little new Python. You'll take
 
 ## What you need
 
-- `Plum-practice` open in FontLab 9, with Fly installed, and the Font window in front.
+- `Plum-practice` open in FontLab 9.1 or later, with Fly installed, and the Font window in front.
 - `box`, `box_of`, `contours_of` and `circle` from chapters 43 to 48. The scripts below write them out again.
 - `build_accents.py` from chapter 57 and your `accents.txt`, with the three bad lines put right as in exercise 1 of that chapter: `rr` corrected to `r`, a `#` in front of the `ľ` line, and `dotlessi` as the base for `ĩ`. Run `build_accents.py` once more before you start, and say yes, so that it has nothing left to build.
 

@@ -12,7 +12,7 @@ Until now each feature you wrote did one thing to one glyph at a time. `frac` ha
 
 ## What you need
 
-- `Plum-practice` open in FontLab 9, with Fly installed.
+- `Plum-practice` open in FontLab 9.1 or later, with Fly installed.
 - `Add Glyphs From List.py` from chapter 40 and `list_features.py` from chapter 87. The script below defines `tell` and `ask` from [chapter 39](../part2-a-toolbox/039-ask-the-user.md) again, so it runs by itself.
 - The five features the font has after chapter 91.
 

@@ -14,7 +14,7 @@ Those marks are **anchors**. Today you read them, learn what the names mean, and
 
 ## What you need
 
-- `Plum-practice` open in FontLab 9, with Fly installed.
+- `Plum-practice` open in FontLab 9.1 or later, with Fly installed.
 - The `nacute` from chapter 53. If you skipped it, the last script still runs. It finds one glyph less to complain about.
 - Nothing in the font changes today.
 

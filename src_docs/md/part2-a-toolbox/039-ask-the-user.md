@@ -12,7 +12,7 @@ Today's script asks three things: which suffix, what to change it to, and "Renam
 
 ## What you need
 
-- FontLab 9 with Fly installed, and `Plum-practice` open.
+- FontLab 9.1 or later with Fly installed, and `Plum-practice` open.
 - `rename_suffix.py` from [chapter 31](031-dry-run.md).
 - An empty window in the Scripting panel for Steps 3 to 5. Save it as `questions.py`. Each step adds functions to the top and a test to the bottom.
 - The four glyphs that chapter 30 renamed: `a.ss01`, `g.ss01`, `y.ss01` and `ampersand.ss01`. Today the publisher wants them to end in `.ss02`. When the finished script asks, type `.ss01` over the first suggestion and `.ss02` over the second, and the count in the last question will be 4. `zero.alt` is still in the font from chapter 31, and the script goes on leaving it alone.

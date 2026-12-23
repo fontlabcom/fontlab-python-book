@@ -12,7 +12,7 @@ I know of no call that compiles from Python. You do it with the **Compile** butt
 
 ## What you need
 
-- `Plum-practice` open in FontLab 9, with Fly installed.
+- `Plum-practice` open in FontLab 9.1 or later, with Fly installed.
 - The `tell` function from [chapter 39](../part2-a-toolbox/039-ask-the-user.md). The script below defines it again, so it runs by itself.
 - The eight features the font has after chapter 92: `liga`, `cpsp`, `smcp`, `ss01`, `zero`, `numr`, `dnom`, `frac`.
 

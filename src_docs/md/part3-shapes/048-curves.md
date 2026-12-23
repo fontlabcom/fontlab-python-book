@@ -12,7 +12,7 @@ By the end, your script will draw Plum's own period, node for node, from a cente
 
 ## What you need
 
-- `Plum-practice` open in FontLab 9, with Fly installed.
+- `Plum-practice` open in FontLab 9.1 or later, with Fly installed.
 - `box` from chapter 43. You'll write it out again here.
 - A new empty glyph called `bullet`, made with **Add Glyphs From List** as you made `notdef.new` yesterday.
 

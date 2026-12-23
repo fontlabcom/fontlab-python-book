@@ -14,7 +14,7 @@ Python's answer to copying between scripts is the module: one file that holds th
 
 ## What you need
 
-- FontLab 9 with Fly installed, and `Plum-practice` open.
+- FontLab 9.1 or later with Fly installed, and `Plum-practice` open.
 - `status_marks.py` from [chapter 32](032-tags-and-marks.md).
 - Your `Friday Report.py` from [chapter 18](../part1-first-words/018-save-it-run-it-again.md), for the first exercise.
 

@@ -17,7 +17,7 @@ You've already written a script for most of those lines. Chapter 100 put five ch
 
 ## What you need
 
-- `Plum-practice` open in FontLab 9, with Fly installed.
+- `Plum-practice` open in FontLab 9.1 or later, with Fly installed.
 - `preflight.py` from chapter 100.
 - The `exports` folder from chapters 111 and 112.
 

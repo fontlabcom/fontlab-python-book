@@ -12,7 +12,7 @@ The names live in Font Info. Some belong to the whole font and some to each mast
 
 ## What you need
 
-- `Plum-practice` open in FontLab 9, with Fly installed.
+- `Plum-practice` open in FontLab 9.1 or later, with Fly installed.
 - The `tell` function from [chapter 39](../part2-a-toolbox/039-ask-the-user.md). The script below defines it again, so it runs by itself.
 
 I couldn't run the code in FontLab 9. The field names come from the stub that describes FontLab's objects, and the values I print are the ones in Plum's source file. I ran the script in plain Python against a stand-in that holds those values. Reading a master's own names by switching to that master is how Fly's tools do it for the style name. For the full name and the PostScript name I'm assuming the same holds, and I haven't seen it.

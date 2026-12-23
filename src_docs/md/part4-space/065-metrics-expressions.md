@@ -14,7 +14,7 @@ For Python, the expression is a string. Python doesn't know what `=o` means and 
 
 ## What you need
 
-- `Plum-practice` open in FontLab 9, with Fly installed, and the Font window in front.
+- `Plum-practice` open in FontLab 9.1 or later, with Fly installed, and the Font window in front.
 - The helpers `ask` and `tell` from chapter 39. The scripts below write them out again, so each one runs by itself.
 - The `LEFT_LIKE` line that `spacing_groups.py` printed in chapter 64.
 

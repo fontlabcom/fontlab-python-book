@@ -26,7 +26,7 @@ Today you install things. No glyph gets counted until the last five minutes. But
 
 ## What you need
 
-- FontLab 9, and `Plum-practice` from [chapter 1](001-the-list-oskar-left.md).
+- FontLab 9.1 or later, and `Plum-practice` from [chapter 1](001-the-list-oskar-left.md).
 - An internet connection.
 - About twenty minutes.
 
@@ -61,7 +61,7 @@ For most of this book you will use three or four of them. The others wait in the
 
 FontLab brings its own Python, but no package installer. **Instamix** supplies that missing piece. It sets up **uv**, the program that fetches Python packages, and a separate Python environment with the same version and architecture as FontLab. Both read the same package folder.
 
-Download the current [install.vfpy](https://code.fontlab.com/fontlab-python-instamix/install.vfpy) from the Instamix documentation site. You need version **1.0.9 or newer**. In FontLab, choose **File > Open** and select that file. You can also double-click it if your system opens `.vfpy` files with FontLab.
+Download the current [install.vfpy](https://code.fontlab.com/fontlab-python-instamix/install.vfpy) from the Instamix documentation site. You need version **1.0.13 or newer**. In FontLab, choose **File > Open** and select that file. You can also double-click it if your system opens `.vfpy` files with FontLab.
 
 This file works before Instamix is installed. It fetches and checks the package, including its distribution metadata. Keep the internet connection open and read the Output panel. Once it finishes, check in the Scripting panel:
 
@@ -71,7 +71,7 @@ from importlib.metadata import version
 print(version("fontlab-python-instamix"))
 ```
 
-You need `1.0.9` or a later version. This matters if you have an older installation: 1.0.8 had a failed-upgrade bug that could remove other files recorded by an old installer. Use the current standalone installer before upgrading those tools. A current generated installer also checks that its provider has the corrected rollback support.
+If the number is below `1.0.13`, update Instamix before you continue. Version 1.0.9 fixed a problem that could remove files during a failed upgrade. Fly’s installer requires 1.0.13 or newer for reliable uv setup and reinstallation on Windows.
 
 You do not need to install uv separately. Instamix finds or downloads it when a package needs it.
 
@@ -79,7 +79,7 @@ You do not need to install uv separately. Instamix finds or downloads it when a 
 
 Make a new folder somewhere you won't delete it by accident. Your home folder is a good place. Call it `fontlab-scripting`.
 
-Into that folder you will put eight packages, each in its own folder. Seven come from the `fontlabcom` account on GitHub. TypeRig comes from its author's account, `kateliev`.
+Download these seven projects from the `fontlabcom` account on GitHub.
 
 | Folder                | What it is                             |
 | --------------------- | -------------------------------------- |
@@ -87,14 +87,13 @@ Into that folder you will put eight packages, each in its own folder. Seven come
 | `fontlab-echopy`      | lets Fly reach `fl`, `fg` and `pr`     |
 | `fontlab-fontlabapp`  | the app helpers, `ap`                  |
 | `fontlab-python-pens` | drawing tools that the app helpers use |
-| `TypeRig`             | `tr`                                   |
 | `pythonqtside`        | `qs`                                   |
 | `fontlab-glyport`     | `gp`                                   |
 | `fontlab-fontport`    | `fp`                                   |
 
 For each one, open its page on GitHub, click the green **Code** button, and choose **Download ZIP**. Unzip it and drag the folder into `fontlab-scripting`. GitHub adds `-main` to the folder name. You can leave that or remove it. The installer doesn't go by folder names.
 
-What matters is that the eight folders are neighbors, all directly inside `fontlab-scripting`, like this:
+What matters is that the seven folders are neighbors, all directly inside `fontlab-scripting`, like this:
 
 ```text
 fontlab-scripting/
@@ -105,30 +104,25 @@ fontlab-scripting/
     fontlab-glyport/
     fontlab-python-pens/
     pythonqtside/
-    TypeRig/
 ```
 
-Here is why. When you install Fly in the next step, it looks at the folders next to its own and installs every neighbor it needs. One step, eight packages. If a folder is nested one level too deep, or sitting on your desktop, Fly won't see it.
+Instamix looks next door for each dependency. It checks for `install.vfpy`, a matching package name and a valid `id` under `[tool.fontlab-install]` in `pyproject.toml`. It asks uv for the rest, including TypeRig. You don't need a TypeRig folder.
 
-If you know Git, clone the eight repositories into the folder. The result is the same, and updating later takes one command per folder.
+If you know Git, clone the seven repositories into the folder. The result is the same, and updating later takes one command per folder.
 
 ## Step 3: Run the installer
 
-Open the `fontlab-fly` folder. Near the top is a file called `install.vfpy`.
+First open `fontlab-python-pens` and find `install.vfpy`.
 
 A `.vfpy` file is a Python script that belongs to FontLab. It is a plain text file like `hello.py`, but macOS knows to hand it to FontLab when you open it.
 
 Make sure FontLab is running and the **Output** panel is visible. Then double-click `install.vfpy`, or drag it onto the FontLab window.
 
-The script starts at once. Watch the Output panel. Lines appear, one group for each package, as Fly works through its neighbors:
-
-```text
-Installing dependency fontlab-echopy>=0.1.0 from /Users/mira/fontlab-scripting/fontlab-echopy
-```
+Watch the Output panel. Once Pens has installed successfully, open the `install.vfpy` in `fontlab-fly` the same way.
 
 A **dependency** is a package that another package needs. You will see that word a lot in the next minute. FontLab may stop responding while this runs. Leave it alone. A script and the FontLab window take turns, and while a script is busy, FontLab can't redraw itself or answer your clicks.
 
-Read the final result in the Output panel. A successful install records Fly under `com.fontlab.fly`; **Scripts > Instamix** provides the list and uninstall commands. Use **Refresh Scripts** if that submenu is not visible yet.
+Check the installation message. A successful install records Fly under `com.fontlab.fly`; **Scripts > Instamix** provides the list and uninstall commands. Use **Refresh Scripts** if that submenu is not visible yet.
 
 An error is a reason to read the named requirement or path before trying again. A missing or incompatible neighbor, an unavailable dependency version, or a file you edited can stop installation. Keep your edited files. Corrected Instamix restores the project's earlier files and receipts if its replacement fails; dependencies installed separately may remain. If restoration itself fails, the error names a retained recovery folder. Keep it.
 
@@ -136,9 +130,9 @@ A timeout does not tell you whether work stopped. Check the output and installed
 
 ## Step 4: Restart FontLab
 
-Do what the last line says. Quit FontLab and start it again.
+After a successful installation, quit FontLab and start it again.
 
-FontLab reads its list of packages once, when it starts. Until you restart, it doesn't know that anything new arrived.
+Restarting gives you a fresh Python session with the newly installed packages.
 
 Open `Plum-practice` again, and bring back the **Scripting** and **Output** panels if they aren't showing.
 

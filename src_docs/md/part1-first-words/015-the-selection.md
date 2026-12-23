@@ -12,7 +12,7 @@ Pointing is the natural way to say which glyphs you mean. You click one cell in 
 
 ## What you need
 
-- FontLab 9 with Fly installed, and `Plum-practice` open in a Font window.
+- FontLab 9.1 or later with Fly installed, and `Plum-practice` open in a Font window.
 - No Glyph window in front. The tool in this chapter reads the selection of the Font window.
 
 ## Step 1: Select ten glyphs

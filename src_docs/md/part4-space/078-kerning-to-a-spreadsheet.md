@@ -10,7 +10,7 @@ Review often happens outside the font editor. Chapter 28 sent a metrics table ou
 
 ## What you need
 
-- `Plum-practice` open in FontLab 9, with Fly installed.
+- `Plum-practice` open in FontLab 9.1 or later, with Fly installed.
 - The helpers `ask` and `tell` from chapter 39. The scripts below write them out again, so each one runs by itself.
 - The `reports` folder next to your font, from chapter 26.
 - A spreadsheet program, or a text editor and some patience.

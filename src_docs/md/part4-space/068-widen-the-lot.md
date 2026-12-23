@@ -14,7 +14,7 @@ So today every Bold right side in the alphabet gets a new value, in one go. The 
 
 ## What you need
 
-- `Plum-practice` open in FontLab 9, with Fly installed, and the Font window in front.
+- `Plum-practice` open in FontLab 9.1 or later, with Fly installed, and the Font window in front.
 - The helpers `ask`, `ask_text` and `tell` from chapter 39. The scripts below write them out again, so each one runs by itself.
 - `copy_sb.py` from chapter 63, for the accented letters at the end.
 

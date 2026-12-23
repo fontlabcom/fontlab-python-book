@@ -12,7 +12,7 @@ Yesterday you read feature text. Today a script writes some, and for the first t
 
 ## What you need
 
-- `Plum-practice` open in FontLab 9, with Fly installed.
+- `Plum-practice` open in FontLab 9.1 or later, with Fly installed.
 - The ten `.sc` glyphs your practice font has by now: `a.sc`, `b.sc` and `c.sc` from chapter 8, and `d.sc` to `h.sc`, `zero.sc` and `one.sc` from chapter 40. With fewer or more, your lists differ from mine in length and in nothing else.
 - `list_features.py` from chapter 87. The script below defines `tell` and `ask` from [chapter 39](../part2-a-toolbox/039-ask-the-user.md) again, so it runs by itself.
 

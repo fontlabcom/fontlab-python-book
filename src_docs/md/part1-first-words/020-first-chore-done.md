@@ -12,7 +12,7 @@ No Python is new today. The chapter is about putting the pieces together in an o
 
 ## What you need
 
-- FontLab 9 with Fly installed, and `Plum-practice` open.
+- FontLab 9.1 or later with Fly installed, and `Plum-practice` open.
 - `three_lists.py` from [chapter 16](016-name-your-steps.md) and `template.py` from [chapter 17](017-comments-and-names.md).
 - The `Halfmoon` folder inside the `Scripts` folder, from [chapter 18](018-save-it-run-it-again.md).
 

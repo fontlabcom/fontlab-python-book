@@ -12,7 +12,7 @@ It can. A script can't judge how a line looks, but it can measure the white betw
 
 ## What you need
 
-- `Plum-practice` open in FontLab 9, with Fly installed.
+- `Plum-practice` open in FontLab 9.1 or later, with Fly installed.
 - The helpers `box`, `tell` and `ask_text` from chapters 39 and 43. The scripts below write them out again, so each one runs by itself.
 
 Nothing in this chapter changes the font. I couldn't run it in FontLab 9. The numbers come from Plum's source file.

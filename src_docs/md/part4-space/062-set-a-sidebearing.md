@@ -12,7 +12,7 @@ Two numbers to set. The first takes one line you already know. The second takes 
 
 ## What you need
 
-- `Plum-practice` open in FontLab 9, with Fly installed. Keep the Font window in front, as in chapter 53.
+- `Plum-practice` open in FontLab 9.1 or later, with Fly installed. Keep the Font window in front, as in chapter 53.
 - The helpers `box`, `ask` and `tell` from chapters 39 and 43, and `set_width` from chapter 49. The scripts below write them out again, so each one runs by itself.
 - `sb_report.py` from chapter 61, to look at the result.
 

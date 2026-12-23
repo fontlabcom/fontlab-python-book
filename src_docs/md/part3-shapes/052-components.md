@@ -14,7 +14,7 @@ You know why, roughly. In chapter 41 you found that `eacute` has two elements an
 
 ## What you need
 
-- `Plum-practice` open in FontLab 9, with Fly installed.
+- `Plum-practice` open in FontLab 9.1 or later, with Fly installed.
 - The chapters on loops and dictionaries from Part 2.
 - Nothing in the font changes today. Every script in this chapter reads only.
 

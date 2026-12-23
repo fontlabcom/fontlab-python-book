@@ -12,7 +12,7 @@ A pair that's missing in a master isn't an error to FontLab. It's a pair with no
 
 ## What you need
 
-- `Plum-practice` open in FontLab 9, with Fly installed.
+- `Plum-practice` open in FontLab 9.1 or later, with Fly installed.
 - Chapter 73's way of writing pairs, and chapter 76's sets.
 
 I couldn't run the code in FontLab 9. I ran the script on the kerning this book has built up since chapter 69, with Fly's own planning function doing the planning, and the output below comes from there.

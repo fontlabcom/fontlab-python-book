@@ -14,7 +14,7 @@ Today's script asks the font instead.
 
 ## What you need
 
-- `Plum-practice` open in FontLab 9, with Fly installed.
+- `Plum-practice` open in FontLab 9.1 or later, with Fly installed.
 
 I couldn't run the code in FontLab 9. I ran the script in plain Python against a stand-in with the glyphs this book has added. The layer order in step 3 is read from Plum's source file, where it's plain to see. What FontLab hands a script may be ordered differently, and step 3 is written so that it doesn't matter.
 

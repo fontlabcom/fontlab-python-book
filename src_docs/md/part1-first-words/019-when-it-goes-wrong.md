@@ -12,7 +12,7 @@ Plum is fine. The script met a situation Mira didn't plan for, and it answered i
 
 ## What you need
 
-- FontLab 9 with Fly installed, and `Plum-practice` open.
+- FontLab 9.1 or later with Fly installed, and `Plum-practice` open.
 - `Friday Report.py` from chapter 18, in the `Halfmoon` folder inside FontLab's `Scripts` folder.
 
 ## Step 1: Find where the nothing came from

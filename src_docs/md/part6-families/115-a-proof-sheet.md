@@ -14,7 +14,7 @@ A point to settle first. The page doesn't show the font you have open in FontLab
 
 ## What you need
 
-- `Plum-practice` open in FontLab 9, with Fly installed.
+- `Plum-practice` open in FontLab 9.1 or later, with Fly installed.
 - An export folder for the current version with the OTF files in it, from chapters 111 and 112.
 - A web browser.
 

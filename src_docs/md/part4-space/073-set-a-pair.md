@@ -23,7 +23,7 @@ She could leave it at that, with the number typed in the panel. Today you write 
 
 ## What you need
 
-- `Plum-practice` open in FontLab 9, with Fly installed.
+- `Plum-practice` open in FontLab 9.1 or later, with Fly installed.
 - The helpers `ask` and `tell` from chapter 39. The scripts below write them out again, so each one runs by itself.
 - The class `L_T` from chapter 72. Step 3 shows what happens without it.
 - `pair_value.py` from chapter 70, to check the result.

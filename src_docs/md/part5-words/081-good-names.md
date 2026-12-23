@@ -12,7 +12,7 @@ A glyph name is a string. This chapter is about asking a string what it is made 
 
 ## What you need
 
-- `Plum-practice` open in FontLab 9, with Fly installed.
+- `Plum-practice` open in FontLab 9.1 or later, with Fly installed.
 - The `tell` function from [chapter 39](../part2-a-toolbox/039-ask-the-user.md). The script below defines it again, so it runs by itself.
 
 I couldn't run the code in FontLab 9. The outputs below were computed in plain Python. I haven't seen which names FontLab itself refuses when you type them into the Font window, or what an export says about a bad one, so this chapter claims nothing about either.

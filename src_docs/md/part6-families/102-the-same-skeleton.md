@@ -12,7 +12,7 @@ A weight between two masters is made node by node: the first node of the Light w
 
 ## What you need
 
-- `Plum-practice` open in FontLab 9, with Fly installed.
+- `Plum-practice` open in FontLab 9.1 or later, with Fly installed.
 
 I couldn't run the code in FontLab 9. I worked out the outputs in plain Python from Plum's source file, for the 205 glyphs Plum came with. I can't know what you drew in the glyphs you added in Part 3, so for those your run is the first one anybody has made.
 

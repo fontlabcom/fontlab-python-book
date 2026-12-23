@@ -12,7 +12,7 @@ The new idea: a function can be put in a list like any other value.
 
 ## What you need
 
-- `Plum-practice` open in FontLab 9, with Fly installed.
+- `Plum-practice` open in FontLab 9.1 or later, with Fly installed.
 - The helper `tell` from chapter 39. The scripts below write it out again, so each one runs by itself.
 - The font as chapter 79 left it.
 

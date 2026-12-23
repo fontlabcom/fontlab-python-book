@@ -14,7 +14,7 @@ So today has two results. One is a script that lists the differences between two
 
 ## What you need
 
-- `Plum-practice.vfj` open in FontLab 9, with Fly installed.
+- `Plum-practice.vfj` open in FontLab 9.1 or later, with Fly installed.
 - A few minutes to make a copy of the file, in Step 1.
 
 I couldn't run the code in FontLab 9. I ran the script in plain Python. The part that compares glyphs is Fly's own function, running for real on records I built from the shipped Plum. The part that reads two open fonts from FontLab is a stand-in.

@@ -12,7 +12,7 @@ In chapter 25 you answered this question for German with two sets and a minus si
 
 ## What you need
 
-- `Plum-practice` open in FontLab 9, with Fly installed. The font must be saved, because the script looks for its data file in the folder where the font lives.
+- `Plum-practice` open in FontLab 9.1 or later, with Fly installed. The font must be saved, because the script looks for its data file in the folder where the font lives.
 - The `tell` function from [chapter 39](../part2-a-toolbox/039-ask-the-user.md). The script below defines it again, so it runs by itself.
 - A plain text editor to make the data file.
 

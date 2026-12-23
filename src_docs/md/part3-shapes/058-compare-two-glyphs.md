@@ -14,7 +14,7 @@ So today's question is whether two glyphs are the same drawing. You'll need a wa
 
 ## What you need
 
-- `Plum-practice` open in FontLab 9, with Fly installed.
+- `Plum-practice` open in FontLab 9.1 or later, with Fly installed.
 - The scripts from chapters 42 to 49.
 
 Nothing in this chapter changes the font. The outputs below were computed from Plum's source file, not copied from FontLab's Output panel.
