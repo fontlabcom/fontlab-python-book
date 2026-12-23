@@ -97,7 +97,7 @@ Chapter 133's installer, chapter 136's fontParts and chapter 138's GrabLab all c
 | `fontlab-glyport`          | Runs scripts written for Glyphs: `gp`.                         |
 | `fontlab-fontport`         | fontParts objects on FontLab's fonts: `fp`.                    |
 | `fontlab-python-plugmix`   | Ready-made plugins, among them reporters like chapter 134's.   |
-| `fontlab-python-scriptmix` | A couple of hundred Scripts-menu scripts, sorted into folders. |
+| `fontlab-python-scriptmix` | 48 tools in 14 categories on the Scripts menu. |
 | `fontlab-python-examples`  | Example scripts and lessons.                                   |
 | `fontlab-remopy`           | FontLab driven from outside, as in chapter 137.                |
 | `fontlab-grablab`          | Pictures of windows and panels, as in chapter 138.             |
@@ -105,7 +105,7 @@ Chapter 133's installer, chapter 136's fontParts and chapter 138's GrabLab all c
 
 I have to be straight about this table. You downloaded Fly and its seven neighbors in chapter 4. When I wrote this, several of the other names weren't yet published where anybody can download them, and I can't tell you which are as you read it. If one isn't where you found Fly, ask on the forum from step 4, and don't trust a download of the same name from somewhere else.
 
-For Mira's third line, start in `fontlab-python-scriptmix`. Among a couple of hundred scripts, somebody may have needed labels in two languages before her.
+For Mira's third line, start in `fontlab-python-scriptmix`. Look at how the tools label their controls. Point at a control and hold F1 to read its help.
 
 ## Step 4: Ask a person
 
