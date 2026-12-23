@@ -18,7 +18,7 @@ I haven't run this chapter in FontLab 9. The checking script is plain Python and
 
 `install.vfpy` is a generated entry point. You don't edit it. Instamix writes the current shared bootstrap into your folder; it reads what to do from a second file beside it, `pyproject.toml`. Older copies can have different bootstrap checks, so generate a new one for a new delivery.
 
-Open it in FontLab 9 (double-click it, or drop it on FontLab's window) and it does this, all inside FontLab's own data folder:
+Open it in FontLab 9.1 or later (double-click it, or drop it on FontLab's window) and it does this, all inside FontLab's own data folder:
 
 - It puts each **package** you list where Python looks for modules, the `site-packages` folder from chapter 33.
 - It copies everything in your folder's `Scripts` folder into FontLab's Scripts folder, keeping the folders, so `Scripts/Halfmoon/Shift Sidebearings.py` lands in the **Halfmoon** submenu.

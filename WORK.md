@@ -4,6 +4,14 @@ this_file: WORK.md
 
 # Current work
 
+## 2026-12-23 — Release 1.0.8 documentation
+
+Grouped changes since `v1.0.7`, corrected the build guide and chapter references, and closed the recorded Instamix review.
+All 10 builder tests passed with the existing Python 3.13 environment, including a strict build to a temporary directory.
+
+The tracked site needs a rebuild from the release Markdown before the pull-request parity check. Native Instamix and F1,
+Windows, the light theme and the published release still need verification.
+
 ## 2026-12-23 — Book cleanup
 
 Independent review of chapters 4, 133 and 134 checked Fly’s `install.vfpy`

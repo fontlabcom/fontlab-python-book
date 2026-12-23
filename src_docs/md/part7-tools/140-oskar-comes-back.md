@@ -103,7 +103,7 @@ Chapter 133's installer, chapter 136's fontParts and chapter 138's GrabLab all c
 | `fontlab-grablab`          | Pictures of windows and panels, as in chapter 138.             |
 | `vfjLib`                   | Reads and writes FontLab's VFJ files without FontLab.          |
 
-I have to be straight about this table. You downloaded Fly and its seven neighbors in chapter 4. When I wrote this, several of the other names weren't yet published where anybody can download them, and I can't tell you which are as you read it. If one isn't where you found Fly, ask on the forum from step 4, and don't trust a download of the same name from somewhere else.
+You downloaded Fly and six other projects in chapter 4. If you cannot find a project in the table through FontLab's GitHub account, ask on the forum in step 4 before using a download from another source.
 
 For Mira's third line, start in `fontlab-python-scriptmix`. Look at how the tools label their controls. Point at a control and hold F1 to read its help.
 

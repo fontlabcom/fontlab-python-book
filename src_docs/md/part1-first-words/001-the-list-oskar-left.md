@@ -56,7 +56,7 @@ To get it:
 
 ## Open it and look around
 
-Start FontLab 9. Choose **File > Open Fonts…** (++cmd+o++ on a Mac, ++ctrl+o++ on Windows), find `plum-var.vfj` and open it.
+Start FontLab. Choose **File > Open Fonts…** (++cmd+o++ on a Mac, ++ctrl+o++ on Windows), find `plum-var.vfj` and open it.
 
 You may know most of what follows. I go through it because I use these words in every chapter.
 
