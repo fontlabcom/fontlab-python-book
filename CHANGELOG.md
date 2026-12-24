@@ -2,6 +2,18 @@
 this_file: CHANGELOG.md
 ---
 
+## 1.0.10 — 2026-12-24
+
+- Chapter 140 points to the ready-made Fly windows in App.
+- Rewrote AGENTS as a guide for contributors and removed finished checks from TODO and
+  PLAN. The Book build passed on `main` at `63faa3e`, so the committed site matches the
+  chapters. The search index and 22 sampled pages of the published book are
+  identical to the committed site, and the chapter 4 installer link answers with the file.
+
+## 1.0.9 — 2026-12-23
+
+- The chapter test expects the Instamix 1.0.21 minimum that the chapters state.
+
 ## 1.0.8 — 2026-12-23
 
 ### Book
@@ -16,7 +28,7 @@ this_file: CHANGELOG.md
 - Rebuilt the site from the current chapters. The commit for 1.0.7 had reformatted the generated scripts and pages, so the committed output no longer matched the build.
 - Added a chapter test for the Instamix version and command examples. Ignored `coverage.json` and compiled `.vfpyc` files.
 
-## Unreleased
+## 1.0.7 — 2026-12-14
 
 - Use fly-january 0.4.0 or later (remote theme assets) for the book.
 - Require fly-january 0.3.0 or later and rebuild the book with 0.3.0.

@@ -2,10 +2,9 @@
 this_file: TODO.md
 ---
 
-- [ ] Run the bootstrap, package check and reporter delivery in FontLab with released Instamix. Record the version and results.
-- [ ] Check the Instamix bootstrap and reinstallation in FontLab on Windows.
-- [ ] Check F1 help for both chapter 122 buttons in live FontLab.
-- [ ] Check the rendered book in the light theme, including the menu, navigation and code examples.
-- [ ] Regenerate the tracked site from the release Markdown.
-- [ ] On a pull request, confirm that the read-only Book build passes and matches the committed site.
-- [ ] Check that the published book reflects the release and that the chapter 4 installer link works.
+- [ ] In FontLab, follow chapters 4, 133 and 134 with the released Instamix: bootstrap, package check and reporter. Record the versions.
+- [ ] In the same session, check F1 help on both buttons of chapter 122.
+- [ ] Run the sample scripts of the book in FontLab, one part at a time. So far they ran with stand-in objects or in plain Python only.
+- [ ] Check the Instamix bootstrap and a second installation in FontLab for Windows.
+- [ ] Look at the book in the light theme: menu, navigation and code examples.
+- [ ] On a pull request, check that the Book build passes.

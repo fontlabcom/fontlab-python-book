@@ -107,6 +107,8 @@ You downloaded Fly and six other projects in chapter 4. If you cannot find a pro
 
 For Mira's third line, start in `fontlab-python-scriptmix`. Look at how the tools label their controls. Point at a control and hold F1 to read its help.
 
+The tools there open in the same kind of window. App supplies it as `FlyWidget`: tabs, a preview, one bar with the buttons, and one Undo step for each Apply. In chapters 121 to 131 you built such parts by hand. App's guide to [Fly windows](https://code.fontlab.com/fontlab-fontlabapp/guides/fly-windows/) shows how to use the ready-made ones. They need App 1.2.45 or later.
+
 ## Step 4: Ask a person
 
 When the object, the code and the folders haven't answered, ask people. FontLab has a forum at forum.fontlab.com with a section for scripting, and the people who wrote the tools in the table read it.
