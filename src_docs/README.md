@@ -13,7 +13,7 @@ uv sync --python 3.13
 uv run fontlab-python-book
 ```
 
-The small `fontlab-python-book` package installs Fire and the documentation dependencies. Its Fire CLI has one function: build the docs. No subcommand is needed. It accepts `--site-dir`, `--config` and `--verbose`. `uv sync` installs the project and dependencies from `uv.lock` into `.venv`. Both `./build.sh` and `sh src_docs/build.sh` use that environment and retain direct ProperDocs argument forwarding, installing dependencies on the first run as needed.
+The small `fontlab-python-book` package installs Fire and the documentation dependencies. Its Fire CLI has one function: build the docs. No subcommand is needed. It accepts `--site-dir`, `--config` and `--verbose`. `uv sync` installs the project and dependencies from `uv.lock` into `.venv`. Both `./build.py` and `sh src_docs/build.sh` use that environment and retain direct ProperDocs argument forwarding, installing dependencies on the first run as needed.
 
 ProperDocs builds the Markdown in `src_docs/md` into `docs` with strict validation. The clean build replaces generated files in that destination. To inspect without changing `docs`, select a separate output directory:
 

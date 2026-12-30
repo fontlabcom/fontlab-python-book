@@ -43,6 +43,6 @@ and on pull requests for `main`.
 
 ## Release
 
-Run `./publish.sh`. It runs `./release.sh`, which builds the site, commits all pending
+Run `./publish.py`. It runs `./release.py`, which builds the site, commits all pending
 changes (untracked files included), makes the next tag with `uvx gitnextver` and pushes.
 GitHub Pages serves `docs/` from `main`. There is no PyPI package.
